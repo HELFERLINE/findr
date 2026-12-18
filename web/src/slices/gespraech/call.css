@@ -305,12 +305,12 @@ html:has(.call-app) body {
   }
 
   .call-page:has(.talk) {
-    max-width: 1280px;
+    max-width: none;
   }
 
   .call-stage {
     display: grid;
-    grid-template-columns: minmax(0, 1.7fr) minmax(240px, 320px);
+    grid-template-columns: minmax(0, calc(70vh * 16 / 9)) minmax(240px, 1fr);
     align-content: start;
     align-items: start;
     gap: var(--sp-5);
