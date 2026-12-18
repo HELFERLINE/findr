@@ -1,0 +1,66 @@
+/* Integrations: a list on the left, the picked one on the right. Rows share one height, so nothing follows the longest text. */
+.ig { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-8); align-items: start; margin-block: var(--sp-2) var(--sp-8); }
+.ig-lists { display: grid; gap: var(--sp-6); }
+.ig h2 { margin: 0; font-size: var(--fs-base); font-weight: var(--fw-medium); }
+.ig-lists h2 { margin-block-end: var(--sp-2); padding-inline-start: var(--sp-3); color: var(--ink-2); }
+.ig-lists ul, .ig-mails { margin: 0; padding: 0; list-style: none; }
+.ig-lists li + li { border-top: 1px solid var(--hair); }
+
+.ig-row { display: flex; align-items: center; gap: var(--sp-3); width: 100%; min-height: 60px; padding: var(--sp-2) var(--sp-3); border: 0; border-radius: var(--r-md); background: none; color: var(--ink); font: inherit; text-align: start; cursor: pointer; }
+.ig-row:hover { background: var(--hover); }
+.ig-row[aria-pressed=true] { background: var(--pressed, var(--hover)); }
+.ig-row > svg { flex: none; color: var(--muted); }
+.ig-row:hover .ig-connect { color: var(--accent-text); }
+.ig-logo { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--hair); border-radius: var(--r-md); background: var(--surface); color: var(--ink-2); }
+.ig-logo img { width: 20px; height: 20px; }
+.ig-text { flex: 1; min-width: 0; display: grid; gap: 2px; line-height: 1.35; }
+.ig-text b, .ig-one b { font-weight: var(--fw-medium); }
+.ig-text > span, .ig-when, .ig-connect { color: var(--ink-2); font-size: var(--fs-sm); }
+.ig-when { flex: none; font-variant-numeric: tabular-nums; }
+.ig-connect { flex: none; color: var(--ink); font-weight: var(--fw-medium); }
+.ig .ig-bad { color: var(--critical-text); overflow-wrap: anywhere; }
+
+.ig-open { position: sticky; top: var(--sp-6); display: grid; gap: var(--sp-5, 20px); padding: var(--sp-6); border: 1px solid var(--hair); border-radius: var(--r-lg); background: var(--surface); }
+.ig-open > * { min-width: 0; }
+.ig-open > header { display: flex; align-items: center; gap: var(--sp-3); }
+.ig-open h2 { font-size: var(--fs-lg); }
+.ig-open p { margin: 0; }
+.ig-open > .hx-link { display: inline-flex; align-items: center; gap: var(--sp-2); }
+.ig-form { display: grid; gap: var(--sp-4); }
+.ig-form details > .ig-form { margin-block-start: var(--sp-3); }
+.ig summary { width: fit-content; color: var(--ink-2); cursor: pointer; }
+.ig summary:hover { color: var(--ink); }
+.ig-again > .ig-form { margin-block-start: var(--sp-4); }
+.ig-do { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.ig-one { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.ig-one > span { flex: 1; min-width: 0; display: grid; gap: 2px; }
+
+.ig figure { margin: 0; display: grid; gap: var(--sp-2); }
+.ig-weeks > div { display: flex; align-items: end; gap: 3px; height: 132px; border-bottom: 1px solid var(--hair-strong); }
+.ig-weeks i { flex: 1; min-width: 0; border-radius: 2px 2px 0 0; background: var(--muted); }
+.ig-weeks i:hover, .ig-weeks i:last-child { background: var(--ink); }
+.ig-weeks > p { display: flex; justify-content: space-between; gap: var(--sp-3); color: var(--ink-2); font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.ig-reasons > div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) 2em; align-items: center; gap: var(--sp-3); }
+.ig-reasons i { height: 8px; border-radius: 4px; background: var(--muted); }
+.ig-reasons b { font-weight: var(--fw-medium); text-align: end; font-variant-numeric: tabular-nums; }
+.ig-mails li { display: flex; justify-content: space-between; gap: var(--sp-4); padding-block: var(--sp-2); }
+.ig-mails li + li { border-top: 1px solid var(--hair); }
+.ig-mails li > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+
+/* Outside agents: the panel keeps its content, the box around it is already there. */
+.ig .ca { margin: 0; }
+.ig .ca .hx-panel { border: 0; background: none; box-shadow: none; }
+.ig .ca .hx-panel__header { display: none; }
+.ig .ca .hx-panel__body { padding: 0; }
+
+.ig-fold { border-top: 1px solid var(--hair); }
+.ig-fold > summary { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); min-height: 48px; padding-inline: var(--sp-3); border-radius: var(--r-md); color: var(--ink); list-style: none; cursor: pointer; }
+.ig-fold > summary::-webkit-details-marker { display: none; }
+.ig-fold > summary:hover { background: var(--hover); }
+.ig-fold > summary > svg { color: var(--muted); }
+.ig-fold > summary > b { font-weight: var(--fw-medium); }
+.ig-fold > summary > span { color: var(--ink-2); font-size: var(--fs-sm); }
+.ig-fold[open] { padding-block-end: var(--sp-6); }
+.ig-fold > :not(summary) { margin-block-start: var(--sp-4); }
+
+@media (max-width: 1000px) { .ig { grid-template-columns: minmax(0, 1fr); } .ig-open { position: static; } }

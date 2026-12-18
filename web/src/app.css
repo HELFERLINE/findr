@@ -1,0 +1,145 @@
+/* One local weight next to the Helix ones: the light 300 of big numbers and headings in the management and dark look */
+:root{--fw-light:300}
+/* On a projector (1920 wide) one step larger: no text below 16 px */
+@media(min-width:1800px){:root{--fs-xs:15px;--fs-sm:16px;--fs-md:16px;--fs-base:17px;--fs-lg:20px;--fs-xl:24px;--fs-2xl:30px;--fs-3xl:38px;--control-h:42px;--control-h-sm:34px;--nav-item-h:40px;--row-h:44px;--row-h-2:64px}.page .two{grid-template-columns:minmax(0,1fr) 440px}.app{grid-template-columns:260px minmax(0,1fr)}}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100dvh}
+.rail{display:flex;flex-direction:column;gap:var(--sp-3);padding:var(--sp-4) var(--sp-2);background:var(--rail-bg);border-inline-end:1px solid var(--hair);position:sticky;top:0;align-self:start;height:100dvh;overflow-y:auto}
+.app > aside.rail{background:var(--rail-bg);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset -1px 0 0 var(--hair)}
+.rail__brand{padding:0 var(--sp-2);font-size:var(--fs-lg);font-weight:var(--fw-semibold)}
+.rail nav{display:grid;gap:1px}
+.rail a,.rail__dark{display:flex;align-items:center;gap:var(--sp-3);min-height:var(--nav-item-h);padding:0 var(--sp-2);border:0;border-radius:var(--r-md);background:none;color:var(--ink-2);font-size:var(--fs-base);text-decoration:none;cursor:pointer}
+.rail a:hover,.rail__dark:hover{background:var(--hover)}
+.rail a[aria-current]{background:var(--surface);color:var(--ink);font-weight:var(--fw-medium);box-shadow:var(--shadow-xs),inset 0 0 0 1px var(--hair)}
+.rail a .hx-count{margin-inline-start:auto}
+.rail__sub{display:grid;gap:0;margin:0 0 2px;margin-inline-start:18px;padding-inline-start:10px;border-inline-start:1px solid var(--hair)}
+.rail__sub a{min-height:30px;font-family:var(--font-mono);font-size:var(--fs-sm);letter-spacing:.01em}
+.rail__sub a[aria-current]{background:transparent;box-shadow:none;color:var(--accent);font-weight:var(--fw-regular)}
+/* Rail lists every Dashboard tab, so the page bar would repeat them. Forecast and Team have no tab bar. */
+.app .mg .mg-tabs{display:none}
+.rail__mode{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:2px;border-radius:var(--r-md);background:var(--pressed)}
+.rail__mode button{display:flex;align-items:center;justify-content:center;gap:var(--sp-2);height:var(--control-h-sm);padding:0 var(--sp-2);border:0;border-radius:var(--r-sm);background:none;color:var(--ink-2);font:inherit;cursor:pointer}
+.rail__mode button:hover{color:var(--ink)}
+.rail__mode button[aria-pressed=true]{background:var(--surface);color:var(--ink);font-weight:var(--fw-medium);box-shadow:var(--shadow-xs),inset 0 0 0 1px var(--hair)}
+.rail__again[data-sure]{color:var(--critical)}
+.page{padding:var(--sp-6);width:100%;max-width:none;min-width:0}
+.page > .hx-panel,.page > .hx-stack,.page > .two,.page > h2,.page > .hx-stack > h2{margin-top:var(--sp-4)}
+.page__head{display:flex;align-items:center;gap:var(--sp-3);min-height:36px;margin-bottom:var(--sp-4)}
+.page__head h1{font-size:var(--fs-2xl);font-weight:var(--fw-semibold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:var(--sp-4);align-items:start}
+.ai{display:flex;gap:var(--sp-2);color:var(--ink-2)}
+.ai > svg{color:var(--violet);margin-top:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--sp-3)}
+.opt{display:grid;align-content:start;text-align:start;font:inherit;color:inherit;background:var(--surface);gap:2px;padding:var(--sp-4);border:1px solid var(--hair-strong);border-radius:var(--r-md);cursor:pointer}
+.opt__name{display:flex;align-items:center;gap:var(--sp-2);font-weight:var(--fw-medium)}
+.opt__eur{font-size:var(--fs-2xl);font-weight:var(--fw-semibold)}
+.opt__why{margin-top:var(--sp-2);font-size:var(--fs-md);color:var(--ink-2)}
+.clip{overflow-x:auto}
+.big{font-size:var(--fs-base)}
+.big td{height:var(--row-h-2);padding-block:var(--sp-3)}
+.big .hx-cell-lines{gap:2px}
+.big .hx-cell-lines > .hx-badge,.big .hx-cell-lines > .hx-link{align-self:flex-start}
+.big .hx-cell-lines > .hx-btn{margin-top:var(--sp-2)}
+.hx-table th.hx-num{text-align:end}
+.hx-table td:has(.hx-cell-lines){height:calc(var(--row-h-2) + var(--sp-1));padding-block:var(--sp-2)}
+.parts{display:inline-flex;flex-wrap:wrap;gap:0 1.25em}
+.page :is(h1,h2,h3,.opt__why){text-wrap:balance}
+.page :is(p,li){text-wrap:pretty}
+.page > h2,.page > .hx-stack > h2{margin-top:var(--sp-8);font-size:var(--fs-lg);font-weight:var(--fw-semibold)}
+.hx-panel__header > .hx-spacer + *{flex:none}
+.iv-with{color:var(--ink-2);font-weight:var(--fw-regular)}
+.strong,b{font-weight:var(--fw-medium)}
+.checks{display:grid;gap:var(--sp-4)}
+.checks li{display:flex;gap:var(--sp-3)}
+.checks b{display:block}
+.checks li>span:last-child{color:var(--ink-2)}
+.checks b{color:var(--ink)}
+.checks svg{color:var(--ok);margin-top:2px}
+.meter{height:6px;margin-top:var(--sp-2);border-radius:var(--r-full);background:var(--hair);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent)}
+.log{display:grid;gap:var(--sp-3)}
+.log li{display:grid;grid-template-columns:1fr auto auto;gap:var(--sp-2);align-items:baseline}
+.log time{color:var(--muted)}
+.log time{text-align:end}
+.ai > svg, .checks svg { flex: none }
+.opt:hover{background:var(--surface-2)}
+.opt[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.stages{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-5);margin-bottom:var(--sp-4);color:var(--ink-2)}
+.stages > span{display:flex;align-items:center;gap:var(--sp-2)}
+@media(max-width:760px){.ask{flex-wrap:wrap}.ask>:first-child{flex:1 0 100%}}
+@media(max-width:520px){.opts{grid-template-columns:1fr}}
+.ask{display:flex;gap:var(--sp-2);margin-bottom:var(--sp-4)}
+.call-app{min-height:100dvh;background:var(--page)}
+.call-page{max-width:880px;margin:auto}
+.talk{display:grid;grid-template-columns:320px minmax(0,1fr);gap:var(--sp-6);align-items:start}
+/* The phone frame stays dark in both modes, like a toast (--toast-*) */
+.phone{position:relative;height:640px;border-radius:calc(var(--r-xl) * 2);overflow:hidden;background:var(--toast-bg);border:8px solid var(--toast-bg);box-shadow:var(--shadow-md)}
+.cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cam--wait{display:grid;place-items:center}
+.phone__top{position:absolute;inset:0 0 auto;display:flex;align-items:center;padding:var(--sp-4);color:var(--toast-ink);font-weight:var(--fw-medium)}
+.phone__say{position:absolute;inset:auto var(--sp-3) 84px;padding:var(--sp-3) var(--sp-4);border-radius:var(--r-lg);background:var(--surface);color:var(--ink);font-size:var(--fs-lg)}
+.phone__bar{position:absolute;inset:auto var(--sp-3) var(--sp-4)}
+.invite-share{display:grid;gap:var(--sp-3);justify-items:start}
+/* The QR code keeps its white quiet zone in dark mode too, or phones cannot read it */
+.invite-share__qr{display:block;width:calc(var(--sp-12) * 3);height:calc(var(--sp-12) * 3);max-width:100%;border:1px solid var(--hair);border-radius:var(--r-md);background:#fff}
+.invite-share__actions{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.iv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,calc(var(--sp-16) * 5)),1fr));gap:var(--sp-4);align-items:start}
+.two.two--cases{grid-template-columns:minmax(0,1fr) calc(var(--sp-16) * 8)}
+.hub-cases{min-width:0}
+.hub-cases .hx-panel__header{flex-wrap:wrap}
+.hub-cases .hx-panel__title{flex:none;min-inline-size:max-content;white-space:nowrap;text-wrap:nowrap}
+@media(min-width:1800px){.page .two.two--cases{grid-template-columns:minmax(0,1fr) calc(var(--sp-16) * 9)}}
+@media(max-width:900px){.two.two--cases{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.talk{grid-template-columns:minmax(0,1fr)}.phone{max-width:340px;width:100%;margin:auto;height:min(640px,80dvh)}}
+@media(max-width:430px){.call-page{padding:var(--sp-3)}.talk{grid-template-columns:minmax(0,1fr);gap:var(--sp-4)}.phone{max-width:none;width:100%;height:min(72dvh,640px);border-radius:calc(var(--r-xl) * 1.5);border-width:6px}.call-page .hx-btn--lg{width:100%}.invite-share{width:100%;justify-items:stretch}.invite-share__qr{width:calc(var(--sp-12) * 3);height:calc(var(--sp-12) * 3)}.invite-share__actions .hx-btn{flex:1 1 100%}}
+
+/* Navigation bleibt beim Scrollen stehen; höhere Spezifität als story.css (.rail{position:relative}), sticky ist auch Bezugsrahmen fürs Tour-Icon */
+.app > .rail{position:sticky;top:0;align-self:start;height:100dvh;overflow-y:auto}
+/* Phone and portrait tablet: a short top bar, the rail as a drawer. Tokens already reserve --topbar-h below 1024px. */
+.topbar,.rail-scrim{display:none}
+@media(max-width:900px){
+  .app{display:block;min-width:0}
+  .app[data-nav]{height:100dvh;overflow:hidden}
+  .topbar{display:flex;align-items:center;gap:var(--sp-2);position:sticky;top:0;z-index:var(--z-shell);height:calc(var(--topbar-h) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) var(--sp-3) 0;background:var(--rail-bg);border-bottom:1px solid var(--hair)}
+  .topbar__menu{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-inline-start:-6px;border:0;border-radius:var(--r-md);background:none;color:var(--ink);cursor:pointer}
+  .topbar__menu:hover{background:var(--hover)}
+  .topbar__title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--fs-lg);font-weight:var(--fw-semibold)}
+  .rail-scrim{display:block;position:fixed;inset:0;z-index:var(--z-overlay);border:0;padding:0;background:var(--overlay);cursor:pointer}
+  .app > .rail{position:fixed;inset:0 auto 0 0;z-index:calc(var(--z-overlay) + 1);width:min(300px,88vw);height:100dvh;flex-direction:column;align-items:stretch;gap:var(--sp-3);padding:calc(var(--sp-4) + env(safe-area-inset-top,0px)) var(--sp-3) var(--sp-4);overflow:auto;transform:translateX(-105%);transition:transform var(--dur) var(--ease);box-shadow:var(--shadow-md)}
+  .app > .rail[data-open]{transform:none}
+  .rail nav{display:grid}
+  .rail__brand{display:block}
+  .rail a,.rail__dark{min-height:44px;padding:0 var(--sp-2);white-space:normal}
+  .rail nav a svg{display:block;flex:none}
+  .rail__sub{display:grid;margin:0 0 2px;margin-inline-start:18px;padding:0 0 0 10px;border:0;border-inline-start:1px solid var(--hair)}
+  .rail__sub a{min-height:40px}
+  .rail__mode{display:grid;grid-template-columns:1fr 1fr;padding:2px;background:var(--pressed)}
+  .rail__mode span{display:inline}
+  .rail__mode button{display:flex}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .page{padding:var(--sp-4)}
+  .page,.mg,.bo-page{min-width:0}
+  .hx-input,.hx-select,.hx-textarea{font-size:16px}
+  .app .mg .mg-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1 * var(--sp-1));padding-bottom:var(--sp-1)}
+  .mg-tabs button{flex:none;min-height:44px}
+}
+.hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:var(--sp-4);margin-top:var(--sp-4);align-items:start}
+/* Handy: Knopfreihen brechen um, Tabellen scrollen in sich statt die Seite zu verbreitern */
+@media(max-width:760px){.page__head,.hx-panel__header,.page .hx-row{flex-wrap:wrap}.page .hx-table .hx-row{flex-wrap:nowrap}.page .hx-table{display:block;max-width:100%;overflow:auto hidden}.hx-panel__header > *{min-width:0;max-width:100%;flex-shrink:1}.page .hx-chip{white-space:normal;height:auto;min-height:44px;padding-block:var(--sp-1);text-align:start}.page__head h1{font-size:var(--fs-xl)}.hub-cases .hx-panel__title{min-inline-size:0;white-space:normal;text-wrap:balance}}
+@media(max-width:760px) and (hover:none){.aw-tip{display:none}}
+/* Small layout helpers next to hx-row and hx-stack, instead of inline styles */
+.wrap{flex-wrap:wrap}
+.gap-3{gap:var(--sp-3)}
+.self-start{align-self:flex-start}
+.mt-4{margin-top:var(--sp-4)}
+.grow{flex:1}
+.ws-normal{white-space:normal}
+.clickable{cursor:pointer}
+.mt-2{margin-top:var(--sp-2)}
+.ms-2{margin-inline-start:var(--sp-2)}
+/* Grauer Nebentext erreicht 4,5:1 (Helix-Wert #7d8390 liegt bei 3,8:1) */
+:root:not(.dark-mode-theme){--muted:#687179}
+.one-line{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.no-shrink{flex:none}
+.items-start{align-items:flex-start}
+.ws-nowrap{white-space:nowrap}
+.ws-pre-wrap{white-space:pre-wrap}

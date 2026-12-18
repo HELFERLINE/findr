@@ -1,0 +1,400 @@
+{
+ "note": "Estimates for Austria, as of late 2026. Not quotes, only reference values from public price lists and industry reports; check before publishing. Fields group, fixed_eur, eur_per_talk, talks_per_week, lead_weeks, pass_rate match the Channel class in auswertung_rechnen.py (group = its key). eur_per_talk is the effort per conversation (agent, interview) without ad costs, those are in fixed_eur; for the referral programme the pro-rata bonus.",
+ "channels": [
+  {
+   "key": "karriereseite",
+   "name": "Own careers page",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 0,
+   "weeks": 0,
+   "lead_days": 1,
+   "reach": "only people who already know the company",
+   "fit": {
+    "rider": 0.5,
+    "zusteller": 0.5,
+    "monteur": 0.6,
+    "sanitaeter": 0.6
+   },
+   "applications_per_week": 2,
+   "source": "Estimate: applications via the own page are usually 10-20% of all applications",
+   "competitors_use": [
+    "Grab",
+    "foodpanda",
+    "SingPost"
+   ],
+   "group": "ansprache",
+   "fixed_eur": 0,
+   "talks_per_week": 1.0,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.3
+  },
+  {
+   "key": "fb-gruppen",
+   "name": "Facebook and Telegram groups (part-time job and student groups)",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 0,
+   "weeks": 0,
+   "lead_days": 1,
+   "reach": "5,000-40,000 members per group in Singapore",
+   "fit": {
+    "rider": 0.85,
+    "zusteller": 0.7,
+    "monteur": 0.35,
+    "sanitaeter": 0.3
+   },
+   "applications_per_week": 4,
+   "source": "Estimate: part-time job groups have many riders",
+   "competitors_use": [
+    "Grab",
+    "foodpanda"
+   ],
+   "group": "social",
+   "fixed_eur": 0,
+   "talks_per_week": 2.0,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.2
+  },
+  {
+   "key": "oeh-boerse",
+   "name": "University job boards (NUS, NTU, SMU)",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 0,
+   "weeks": 1,
+   "lead_days": 3,
+   "reach": "students looking for a side job",
+   "fit": {
+    "rider": 0.8,
+    "zusteller": 0.45,
+    "monteur": 0.2,
+    "sanitaeter": 0.4
+   },
+   "applications_per_week": 3,
+   "source": "Estimate: university boards are free for side jobs, approval takes a few days",
+   "competitors_use": [
+    "foodpanda"
+   ],
+   "group": "jobboerse",
+   "fixed_eur": 0,
+   "talks_per_week": 1.5,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.25
+  },
+  {
+   "key": "vereine",
+   "name": "Clubs and communities (cycling clubs, cultural associations, Red Cross volunteers)",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 0,
+   "weeks": 2,
+   "lead_days": 7,
+   "reach": "small but trusted",
+   "fit": {
+    "rider": 0.55,
+    "zusteller": 0.35,
+    "monteur": 0.3,
+    "sanitaeter": 0.75
+   },
+   "applications_per_week": 1,
+   "source": "Estimate: few people, but the right ones; needs personal contact",
+   "competitors_use": [],
+   "group": "ansprache",
+   "fixed_eur": 0,
+   "talks_per_week": 0.5,
+   "eur_per_talk": 15,
+   "lead_weeks": 1,
+   "pass_rate": 0.35
+  },
+  {
+   "key": "empfehlung",
+   "name": "Referral programme (bonus for existing staff)",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 50,
+   "weeks": 0,
+   "lead_days": 2,
+   "reach": "friends of your own people",
+   "fit": {
+    "rider": 0.9,
+    "zusteller": 0.75,
+    "monteur": 0.7,
+    "sanitaeter": 0.6
+   },
+   "applications_per_week": 3,
+   "source": "Estimate: a referral bonus of about €50-150, only due on hire",
+   "competitors_use": [
+    "Grab",
+    "foodpanda"
+   ],
+   "group": "empfehlung",
+   "fixed_eur": 0,
+   "talks_per_week": 1.5,
+   "eur_per_talk": 100,
+   "lead_weeks": 0,
+   "pass_rate": 0.5
+  },
+  {
+   "key": "ams",
+   "name": "MyCareersFuture",
+   "paid": false,
+   "cost_eur": 0,
+   "cpc_eur": null,
+   "cost_per_application_eur": 0,
+   "weeks": 1,
+   "lead_days": 2,
+   "reach": "job seekers on Singapore's public job portal",
+   "fit": {
+    "rider": 0.6,
+    "zusteller": 0.8,
+    "monteur": 0.6,
+    "sanitaeter": 0.4
+   },
+   "applications_per_week": 3,
+   "source": "Free for companies (mycareersfuture.gov.sg), many applications, mixed quality",
+   "competitors_use": [
+    "SingPost",
+    "Ninja Van"
+   ],
+   "group": "jobboerse",
+   "fixed_eur": 0,
+   "talks_per_week": 1.5,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.15
+  },
+  {
+   "key": "meta-ads",
+   "name": "Meta Ads (Facebook and Instagram)",
+   "paid": true,
+   "cost_eur": 600,
+   "cpc_eur": 0.6,
+   "cost_per_application_eur": 15,
+   "weeks": 2,
+   "lead_days": 1,
+   "reach": "people aged 18-35 in Singapore",
+   "fit": {
+    "rider": 0.9,
+    "zusteller": 0.7,
+    "monteur": 0.5,
+    "sanitaeter": 0.45
+   },
+   "applications_per_week": 20,
+   "source": "Estimate: CPC for job ads €0.40-0.90, 3-5% application rate with a short form",
+   "competitors_use": [
+    "Grab",
+    "foodpanda"
+   ],
+   "group": "social",
+   "fixed_eur": 600,
+   "talks_per_week": 10.0,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.15
+  },
+  {
+   "key": "tiktok-ads",
+   "name": "TikTok Ads",
+   "paid": true,
+   "cost_eur": 500,
+   "cpc_eur": 0.35,
+   "cost_per_application_eur": 18,
+   "weeks": 2,
+   "lead_days": 3,
+   "reach": "young, 18-24, lots of reach, little intent",
+   "fit": {
+    "rider": 0.8,
+    "zusteller": 0.4,
+    "monteur": 0.2,
+    "sanitaeter": 0.2
+   },
+   "applications_per_week": 14,
+   "source": "Estimate: CPC €0.20-0.50, minimum budget €50 a day, needs a video (lead time)",
+   "competitors_use": [
+    "Grab"
+   ],
+   "group": "social",
+   "fixed_eur": 500,
+   "talks_per_week": 6.9,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.1
+  },
+  {
+   "key": "google-ads",
+   "name": "Google Ads (people searching for rider jobs)",
+   "paid": true,
+   "cost_eur": 400,
+   "cpc_eur": 1.2,
+   "cost_per_application_eur": 25,
+   "weeks": 2,
+   "lead_days": 1,
+   "reach": "only active job seekers, but high intent",
+   "fit": {
+    "rider": 0.6,
+    "zusteller": 0.65,
+    "monteur": 0.7,
+    "sanitaeter": 0.6
+   },
+   "applications_per_week": 8,
+   "source": "Estimate: CPC €0.80-1.80 for job search terms",
+   "competitors_use": [],
+   "group": "social",
+   "fixed_eur": 400,
+   "talks_per_week": 4.0,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.25
+  },
+  {
+   "key": "indeed",
+   "name": "Indeed Sponsored Jobs",
+   "paid": true,
+   "cost_eur": 450,
+   "cpc_eur": 0.5,
+   "cost_per_application_eur": 12,
+   "weeks": 2,
+   "lead_days": 1,
+   "reach": "large job search engine",
+   "fit": {
+    "rider": 0.75,
+    "zusteller": 0.8,
+    "monteur": 0.65,
+    "sanitaeter": 0.55
+   },
+   "applications_per_week": 18,
+   "source": "Estimate: pay per click €0.25-1.00, budget freely chosen (indeed.com/hire)",
+   "competitors_use": [
+    "Grab",
+    "foodpanda",
+    "Ninja Van"
+   ],
+   "group": "jobboerse",
+   "fixed_eur": 450,
+   "talks_per_week": 9.4,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.2
+  },
+  {
+   "key": "karriere-at",
+   "name": "JobStreet",
+   "paid": true,
+   "cost_eur": 690,
+   "cpc_eur": null,
+   "cost_per_application_eur": 45,
+   "weeks": 4,
+   "lead_days": 1,
+   "reach": "large job platform in Singapore",
+   "fit": {
+    "rider": 0.35,
+    "zusteller": 0.55,
+    "monteur": 0.85,
+    "sanitaeter": 0.7
+   },
+   "applications_per_week": 4,
+   "source": "Estimate: single ad about €600-800 for 30 days",
+   "competitors_use": [
+    "SingPost"
+   ],
+   "group": "jobboerse",
+   "fixed_eur": 690,
+   "talks_per_week": 1.9,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.3
+  },
+  {
+   "key": "willhaben",
+   "name": "FastJobs",
+   "paid": true,
+   "cost_eur": 290,
+   "cpc_eur": null,
+   "cost_per_application_eur": 20,
+   "weeks": 4,
+   "lead_days": 1,
+   "reach": "very broad, also people without a CV",
+   "fit": {
+    "rider": 0.75,
+    "zusteller": 0.75,
+    "monteur": 0.6,
+    "sanitaeter": 0.35
+   },
+   "applications_per_week": 4,
+   "source": "Estimate: single ad about €250-350 for 30 days",
+   "competitors_use": [
+    "foodpanda",
+    "SingPost"
+   ],
+   "group": "jobboerse",
+   "fixed_eur": 290,
+   "talks_per_week": 1.8,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.2
+  },
+  {
+   "key": "stepstone",
+   "name": "StepStone",
+   "paid": true,
+   "cost_eur": 850,
+   "cpc_eur": null,
+   "cost_per_application_eur": 70,
+   "weeks": 4,
+   "lead_days": 1,
+   "reach": "specialists and managers",
+   "fit": {
+    "rider": 0.15,
+    "zusteller": 0.3,
+    "monteur": 0.6,
+    "sanitaeter": 0.55
+   },
+   "applications_per_week": 3,
+   "source": "Estimate: single ad about €700-1,000 for 30 days",
+   "competitors_use": [],
+   "group": "jobboerse",
+   "fixed_eur": 850,
+   "talks_per_week": 1.5,
+   "eur_per_talk": 15,
+   "lead_weeks": 0,
+   "pass_rate": 0.3
+  },
+  {
+   "key": "plakat-uni",
+   "name": "Posters and flyers at universities and canteens",
+   "paid": true,
+   "cost_eur": 250,
+   "cpc_eur": null,
+   "cost_per_application_eur": 25,
+   "weeks": 3,
+   "lead_days": 5,
+   "reach": "students on site, QR code to apply",
+   "fit": {
+    "rider": 0.7,
+    "zusteller": 0.3,
+    "monteur": 0.15,
+    "sanitaeter": 0.3
+   },
+   "applications_per_week": 3,
+   "source": "Estimate: printing 500 flyers and 30 A2 posters about €150, distribution about €100",
+   "competitors_use": [
+    "foodpanda"
+   ],
+   "group": "social",
+   "fixed_eur": 250,
+   "talks_per_week": 1.7,
+   "eur_per_talk": 15,
+   "lead_weeks": 1,
+   "pass_rate": 0.2
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1040" role="img" aria-labelledby="t d">
+<title id="t">Technical architecture of Findr</title>
+<desc id="d">A React web app and other agents reach one FastAPI server over REST, a live stream and MCP. Five slices share one SQLite store; every save wakes them. Grok and Olostep need keys, weather and maps do not. The interviewer Tom runs as its own process on LiveKit and Mazed.</desc>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#4a505c"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#8a909b"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#157a3e"/></marker></defs>
+<style>text{font-family:'Inter Variable',Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+.h{font-size:44px;font-weight:700;fill:#15171c}.n{font-size:26px;font-weight:650;fill:#15171c}.s{font-size:20px;fill:#4a505c}.b{font-size:20px;font-weight:600;fill:#15171c}
+.w{fill:#fff}.v{fill:#5b3fb8}.a{fill:#0570a8}.m{text-anchor:middle}.e{text-anchor:end}
+.f{fill:none;stroke:#4a505c;stroke-width:4;marker-end:url(#k)}.t{fill:none;stroke:#8a909b;stroke-width:2.5;marker-end:url(#g)}.l{fill:none;stroke:#157a3e;stroke-width:4;marker-end:url(#o)}.d{stroke-dasharray:8 7}.q{font-size:24px;font-weight:650;fill:#15171c}.p{font-size:17px;font-weight:600}</style>
+<rect width="1920" height="1040" fill="#f8f9fb"/>
+<text class="h" x="48" y="84" >One server, one store, and every save wakes the agents</text>
+<text class="s" x="48" y="136" >Without any key the app still runs: agents follow fixed rules and work with invented people.</text>
+<rect x="440" y="180" width="890" height="590" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<path class="f" d="M461 290H351"/>
+<path class="f" d="M348 418H461"/>
+<path class="f" d="M348 655H461"/>
+<path class="f" d="M559 590V471"/>
+<path class="f" d="M654 418H697"/>
+<path class="f" d="M1330 230H1437"/>
+<path class="f" d="M1330 350H1437"/>
+<path class="f" d="M1330 470H1437"/>
+<path class="f" d="M1330 590H1437"/>
+<path class="f" d="M1330 710H1437"/>
+<path class="f" d="M800 494V587"/>
+<path class="l" d="M1090 590V497"/>
+<path d="M351 910H461" fill="none" stroke="#4a505c" stroke-width="4" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M717 910H837" fill="none" stroke="#4a505c" stroke-width="4" marker-start="url(#k)" marker-end="url(#k)"/>
+<path d="M1143 910H1437" fill="none" stroke="#4a505c" stroke-width="4" marker-start="url(#k)" marker-end="url(#k)"/>
+<path class="f" d="M990 830V773"/>
+<rect x="48" y="240" width="300" height="228" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(68 260) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
+<text class="n" x="116" y="286" >Web app</text>
+<text class="s" x="68" y="324" >React, six pages</text>
+<text class="s" x="68" y="352" ></text>
+<text class="s" x="68" y="380" >clicks go in,</text>
+<text class="s" x="68" y="408" >every change comes back</text>
+<rect x="48" y="590" width="300" height="130" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(68 610) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
+<text class="n" x="116" y="636" >Other agents</text>
+<text class="s" x="68" y="674" >Grok, Cursor, any MCP client</text>
+<text class="n" x="464" y="216" >Server</text>
+<text class="s" x="556" y="216" >Python, FastAPI</text>
+<rect x="464" y="240" width="190" height="100" rx="16" fill="#f8f9fb" stroke="#d9dde4" stroke-width="2" />
+<text class="n" x="484" y="286" >Live stream</text>
+<text class="s" x="484" y="324" >/api/stream</text>
+<rect x="464" y="368" width="190" height="100" rx="16" fill="#f8f9fb" stroke="#d9dde4" stroke-width="2" />
+<text class="n" x="484" y="414" >REST</text>
+<text class="s" x="484" y="452" >/api</text>
+<rect x="464" y="590" width="190" height="130" rx="16" fill="#f8f9fb" stroke="#d9dde4" stroke-width="2" />
+<text class="n" x="484" y="636" >MCP</text>
+<text class="s" x="484" y="674" >/mcp, every call</text>
+<text class="s" x="484" y="702" >as a tool</text>
+<rect x="700" y="240" width="192" height="116" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<text class="q" x="718" y="290" >Forecast</text>
+<text class="s" x="718" y="324" >people, money</text>
+<rect x="904" y="240" width="192" height="116" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<text class="q" x="922" y="290" >Decisions</text>
+<text class="s" x="922" y="324" >asks, trust</text>
+<rect x="1108" y="240" width="192" height="116" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<text class="q" x="1126" y="290" >Search</text>
+<text class="s" x="1126" y="324" >team of agents</text>
+<rect x="700" y="376" width="192" height="116" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<text class="q" x="718" y="426" >Interviews</text>
+<text class="s" x="718" y="460" >questions, score</text>
+<rect x="904" y="376" width="192" height="116" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<text class="q" x="922" y="426" >Management</text>
+<text class="s" x="922" y="460" >plans, Chief</text>
+<text class="b" x="1114" y="424" >five slices,</text>
+<text class="s" x="1114" y="452" >one file or more each</text>
+<text class="b" x="816" y="548" >save</text>
+<text class="b" x="1106" y="548" >every save wakes all</text>
+<rect x="700" y="590" width="600" height="130" rx="16" fill="#e8f6ed" stroke="#16a34a" stroke-width="2" />
+<g transform="translate(722 612) scale(1.6666666666666667)" fill="none" stroke="#157a3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></g>
+<text class="n" x="780" y="642" >Store</text>
+<text class="s" x="722" y="684" >SQLite, one table for everything the agents share</text>
+<rect x="1440" y="180" width="432" height="100" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 196) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
+<text class="n" x="1508" y="222" >Grok</text>
+<text class="s" x="1460" y="260" >API key or Grok Build login</text>
+<rect x="1732" y="196" width="124" height="30" rx="15" fill="#fdf3dc" stroke="none" stroke-width="2" /><text class="p m" x="1794.0" y="217" fill="#8a5700">needs a key</text>
+<rect x="1440" y="300" width="432" height="100" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 316) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g>
+<text class="n" x="1508" y="342" >Olostep</text>
+<text class="s" x="1460" y="380" >web search and reading pages</text>
+<rect x="1732" y="316" width="124" height="30" rx="15" fill="#fdf3dc" stroke="none" stroke-width="2" /><text class="p m" x="1794.0" y="337" fill="#8a5700">needs a key</text>
+<rect x="1440" y="420" width="432" height="100" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 436) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6"/></g>
+<text class="n" x="1508" y="462" >Weather and maps</text>
+<text class="s" x="1460" y="500" >Open-Meteo, OpenStreetMap</text>
+<rect x="1772" y="436" width="84" height="30" rx="15" fill="#e8f6ed" stroke="none" stroke-width="2" /><text class="p m" x="1814.0" y="457" fill="#157a3e">no key</text>
+<rect x="1440" y="540" width="432" height="100" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 556) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></g>
+<text class="n" x="1508" y="582" >Mail</text>
+<text class="s" x="1460" y="620" >reads applications, sends after a yes</text>
+<rect x="1708" y="556" width="148" height="30" rx="15" fill="#e9f3fa" stroke="none" stroke-width="2" /><text class="p m" x="1782.0" y="577" fill="#0570a8">you connect it</text>
+<rect x="1440" y="660" width="432" height="100" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 676) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></g>
+<text class="n" x="1508" y="702" >Your data</text>
+<text class="s" x="1460" y="740" >database, Notion, sheet, MCP server</text>
+<rect x="1708" y="676" width="148" height="30" rx="15" fill="#e9f3fa" stroke="none" stroke-width="2" /><text class="p m" x="1782.0" y="697" fill="#0570a8">you connect it</text>
+<rect x="48" y="830" width="300" height="160" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(68 850) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></g>
+<text class="n" x="116" y="876" >Applicant</text>
+<text class="s" x="68" y="914" >opens the call page,</text>
+<text class="s" x="68" y="942" >camera and microphone</text>
+<rect x="464" y="830" width="250" height="160" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(484 850) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.247 7.761a6 6 0 0 1 0 8.478"/><path d="M19.075 4.933a10 10 0 0 1 0 14.134"/><path d="M4.925 19.067a10 10 0 0 1 0-14.134"/><path d="M7.753 16.239a6 6 0 0 1 0-8.478"/><circle cx="12" cy="12" r="2"/></g>
+<text class="n" x="532" y="876" >LiveKit</text>
+<text class="s" x="484" y="914" >carries the call</text>
+<rect x="484" y="940" width="124" height="30" rx="15" fill="#fdf3dc" stroke="none" stroke-width="2" /><text class="p m" x="546.0" y="961" fill="#8a5700">needs a key</text>
+<rect x="840" y="830" width="300" height="160" rx="16" fill="#f1ecfd" stroke="#7c5cdb" stroke-width="2" />
+<g transform="translate(860 850) scale(1.4166666666666667)" fill="none" stroke="#5b3fb8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></g>
+<text class="n" x="908" y="876" >Tom</text>
+<text class="s" x="860" y="914" >the interviewer, runs on</text>
+<text class="s" x="860" y="942" >its own: make interview</text>
+<rect x="1440" y="830" width="432" height="160" rx="16" fill="#fff" stroke="#8a909b" stroke-width="2" />
+<g transform="translate(1460 850) scale(1.4166666666666667)" fill="none" stroke="#4a505c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></g>
+<text class="n" x="1508" y="876" >Mazed Percept-1</text>
+<text class="s" x="1460" y="914" >hears, sees and speaks for Tom</text>
+<rect x="1460" y="940" width="124" height="30" rx="15" fill="#fdf3dc" stroke="none" stroke-width="2" /><text class="p m" x="1522.0" y="961" fill="#8a5700">needs a key</text>
+<text class="b" x="1010" y="808" >answers, score</text>
+</svg>

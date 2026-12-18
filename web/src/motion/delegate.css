@@ -1,0 +1,44 @@
+/* Delegating: the panel on top of Decisions reads as an unlock, not a loss of control.
+ * Each yes fills one FINDR line in accent; at the end it fans out into three nodes and the agent
+ * lands in "Delegated". Helix tokens only; works in light (blue accent) and dark (lime accent). */
+@media (min-width: 901px) { .en-ways.en-ways { --band: 340px } }
+@media (min-width: 1360px) { .en-ways.en-ways { --band: 480px } }
+@media (min-width: 1800px) { .en-ways.en-ways { --band: 560px } }
+
+.en-band { background: var(--accent-soft); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent) }
+.en-head h2:last-child { padding-left: calc(var(--sp-6) + 4px); color: var(--accent-text) }
+
+.en-line { right: calc(var(--band) + 26px) }
+.en-line--done { background: var(--accent); height: 3px; top: 12.5px; border-radius: var(--r-full); transition: right var(--m-slow) var(--spring-soft) }
+.en-stop[data-done] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); animation: en-pop var(--m) var(--spring) }
+
+/* The fan: one line becomes three branch nodes, grey until earned */
+.en-fan { position: absolute; top: 0; right: calc(var(--band) - 8px); width: 40px; height: 28px; fill: var(--surface); stroke: var(--hair-strong); stroke-width: 2; stroke-linecap: round }
+[data-state=alone] .en-fan { stroke: var(--accent); fill: var(--accent) }
+[data-state=alone] .en-fan path { stroke-dasharray: 60; stroke-dashoffset: 60; animation: en-draw var(--m-slow) var(--ease-fluid) forwards }
+[data-state=alone] .en-fan circle { transform-box: fill-box; transform-origin: center; animation: en-node var(--m) var(--spring) both }
+[data-state=alone] .en-fan circle:nth-of-type(2) { animation-delay: 60ms }
+[data-state=alone] .en-fan circle:nth-of-type(3) { animation-delay: 120ms }
+
+/* Delegated: the agent lands past the fan, the reward springs in once with a short glow */
+[data-state=alone] .en-token { transform: translateX(calc(var(--sp-6) + 4px)) }
+.en-right { color: var(--accent-text) }
+[data-state=alone] .en-right { padding: 0 var(--sp-1) 0 var(--sp-2); border-radius: var(--r-full); animation: en-unlock var(--m-spring) var(--spring) both }
+.en-alone { display: flex; gap: var(--sp-1); margin-right: var(--sp-2) }
+.en-alone i { display: flex; align-items: center; gap: 2px; padding: 0 7px; height: 24px; border-radius: var(--r-full); background: var(--accent); color: var(--accent-ink); font-size: var(--fs-sm); font-style: normal; font-variant-numeric: tabular-nums }
+@media (max-width: 1359px) { .en-alone i:nth-last-child(n+2) { display: none } }
+@media (max-width: 900px) { .en-alone { display: none } }
+
+@keyframes en-draw { to { stroke-dashoffset: 0 } }
+@keyframes en-pop { from { transform: translateX(-50%) scale(.5); opacity: 0 } }
+@keyframes en-node { from { transform: scale(.3); opacity: 0 } }
+@keyframes en-unlock {
+  0% { opacity: 0; transform: scale(.7) }
+  40% { opacity: 1; box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 30%, transparent) }
+  100% { transform: none; box-shadow: 0 0 0 0 transparent }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .en-stop[data-done], [data-state=alone] .en-fan path, [data-state=alone] .en-fan circle, [data-state=alone] .en-right { animation: none; stroke-dashoffset: 0 }
+}
+:root.reduced-animations :is(.en-stop[data-done], [data-state=alone] .en-fan path, [data-state=alone] .en-fan circle, [data-state=alone] .en-right) { animation: none; stroke-dashoffset: 0 }

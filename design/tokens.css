@@ -1,0 +1,591 @@
+/*
+ * Helix design tokens: the only place colours, type, spacing, radii, shadows, layers and motion are defined.
+ * Components use these custom properties and never literals (docs/design/README.md, "Tokens").
+ *
+ * Names follow Odin Web's vocabulary where the two overlap (page, surface, ink, muted, hair, hover, ok,
+ * warning, critical, ring), so our web apps speak the same language.
+ *
+ * The appearance settings switch classes on <html> (ThemeService): dark-mode-theme, theme-<accent>,
+ * compact-mode, large-text, high-contrast, reduced-animations. Each class only re-points tokens here. During a season
+ * (core/utils/seasons.ts) a season-<id> class joins them and fills the --festive tokens the shell's decoration uses.
+ */
+
+@layer tokens {
+  :root {
+    color-scheme: light;
+
+    /* Brand: the logo blue. For logos and illustrations; actions use --accent (AA on white). */
+    --brand: #088acd;
+
+    /* Personal data blacked out on a feedback screenshot: black in every theme, as Odin paints it. */
+    --redaction: #000000;
+
+    /* Surfaces, back to front */
+    --page: #f4f5f7;
+    --surface: #ffffff;
+    --surface-2: #f8f9fb;
+    --raised: #ffffff;
+    --overlay: rgb(15 18 24 / 0.32);
+
+    /* Ink */
+    --ink: #15171c;
+    --ink-2: #4a505c;
+    --muted: #7d8390;
+    --ink-inverse: #ffffff;
+
+    /* Lines */
+    --hair: #e7e9ed;
+    --hair-strong: #d5d9e0;
+
+    /* Interaction */
+    --hover: rgb(21 23 28 / 0.045);
+    --pressed: rgb(21 23 28 / 0.08);
+
+    /* Accent: blue, deep enough for white text (AA 5:1) */
+    --accent: #0576b0;
+    --accent-hover: #036699;
+    --accent-pressed: #02598a;
+    --accent-ink: #ffffff;
+    --accent-text: #0570a8;
+    --accent-soft: #e9f3fa;
+    --accent-soft-2: #d6e9f6;
+    --accent-rgb: 5 118 176;
+    --ring: #088acd;
+    --selected: var(--accent-soft);
+
+    /* The five accents as swatches (Einstellungen → Darstellung shows all of them whichever is active) */
+    --swatch-blue: #0576b0;
+    --swatch-green: #13806d;
+    --swatch-orange: #c2560f;
+    --swatch-purple: #7c3fc4;
+    --swatch-pink: #c2185b;
+
+    /* Status: a solid tone for dots and icons, -text for words (AA on surface and on -soft), -soft for fills */
+    --ok: #16a34a;
+    --ok-text: #157a3e;
+    --ok-soft: #e8f6ed;
+    --warning: #e09b12;
+    --warning-text: #8a5700;
+    --warning-soft: #fdf3dc;
+    --serious: #ef7a32;
+    --serious-text: #a84b0f;
+    --serious-soft: #fdeee3;
+    --critical: #e5484d;
+    --critical-text: #c0262d;
+    --critical-soft: #fdecec;
+    --info: #2f7fd8;
+    --info-text: #1d62b3;
+    --info-soft: #eaf2fc;
+    --violet: #7c5cdb;
+    --violet-text: #5b3fb8;
+    --violet-soft: #f1ecfd;
+    --teal: #0d9488;
+    --teal-text: #0b7568;
+    --teal-soft: #e4f6f3;
+    --gray: #8a909b;
+    --gray-text: #4a505c;
+    --gray-soft: #eff1f4;
+
+    /* Type: Inter, self-hosted (src/styles/fonts.css) */
+    --font-sans: 'Inter Variable', Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace;
+    --fs-xs: 11px;
+    --fs-sm: 12px;
+    --fs-md: 13px;
+    --fs-base: 14px;
+    --fs-lg: 16px;
+    --fs-xl: 20px;
+    --fs-2xl: 24px;
+    --fs-3xl: 30px;
+    --lh-tight: 1.25;
+    --lh: 1.45;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+
+    /* Space: a 4 px grid */
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 20px;
+    --sp-6: 24px;
+    --sp-8: 32px;
+    --sp-10: 40px;
+    --sp-12: 48px;
+    --sp-16: 64px;
+
+    /* Radii */
+    --r-xs: 4px;
+    --r-sm: 6px;
+    --r-md: 8px;
+    --r-lg: 12px;
+    --r-xl: 16px;
+    --r-full: 999px;
+
+    /* Elevation: hairline first, shadow only for things that float */
+    --shadow-xs: 0 1px 2px rgb(16 24 40 / 0.05);
+    --shadow-sm: 0 1px 3px rgb(16 24 40 / 0.07), 0 1px 2px rgb(16 24 40 / 0.04);
+    --shadow-md: 0 10px 28px -8px rgb(16 24 40 / 0.16), 0 2px 6px rgb(16 24 40 / 0.06);
+    --shadow-lg: 0 24px 56px -12px rgb(16 24 40 / 0.26), 0 4px 12px rgb(16 24 40 / 0.06);
+
+    /* Toasts: dark and inverted in both themes, like tooltips (docs/redesign/research/design-research.md, 1.4.9) */
+    --toast-bg: #1c1d21;
+    --toast-ink: #f5f5f6;
+    --toast-ink-2: #b4b8c1;
+    --toast-hair: rgb(255 255 255 / 0.12);
+    --toast-hover: rgb(255 255 255 / 0.08);
+
+    /* Layers: one scale for the whole app; CDK overlays (menus, dialogs, drawers) use --z-overlay */
+    --z-sticky: 10;
+    --z-shell: 50;
+    --z-overlay: 1000;
+    --z-toast: 1300;
+    --z-tooltip: 1400;
+    --z-system: 1500;
+    /* The season's decoration (docs/design/README.md, „Festive layer“): its snow behind the page's content, its
+       sleigh, elves and gifts above the shell but under every menu, dialog, drawer and toast */
+    --z-festive-under: -1;
+    --z-festive: 900;
+
+    /* Motion */
+    --dur-fast: 120ms;
+    --dur: 180ms;
+    --dur-slow: 280ms;
+    --ease: cubic-bezier(0.2, 0, 0, 1);
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+    /* Density: standard; .compact-mode tightens it */
+    --control-h: 34px;
+    --control-h-sm: 28px;
+    --control-h-lg: 40px;
+    --row-h: 36px;
+    --row-h-2: 52px;
+    --nav-item-h: 32px;
+    --cell-px: 12px;
+
+    /* Shell */
+    --rail-bg: #fafbfc;
+    --rail-w: 248px;
+    --rail-w-collapsed: 56px;
+    --topbar-h: 0px;
+    --page-px: 24px;
+    /* A record page (`<hx-page record>`) stops growing here, left-aligned beside the rail. Padding included. Auftrag,
+       These pages take the whole width; their reading tabs stop here. */
+    --page-max-record: 1360px;
+    --stage-banner-height: 0px;
+
+    /* Seasonal look: empty outside a season; the season's class fills them (below). The snow falls once per round. */
+    --festive: var(--muted);
+    --festive-text: var(--ink-2);
+    --festive-soft: var(--surface-2);
+    --festive-snow: var(--surface);
+    --festive-snow-edge: var(--hair);
+    /* The page's snow (behind the content): on a light page a soft icy blue, which white alone would not show */
+    --festive-flake: var(--festive-snow);
+    --festive-snow-dur: 9s;
+    /* The decoration's palette (hats, lights, sleigh, elves, gifts, the advent calendar); only drawn in a season */
+    --festive-green: var(--ok);
+    --festive-gold: var(--warning);
+    --festive-fur: var(--surface);
+    --festive-fur-edge: var(--hair);
+    --festive-skin: var(--surface-2);
+    --festive-brown: var(--muted);
+    --festive-ink: var(--ink);
+    --festive-wire: var(--hair-strong);
+    --festive-light-1: var(--critical);
+    --festive-light-2: var(--warning);
+    --festive-light-3: var(--ok);
+    --festive-light-4: var(--info);
+    /* The skeleton's shimmer; at „Volle Weihnachtsstimmung“ a warm festive glow */
+    --skeleton-shine: var(--hair);
+
+    /* What a phone's notch, status bar and home bar cover (0 elsewhere). Helix draws behind them (viewport-fit=cover)
+       and keeps content clear with these. Below the top edge come --safe-top, then the stage banner. */
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
+  }
+
+  /* Dark: near-black layers separated by hairlines, light ink, a lighter accent for text */
+  :root.dark-mode-theme {
+    color-scheme: dark;
+
+    --page: #0d0e10;
+    --rail-bg: #090a0b;
+    --surface: #151619;
+    --surface-2: #1a1c20;
+    --raised: #1d1f23;
+    --overlay: rgb(0 0 0 / 0.55);
+
+    --ink: #ecedef;
+    --ink-2: #aab0ba;
+    --muted: #737985;
+    --ink-inverse: #15171c;
+
+    --hair: #25282d;
+    --hair-strong: #33373e;
+
+    --hover: rgb(255 255 255 / 0.05);
+    --pressed: rgb(255 255 255 / 0.09);
+
+    --accent: #1680bf;
+    --accent-hover: #2290d1;
+    --accent-pressed: #1272ab;
+    --accent-text: #59b5f3;
+    --accent-soft: rgb(34 144 209 / 0.16);
+    --accent-soft-2: rgb(34 144 209 / 0.26);
+    --accent-rgb: 22 128 191;
+    --ring: #59b5f3;
+
+    --ok: #2fbf68;
+    --ok-text: #5bd38a;
+    --ok-soft: rgb(47 191 104 / 0.14);
+    --warning: #f0b232;
+    --warning-text: #f3c35e;
+    --warning-soft: rgb(240 178 50 / 0.14);
+    --serious: #f38b4a;
+    --serious-text: #f6a473;
+    --serious-soft: rgb(243 139 74 / 0.14);
+    --critical: #f0575c;
+    --critical-text: #ff8589;
+    --critical-soft: rgb(240 87 92 / 0.15);
+    --info: #4c97ec;
+    --info-text: #7db4f3;
+    --info-soft: rgb(76 151 236 / 0.15);
+    --violet: #9a7ef0;
+    --violet-text: #b9a5f6;
+    --violet-soft: rgb(154 126 240 / 0.16);
+    --teal: #2cc2b0;
+    --teal-text: #5fd6c7;
+    --teal-soft: rgb(44 194 176 / 0.14);
+    --gray: #7d838e;
+    --gray-text: #aab0ba;
+    --gray-soft: rgb(255 255 255 / 0.07);
+
+    --toast-bg: #2a2c31;
+    --toast-hair: rgb(255 255 255 / 0.1);
+
+    --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-sm: 0 1px 3px rgb(0 0 0 / 0.45);
+    --shadow-md: 0 12px 32px -8px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.04);
+    --shadow-lg: 0 28px 64px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgb(255 255 255 / 0.05);
+  }
+
+  /* Weihnachten: a deep red, quiet enough for a whole month; text AA on its soft fill */
+  :root.season-christmas {
+    --festive: #c0392b;
+    --festive-text: #a3231c;
+    --festive-soft: #f9e7e5;
+    /* Snow on a light page: icy white with a blue-grey rim, so it reads on white and on --page */
+    --festive-snow: #ffffff;
+    --festive-snow-edge: #8ea5c0;
+    --festive-flake: #cddbec;
+    --festive-green: #23774a;
+    --festive-gold: #e3a21a;
+    --festive-fur: #ffffff;
+    --festive-fur-edge: #c9ced6;
+    --festive-skin: #f3c9a4;
+    --festive-brown: #94592c;
+    --festive-ink: #2b2118;
+    --festive-wire: #3f5a48;
+    --festive-light-1: #e5484d;
+    --festive-light-2: #f0b429;
+    --festive-light-3: #2fa36b;
+    --festive-light-4: #3b82d6;
+  }
+
+  :root.season-christmas.festive-full {
+    --skeleton-shine: #f6d7d3;
+  }
+
+  :root.season-christmas.dark-mode-theme {
+    --festive: #e5534b;
+    --festive-text: #ff8f87;
+    --festive-soft: rgb(229 83 75 / 0.14);
+    --festive-snow: rgb(255 255 255 / 0.85);
+    --festive-snow-edge: rgb(255 255 255 / 0.3);
+    --festive-flake: rgb(255 255 255 / 0.8);
+    --festive-green: #3fb37a;
+    --festive-gold: #f2c14e;
+    --festive-fur: #f2f3f5;
+    --festive-fur-edge: rgb(255 255 255 / 0);
+    --festive-skin: #e7b892;
+    --festive-brown: #a8703f;
+    --festive-ink: #1b1510;
+    --festive-wire: #7d9686;
+    --festive-light-1: #ff6b6b;
+    --festive-light-2: #ffd25e;
+    --festive-light-3: #4fd18f;
+    --festive-light-4: #6aa9ff;
+  }
+
+  :root.season-christmas.festive-full.dark-mode-theme {
+    --skeleton-shine: rgb(229 83 75 / 0.22);
+  }
+
+  /* Accent colours (Einstellungen → Darstellung). Each stays AA with white text. */
+  :root.theme-green {
+    --accent: #13806d;
+    --accent-hover: #0f6e5e;
+    --accent-pressed: #0c5c4e;
+    --accent-text: #11796a;
+    --accent-soft: #e6f4f1;
+    --accent-soft-2: #cde9e3;
+    --accent-rgb: 19 128 109;
+    --ring: #1b9c85;
+  }
+
+  :root.theme-orange {
+    --accent: #c2560f;
+    --accent-hover: #a9490b;
+    --accent-pressed: #923f09;
+    --accent-text: #b04e0d;
+    --accent-soft: #fdf0e6;
+    --accent-soft-2: #fadcc6;
+    --accent-rgb: 194 86 15;
+    --ring: #ff8c42;
+  }
+
+  :root.theme-purple {
+    --accent: #7c3fc4;
+    --accent-hover: #6c34ad;
+    --accent-pressed: #5d2b96;
+    --accent-text: #7438b8;
+    --accent-soft: #f3ecfc;
+    --accent-soft-2: #e5d6f8;
+    --accent-rgb: 124 63 196;
+    --ring: #9f5de1;
+  }
+
+  :root.theme-pink {
+    --accent: #c2185b;
+    --accent-hover: #a8144f;
+    --accent-pressed: #911144;
+    --accent-text: #b8175a;
+    --accent-soft: #fce8f0;
+    --accent-soft-2: #f8cfdf;
+    --accent-rgb: 194 24 91;
+    --ring: #e91e63;
+  }
+
+  :root.dark-mode-theme.theme-green {
+    --accent-text: #4fc8b0;
+    --accent-soft: rgb(27 156 133 / 0.16);
+    --accent-soft-2: rgb(27 156 133 / 0.26);
+  }
+
+  :root.dark-mode-theme.theme-orange {
+    --accent-text: #ffa86b;
+    --accent-soft: rgb(255 140 66 / 0.15);
+    --accent-soft-2: rgb(255 140 66 / 0.25);
+  }
+
+  :root.dark-mode-theme.theme-purple {
+    --accent-text: #c29bf2;
+    --accent-soft: rgb(159 93 225 / 0.18);
+    --accent-soft-2: rgb(159 93 225 / 0.28);
+  }
+
+  :root.dark-mode-theme.theme-pink {
+    --accent-text: #ff7aa8;
+    --accent-soft: rgb(233 30 99 / 0.16);
+    --accent-soft-2: rgb(233 30 99 / 0.26);
+  }
+
+  /* Kompakter Modus: denser rows and controls, same type */
+  /*
+   * A light island in dark mode: an element with `hx-hell` shows its content on white with light ink, for reading
+   * (Index: „Immer hell lesen“ in the settings). Only the colours return to light; size, spacing and motion stay.
+   */
+  :root.dark-mode-theme .hx-hell {
+    color-scheme: light;
+    --page: #f4f5f7;
+    --surface: #ffffff;
+    --surface-2: #f8f9fb;
+    --raised: #ffffff;
+    --overlay: rgb(15 18 24 / 0.32);
+    --ink: #15171c;
+    --ink-2: #4a505c;
+    --muted: #7d8390;
+    --ink-inverse: #ffffff;
+    --hair: #e7e9ed;
+    --hair-strong: #d5d9e0;
+    --hover: rgb(21 23 28 / 0.045);
+    --pressed: rgb(21 23 28 / 0.08);
+    --accent: #0576b0;
+    --accent-hover: #036699;
+    --accent-pressed: #02598a;
+    --accent-text: #0570a8;
+    --accent-soft: #e9f3fa;
+    --accent-soft-2: #d6e9f6;
+    --accent-rgb: 5 118 176;
+    --ring: #088acd;
+    --ok: #16a34a;
+    --ok-text: #157a3e;
+    --ok-soft: #e8f6ed;
+    --warning: #e09b12;
+    --warning-text: #8a5700;
+    --warning-soft: #fdf3dc;
+    --serious: #ef7a32;
+    --serious-text: #a84b0f;
+    --serious-soft: #fdeee3;
+    --critical: #e5484d;
+    --critical-text: #c0262d;
+    --critical-soft: #fdecec;
+    --info: #2f7fd8;
+    --info-text: #1d62b3;
+    --info-soft: #eaf2fc;
+    --violet: #7c5cdb;
+    --violet-text: #5b3fb8;
+    --violet-soft: #f1ecfd;
+    --teal: #0d9488;
+    --teal-text: #0b7568;
+    --teal-soft: #e4f6f3;
+    --gray: #8a909b;
+    --gray-text: #4a505c;
+    --gray-soft: #eff1f4;
+    --shadow-xs: 0 1px 2px rgb(16 24 40 / 0.05);
+    --shadow-sm: 0 1px 3px rgb(16 24 40 / 0.07), 0 1px 2px rgb(16 24 40 / 0.04);
+    --shadow-md: 0 10px 28px -8px rgb(16 24 40 / 0.16), 0 2px 6px rgb(16 24 40 / 0.06);
+    --shadow-lg: 0 24px 56px -12px rgb(16 24 40 / 0.26), 0 4px 12px rgb(16 24 40 / 0.06);
+  }
+
+  :root.dark-mode-theme.theme-green .hx-hell {
+    --accent: #13806d;
+    --accent-hover: #0f6e5e;
+    --accent-pressed: #0c5c4e;
+    --accent-text: #11796a;
+    --accent-soft: #e6f4f1;
+    --accent-soft-2: #cde9e3;
+    --accent-rgb: 19 128 109;
+    --ring: #1b9c85;
+  }
+
+  :root.dark-mode-theme.theme-orange .hx-hell {
+    --accent: #c2560f;
+    --accent-hover: #a9490b;
+    --accent-pressed: #923f09;
+    --accent-text: #b04e0d;
+    --accent-soft: #fdf0e6;
+    --accent-soft-2: #fadcc6;
+    --accent-rgb: 194 86 15;
+    --ring: #ff8c42;
+  }
+
+  :root.dark-mode-theme.theme-purple .hx-hell {
+    --accent: #7c3fc4;
+    --accent-hover: #6c34ad;
+    --accent-pressed: #5d2b96;
+    --accent-text: #7438b8;
+    --accent-soft: #f3ecfc;
+    --accent-soft-2: #e5d6f8;
+    --accent-rgb: 124 63 196;
+    --ring: #9f5de1;
+  }
+
+  :root.dark-mode-theme.theme-pink .hx-hell {
+    --accent: #c2185b;
+    --accent-hover: #a8144f;
+    --accent-pressed: #911144;
+    --accent-text: #b8175a;
+    --accent-soft: #fce8f0;
+    --accent-soft-2: #f8cfdf;
+    --accent-rgb: 194 24 91;
+    --ring: #e91e63;
+  }
+
+  :root.high-contrast.dark-mode-theme .hx-hell {
+    --ink: #000000;
+    --ink-2: #1f232a;
+    --muted: #3d434d;
+    --hair: #8a919c;
+    --hair-strong: #4f5660;
+    --accent-text: #034f7c;
+  }
+
+  :root.compact-mode {
+    --control-h: 30px;
+    --control-h-sm: 26px;
+    --control-h-lg: 34px;
+    --row-h: 32px;
+    --row-h-2: 44px;
+    --nav-item-h: 30px;
+    --cell-px: 8px;
+    --page-px: 16px;
+  }
+
+  /* A finger as the pointer (phones, tablets): controls and navigation rows grow to touch size; compact mode, set on
+     purpose, keeps its own sizes. */
+  @media (pointer: coarse) {
+    :root:not(.compact-mode) {
+      --control-h: 44px;
+      --control-h-sm: 36px;
+      --control-h-lg: 48px;
+      --nav-item-h: 44px;
+    }
+  }
+
+  /* Große Schrift: one step up across the scale */
+  :root.large-text {
+    --fs-xs: 12px;
+    --fs-sm: 13px;
+    --fs-md: 15px;
+    --fs-base: 16px;
+    --fs-lg: 18px;
+    --fs-xl: 22px;
+    --fs-2xl: 26px;
+    --fs-3xl: 32px;
+    --control-h: 38px;
+    --row-h: 42px;
+    --row-h-2: 60px;
+  }
+
+  /* Hoher Kontrast: darker ink and lines, no faint text */
+  :root.high-contrast {
+    --ink: #000000;
+    --ink-2: #1f232a;
+    --muted: #3d434d;
+    --hair: #8a919c;
+    --hair-strong: #4f5660;
+    --accent-text: #034f7c;
+  }
+
+  :root.high-contrast.dark-mode-theme {
+    --ink: #ffffff;
+    --ink-2: #e3e6ea;
+    --muted: #c3c8cf;
+    --hair: #6c737e;
+    --hair-strong: #9aa1ab;
+    --accent-text: #8fd0f7;
+  }
+
+  /* Bewegung reduzieren: the setting or the OS preference */
+  :root.reduced-animations {
+    --dur-fast: 0.01ms;
+    --dur: 0.01ms;
+    --dur-slow: 0.01ms;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --dur-fast: 0.01ms;
+      --dur: 0.01ms;
+      --dur-slow: 0.01ms;
+    }
+  }
+
+  /* Below 1024 px the rail is a drawer and a slim top bar holds the menu button */
+  @media (max-width: 1023px) {
+    :root {
+      --topbar-h: 52px;
+    }
+  }
+
+  @media (max-width: 720px) {
+    :root {
+      --page-px: 16px;
+    }
+  }
+}

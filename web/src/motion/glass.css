@@ -1,0 +1,22 @@
+/* Glass for dialogs: a lens that blurs and bends the page behind it, popping in on a spring.
+ * Pages, panels and the rail stay on the plain Helix surfaces (design/README.md: no gradients). Works in light and dark. */
+:root{
+  --glass-tint:color-mix(in srgb,var(--surface) 68%,transparent);
+  --glass-edge:rgb(255 255 255 / .7);
+}
+.dark-mode-theme{
+  --glass-tint:color-mix(in srgb,var(--surface) 62%,transparent);
+  --glass-edge:rgb(255 255 255 / .07);
+}
+
+.m-glass--lens,dialog.aw-dialog{
+  background:var(--glass-tint);
+  -webkit-backdrop-filter:blur(20px) saturate(1.8);
+  backdrop-filter:blur(20px) saturate(1.8);
+  backdrop-filter:url(#m-refract) blur(20px) saturate(1.8);
+  box-shadow:var(--shadow-lg),inset 0 1px 0 var(--glass-edge),inset 0 0 0 1px var(--glass-edge);
+}
+dialog.aw-dialog[open]{animation:m-pop var(--m-spring) var(--spring) both}
+dialog.aw-dialog[open]::backdrop{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:m-fade var(--m) var(--ease-fluid) both}
+@keyframes m-pop{from{opacity:0;transform:translateY(12px) scale(.94)}}
+@keyframes m-fade{from{opacity:0}}

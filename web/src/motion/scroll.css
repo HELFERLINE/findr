@@ -1,0 +1,21 @@
+/* Scroll reveals: blocks below the fold wait a little lower and see-through, then rise in once. */
+.m-out{opacity:0;transform:translateY(16px)}
+.m-out.m-in{opacity:1;transform:none;transition:opacity 220ms cubic-bezier(.2,.8,.2,1),transform 260ms cubic-bezier(.2,.8,.2,1)}
+
+/* Row hover: a soft accent fill sweeps across the cells left to right, an accent edge grows on the first cell */
+:where(.hx-table) tbody td{position:relative}
+:where(.hx-table) tbody td::after{content:"";position:absolute;inset:0;pointer-events:none;background:rgb(var(--accent-rgb) / .07);clip-path:inset(0 100% 0 0);transition:clip-path var(--m) var(--ease-fluid)}
+:where(.hx-table) tbody td:first-child::before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:2px;border-radius:var(--r-xs);background:var(--accent);transform:scaleY(0);transition:transform var(--m) var(--spring)}
+:where(.hx-table) tbody tr:hover td::after{clip-path:inset(0 0 0 0)}
+:where(.hx-table) tbody tr:hover td:first-child::before{transform:scaleY(1)}
+:where(.hx-table) tbody tr:hover td:nth-child(2)::after{transition-delay:25ms}
+:where(.hx-table) tbody tr:hover td:nth-child(3)::after{transition-delay:50ms}
+:where(.hx-table) tbody tr:hover td:nth-child(4)::after{transition-delay:75ms}
+:where(.hx-table) tbody tr:hover td:nth-child(n+5)::after{transition-delay:100ms}
+:where([class^="bo-"],[class*=" bo-"],[class^="ofm"],[class*=" ofm"]) .hx-table tbody td::after,
+:where([class^="bo-"],[class*=" bo-"],[class^="ofm"],[class*=" ofm"]) .hx-table tbody td::before{content:none}
+
+/* Links: the underline draws in from the left and leaves to the right (instead of popping in) */
+:where(.hx-link,.hx-cell-link):not(:root.emphasize-links *){position:relative;text-decoration:none!important}
+:where(.hx-link,.hx-cell-link):not(:root.emphasize-links *)::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(.0001);transform-origin:right;transition:transform var(--m) var(--ease-fluid);pointer-events:none}
+:where(.hx-link,.hx-cell-link):not(:root.emphasize-links *):is(:hover,:focus-visible)::after{transform:scaleX(1);transform-origin:left}

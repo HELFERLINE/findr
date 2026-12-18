@@ -1,0 +1,45 @@
+/* Numbered mono panel headers, the same rhythm as the kiosk ("01  Agent team"). */
+
+.cast { counter-reset: cast; }
+.cast .hx-panel > .hx-panel__header { flex-wrap: wrap; }
+.cast .hx-panel > .hx-panel__header > .hx-panel__title {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  flex: 1 0 auto;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  letter-spacing: .04em;
+  color: var(--ink-2);
+  text-overflow: ellipsis;
+  text-transform: none;
+  text-wrap: nowrap;
+  white-space: nowrap;
+}
+.cast .hx-panel > .hx-panel__header > .hx-panel__title::before { flex: none; }
+.cast .hx-panel__title > .hx-row { flex-wrap: nowrap; min-width: 0; }
+.cast .hx-panel > .hx-panel__header > .hx-panel__title::before {
+  counter-increment: cast;
+  content: counter(cast, decimal-leading-zero);
+  margin-inline-end: .5em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* One sentence and one action when a panel has nothing to show. */
+.hx-empty { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.hx-empty p { margin: 0; color: var(--ink-2); }
+
+/* Team title matches the other pages: plain, not the old colour wash. */
+.bo-page.cast h1.neon {
+  background: none; color: var(--ink); -webkit-text-fill-color: var(--ink);
+  filter: none; animation: none; font-weight: var(--fw-light); letter-spacing: -.01em;
+}
+.bo-page.cast .bo-figures span {
+  font-family: var(--font-mono); font-size: var(--fs-sm); letter-spacing: .04em; color: var(--muted);
+}

@@ -1,0 +1,6 @@
+/* The Findr logo (FindrLogo.tsx): one colour on light ground; white with a lime light on dark ground. */
+.findr-logo{display:block;flex:none;overflow:visible}
+.dark-mode-theme .findr-logo,.findr-logo--on-dark{color:#fff}
+.dark-mode-theme .findr-logo__light,.findr-logo--on-dark .findr-logo__light{fill:#D4FF00}
+.kiosk-brand{display:block;flex:none;color:var(--ink)}
+@media(max-width:900px){.kiosk-brand .findr-logo{height:28px;width:auto}}

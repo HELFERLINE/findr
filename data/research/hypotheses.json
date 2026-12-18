@@ -1,0 +1,23 @@
+{
+  "_doc": "Rule fallback for the Researcher: demand drivers per profile. test = which company-data check (see suche_research.FEATURES), direction +1/-1, prior_pct = typical size before any evidence (a prior, not a finding), query = web search for studies and statistics.",
+  "food-rider": [
+    {"key": "rain", "name": "Rain (monsoon)", "test": "rain", "direction": 1, "prior_pct": 10, "season": [1, 12], "mechanism": "People stay in during monsoon showers and order food home; riders are slower on wet roads.", "keywords": ["rain", "monsoon", "weather", "shower"], "query": "food delivery orders rain weather effect study percent"},
+    {"key": "holiday", "name": "Public holidays", "test": "holiday", "direction": 1, "prior_pct": 8, "season": null, "mechanism": "Kitchens and canteens are closed and people are at home, so they order in.", "keywords": ["holiday", "feiertag", "sunday", "sonntag"], "query": "food delivery orders public holiday record Singapore"},
+    {"key": "school_holiday", "name": "School holidays (families away)", "test": "school_holiday", "direction": -1, "prior_pct": 6, "season": null, "mechanism": "Families travel during school holidays; fewer households order in the city.", "keywords": ["ferien", "holiday", "urlaub", "summer", "sommer"], "query": "food delivery demand school holidays families travel Singapore"},
+    {"key": "semester_break", "name": "University break (fewer student riders)", "test": "semester_break", "metric": "available_staff", "direction": -1, "prior_pct": 10, "season": null, "mechanism": "Most riders are students; in exam weeks and semester breaks many leave town or stop riding, so supply drops.", "keywords": ["student", "studierende", "semester", "rider"], "query": "students part-time food delivery riders share Singapore"},
+    {"key": "payday", "name": "Payday (start of month)", "test": "payday", "direction": 1, "prior_pct": 5, "season": null, "mechanism": "Wages arrive around the 1st; discretionary spending such as takeaway rises in the first days of the month.", "keywords": ["payday", "gehalt", "monatsanfang", "month"], "query": "food delivery orders payday start of month spending effect"},
+    {"key": "events", "name": "Big events in town", "test": "events", "direction": 1, "prior_pct": 7, "season": null, "mechanism": "Races, festivals and big concerts bring crowds; nearby restaurants and hotels order more and streets are busy.", "keywords": ["event", "festival", "concert", "race", "match"], "query": "Singapore Grand Prix visitors restaurants food delivery orders"}
+  ],
+  "zustellung": [
+    {"key": "black_friday", "name": "Black Friday and Christmas peak", "test": "christmas_peak", "direction": 1, "prior_pct": 40, "season": [11, 12], "mechanism": "Online shopping peaks from Black Friday to Christmas; parcel volume per route rises sharply.", "keywords": ["black friday", "weihnacht", "paket", "parcel"], "query": "Paketmengen Weihnachten Black Friday Österreich Anstieg Prozent Post"},
+    {"key": "holiday", "name": "Public holidays", "test": "holiday", "direction": -1, "prior_pct": 15, "season": null, "mechanism": "No delivery on public holidays; volume shifts to the day before and after.", "keywords": ["feiertag", "holiday"], "query": "Paketzustellung Feiertag Mehrmenge Österreich"}
+  ],
+  "rettung": [
+    {"key": "flu", "name": "Flu season", "test": "flu", "direction": 1, "prior_pct": 15, "season": [12, 3], "mechanism": "Influenza waves raise emergency calls and patient transports.", "keywords": ["grippe", "influenza", "einsätze", "transport"], "query": "Grippewelle Rettungseinsätze Anstieg Österreich Prozent"},
+    {"key": "heat", "name": "Heat waves", "test": "heat", "direction": 1, "prior_pct": 10, "season": [6, 8], "mechanism": "Heat stresses old and sick people; ambulance calls rise on hot days.", "keywords": ["hitze", "heat", "einsätze"], "query": "Hitzewelle Rettungseinsätze Anstieg Wien Prozent"}
+  ],
+  "pv-monteur": [
+    {"key": "season", "name": "Installation season (spring to autumn)", "test": "warm", "direction": 1, "prior_pct": 30, "season": [3, 10], "mechanism": "Roofs are installed in dry, mild months; winter slows work.", "keywords": ["saison", "montage", "winter"], "query": "Photovoltaik Montage Saison Winter Auftragslage Österreich"},
+    {"key": "subsidy", "name": "Subsidy calls (Fördercall)", "test": "none", "direction": 1, "prior_pct": 25, "season": [3, 6], "mechanism": "When a federal PV subsidy call opens, orders jump; installations follow weeks later.", "keywords": ["förder", "subsidy", "call"], "query": "PV Förderung Fördercall 2026 Österreich Nachfrage Photovoltaik"}
+  ]
+}

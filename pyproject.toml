@@ -1,0 +1,23 @@
+[project]
+name = "hacker-tom"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "fastmcp",
+    "httpx",
+    "livekit-agents[lemonslice]>=1.8",
+    "livekit-api>=2.0.1",
+    "python-dotenv>=1.2.4",
+    "livekit-plugins-mazed",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.uv.sources]
+livekit-plugins-mazed = { url = "https://percept.mazed.ai/downloads/livekit_plugins_mazed-0.1.0-py3-none-any.whl" }

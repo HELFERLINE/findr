@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Findr</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Before the first paint, so no page flashes in the wrong mode. Same rule as src/theme.ts.
+      {
+        const mode = localStorage.getItem('ht-mode')
+        if (mode !== 'light') document.documentElement.classList.add('dark-mode-theme')
+      }
+    </script>
+    <style>
+      /* --page of design/tokens.css, until the style sheet is there */
+      html { background: #f4f5f7; color-scheme: light }
+      html.dark-mode-theme { background: #0d0e10; color-scheme: dark }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

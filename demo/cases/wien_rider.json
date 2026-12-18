@@ -1,0 +1,172 @@
+{
+  "signals": {
+    "market": [
+      {
+        "source": "Wirtschaftskammer Wien",
+        "metric": "lieferdienst_nachfrage",
+        "value": null,
+        "period": "2026-Q4",
+        "url": "https://www.wko.at/wien/",
+        "note": "Restaurants report a rising share of delivery orders in winter, peaks Friday to Sunday evenings. (demo data, confidence medium)"
+      },
+      {
+        "source": "Stadt Wien, Radverkehr",
+        "metric": "radwege_ausbau",
+        "value": null,
+        "period": "2027",
+        "url": "https://www.wien.gv.at/verkehr/radfahren/",
+        "note": "New bike lanes in Leopoldstadt and Favoriten shorten delivery times, a 15-minute radius per district is realistic. (demo data, confidence medium)"
+      },
+      {
+        "source": "Statistik Austria",
+        "metric": "haushalte_wien",
+        "value": 960000,
+        "period": "2025",
+        "url": "https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/haushalte-familien-lebensformen",
+        "note": "About 960,000 households in Vienna, the many single households order more often than average. (demo data, confidence medium)"
+      },
+      {
+        "source": "vida Gewerkschaft",
+        "metric": "kv_fahrradzustellung",
+        "value": null,
+        "period": "2027",
+        "url": "https://www.vida.at/",
+        "note": "The bike courier collective agreement is renegotiated in early 2027, wage as a lever against churn. (demo data, confidence low)"
+      }
+    ],
+    "jobs": [
+      {
+        "source": "Foodora Karriere",
+        "metric": "offene_stellen",
+        "value": 60,
+        "period": "2026-12",
+        "url": "https://www.foodora.at/contents/rider",
+        "note": "Foodora is constantly hiring riders in Vienna, flexible shifts, own bike or e-bike. (demo data)"
+      },
+      {
+        "source": "Wolt Courier",
+        "metric": "offene_stellen",
+        "value": 45,
+        "period": "2026-12",
+        "url": "https://explore.wolt.com/de/aut/couriers",
+        "note": "Wolt recruits couriers as freelancers, bonus for evening shifts. (demo data)"
+      },
+      {
+        "source": "karriere.at",
+        "metric": "offene_stellen",
+        "value": 38,
+        "period": "2026-12",
+        "url": "https://www.karriere.at/jobs/fahrradbote/wien",
+        "note": "About 38 ads for bike couriers and riders in Vienna, mostly part-time. (demo data)"
+      },
+      {
+        "source": "AMS eJob-Room",
+        "metric": "offene_stellen",
+        "value": 22,
+        "period": "2026-12",
+        "url": "https://jobs.ams.at/public/emps/jobs?query=Fahrradbote&location=Wien",
+        "note": "About 22 AMS ads for bike delivery, wage from €1,900 gross full-time. (demo data)"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "name": "M. K.",
+      "role": "Rider, cargo bike",
+      "region": "Vienna 2, Leopoldstadt",
+      "source": "Demo: willhaben Jobs",
+      "source_url": "https://www.willhaben.at/jobs/suche?keyword=fahrradbote&location=wien",
+      "why": "Looking for evening shifts as a bike courier, lives at Praterstern, 10 minutes to anywhere in the 2nd district.",
+      "message": "Hallo, wir suchen ab Jänner Rider für den 2. Bezirk, Schichten am Abend und Wochenende, Rad oder E-Bike. Deine Anzeige passt genau. Hast du Zeit für ein kurzes Gespräch?"
+    },
+    {
+      "name": "A. D.",
+      "role": "Rider, e-bike, 2 years of experience",
+      "region": "Vienna 10, Favoriten",
+      "source": "Demo: LinkedIn",
+      "source_url": "https://www.linkedin.com/search/results/people/?keywords=rider%20wien%20foodora",
+      "why": "Two years of delivery for a delivery service, knows Favoriten, wants more fixed hours.",
+      "message": "Hallo, wir bauen in Favoriten ein fixes Rider-Team auf, mit planbaren Schichten und Anstellung. Mit deiner Erfahrung wärst du ideal. Magst du dich kurz melden?"
+    },
+    {
+      "name": "Studierende TU Wien, Jobbörse",
+      "role": "Students, side job",
+      "region": "Vienna 4, Wieden",
+      "source": "Demo: University job board",
+      "source_url": "https://www.tuwien.at/studium/jobs-und-karriere",
+      "why": "Many students look for evening side jobs, 15 minutes by bike to Favoriten.",
+      "message": "Liebes Team, wir suchen Studierende für flexible Rider-Schichten am Abend in Wien 2, 10 und 15. Dürfen wir unser Inserat in eurer Jobbörse posten?"
+    },
+    {
+      "name": "S. T.",
+      "role": "Bike courier",
+      "region": "Vienna 15, Rudolfsheim-Fünfhaus",
+      "source": "Demo: AMS eJob-Room CV",
+      "source_url": "https://jobs.ams.at/public/emps/",
+      "why": "Public AMS profile, bike courier, available now, lives near Westbahnhof.",
+      "message": "Hallo, wir suchen ab sofort Rider für den 15. Bezirk, Anstellung nach KV, Schichten nach Wunsch. Hättest du Interesse?"
+    },
+    {
+      "name": "Radlobby Wien",
+      "role": "Community of active cyclists",
+      "region": "Vienna",
+      "source": "Demo: Club",
+      "source_url": "https://www.radlobby.at/wien",
+      "why": "Large community of everyday cyclists, newsletter with a jobs section.",
+      "message": "Liebes Radlobby-Team, wir suchen Rider mit fairer Anstellung in Wien 2, 10 und 15. Dürfen wir einen kurzen Hinweis in euren Newsletter stellen?"
+    },
+    {
+      "name": "J. P.",
+      "role": "Former rider, wants to return",
+      "region": "Vienna 10, Favoriten",
+      "source": "Demo: Facebook group",
+      "source_url": "https://www.facebook.com/groups/jobsinwien/",
+      "why": "Posts in a Vienna job group, was a rider, wants part-time with fixed hours, only mornings.",
+      "message": "Hallo, du suchst Teilzeit mit fixen Stunden: genau das bieten wir in Favoriten ab Jänner. Magst du kurz telefonieren?"
+    },
+    {
+      "name": "Fahrradwerkstatt WUK",
+      "role": "Workshop with people from the cycling scene",
+      "region": "Vienna 9, Alsergrund",
+      "source": "Demo: Club",
+      "source_url": "https://www.wuk.at/",
+      "why": "Open bike workshop, contact to people with their own bike and repair skills.",
+      "message": "Hallo WUK-Team, wir suchen Rider, die ihr Rad selbst warten können. Dürfen wir einen Aushang in der Werkstatt machen?"
+    },
+    {
+      "name": "L. B.",
+      "role": "Cargo bike rider, part-time",
+      "region": "Vienna 15, Rudolfsheim-Fünfhaus",
+      "source": "Demo: Instagram",
+      "source_url": "https://www.instagram.com/explore/tags/fahrradkurierwien/",
+      "why": "Regularly posts rides as a courier, profile says she wants new clients.",
+      "message": "Hallo, wir suchen erfahrene Kurierinnen für den 15. Bezirk, mit Lastenrad-Option und Anstellung. Interesse an einem kurzen Gespräch?"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Demo: Foodora Austria",
+      "region": "Vienna",
+      "source_url": "https://www.foodora.at/contents/rider",
+      "note": "Constantly hiring riders in all districts, employees and freelancers."
+    },
+    {
+      "name": "Demo: Wolt Wien",
+      "region": "Vienna",
+      "source_url": "https://explore.wolt.com/de/aut/couriers",
+      "note": "Couriers as freelancers, bonus for evening shifts in winter."
+    },
+    {
+      "name": "Demo: Lieferando Wien",
+      "region": "Vienna",
+      "source_url": "https://www.lieferando.at/",
+      "note": "Own driver fleet, hiring in Favoriten and Leopoldstadt."
+    },
+    {
+      "name": "Demo: Veloce Fahrradbotendienst",
+      "region": "Vienna",
+      "source_url": "https://www.veloce.at/",
+      "note": "B2B bike courier, hiring 5 couriers with cargo bikes."
+    }
+  ]
+}

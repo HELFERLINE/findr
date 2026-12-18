@@ -1,0 +1,93 @@
+/* Dashboard → Expansion. One colour: the accent is people, its filled part are the ones already hired. */
+.xp{--xp-live:var(--ok);--xp-launching:var(--info);--xp-planned:var(--violet);--xp-evaluating:var(--warning);--xp-none:var(--gray);display:flex;flex-direction:column;gap:var(--sp-4)}
+.xp-bar{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-4)}
+.xp-chips{display:flex;flex-wrap:wrap;gap:var(--sp-1)}
+.xp-chips .hx-chip{cursor:pointer}
+.xp-chips .hx-chip[aria-pressed=true]{border-color:var(--accent);color:var(--accent-text)}
+
+/* What opens next: a place, how soon, how many people are missing. */
+.xp-next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3)}
+.xp-find{position:relative;border:1px solid var(--hair-strong);border-radius:var(--r-lg);background:var(--surface)}
+.xp-find:hover,.xp-find[data-on]{border-color:var(--accent)}
+.xp-find button{display:grid;gap:var(--sp-1);width:100%;padding:var(--sp-4);border:0;border-radius:inherit;background:none;color:var(--ink);font:inherit;text-align:start;cursor:pointer}
+.xp-find button > b{font-size:var(--fs-xl);font-weight:var(--fw-semibold);line-height:1.25}
+.xp-find button > span{color:var(--ink-2)}
+.xp-find strong{color:var(--ink);font-weight:var(--fw-semibold)}
+.xp-find .xp-staffed{margin-top:var(--sp-2)}
+.xp-live{display:inline-flex;align-items:center;gap:2px;padding:1px 4px 1px 8px;border-radius:var(--r-full);background:var(--accent-soft);color:var(--accent-text);font-size:var(--fs-sm);font-weight:var(--fw-medium);text-decoration:none;white-space:nowrap}
+.xp-live:hover{background:var(--accent);color:var(--accent-ink)}
+.xp-find .xp-live{position:absolute;right:var(--sp-4);top:calc(var(--sp-4) + 30px)}
+.xp-staffed{display:block;height:6px;border-radius:var(--r-full);background:rgb(var(--accent-rgb) / .2);overflow:hidden}
+.xp-staffed i{display:block;height:100%;border-radius:inherit;background:var(--accent)}
+
+/* The marks of the agent map belong to the Dashboard; here the map holds the places and nothing else. */
+.xp-map{position:relative}
+.xp-map :is(.live__legend,.live__feed,.live__dot,.live__pulse,.live__halo,.live__town,.funnel){display:none}
+.xp-map .live__zoom{top:var(--sp-2)}
+.xp-shapes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.xp-land{fill:var(--accent);fill-opacity:.06;stroke:var(--accent);stroke-opacity:.3;animation:xp-land .6s var(--ease-out) both}
+@keyframes xp-land{from{opacity:0}}
+.xp-miss{fill:var(--accent);fill-opacity:.22;stroke:var(--accent);stroke-width:1.5}
+.xp-has{fill:var(--accent)}
+.xp-place{pointer-events:none}
+.xp-place[data-open],.xp-place[data-lit]{pointer-events:auto;cursor:pointer}
+.xp-mark{transform:scale(0);opacity:0;transition:transform .55s var(--spring),opacity .3s var(--ease-out)}
+.xp-place[data-lit] .xp-mark,.xp-place[data-open] .xp-mark{transform:none;opacity:1}
+.xp-place[data-open] .xp-miss{fill:var(--muted);fill-opacity:.7;stroke:none}
+.xp-place:hover .xp-miss,.xp-place[data-on] .xp-miss,.xp-place[data-live] .xp-miss{stroke:var(--ink);stroke-width:2.5}
+.xp-shapes text{fill:var(--ink);stroke:var(--page);stroke-width:4;stroke-linejoin:round;paint-order:stroke;font-size:14px;font-weight:var(--fw-semibold);pointer-events:none}
+.xp-shapes tspan{fill:var(--ink-2);font-size:12px;font-weight:var(--fw-medium)}
+.xp-legend{position:absolute;left:var(--sp-2);bottom:var(--sp-2);z-index:5;display:flex;align-items:center;gap:var(--sp-4);padding:var(--sp-1) var(--sp-3);border-radius:var(--r-md);background:color-mix(in srgb,var(--surface) 88%,transparent);font-size:var(--fs-sm);color:var(--ink-2)}
+.xp-legend span{display:flex;align-items:center;gap:var(--sp-1)}
+.xp-legend i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+
+/* The launches, month by month. */
+.xp-time{display:grid;grid-template-columns:auto 250px minmax(0,1fr);align-items:center;gap:var(--sp-4)}
+.xp-time p{margin:0;color:var(--ink-2)}
+.xp-time p b{color:var(--ink);font-weight:var(--fw-semibold);font-variant-numeric:tabular-nums}
+.xp-time p > b{font-size:var(--fs-lg)}
+.xp-time p > span{display:block}
+.xp-months{position:relative;display:flex;gap:3px;height:76px;padding-bottom:20px}
+.xp-months > span{position:relative;flex:1;display:flex;align-items:flex-end;border-bottom:2px solid var(--hair-strong)}
+.xp-months > span[data-lit]{border-color:var(--accent)}
+.xp-months i{width:100%;border-radius:3px 3px 0 0;background:var(--hair-strong);transition:background .3s}
+.xp-months [data-lit] i{background:var(--accent)}
+.xp-months [data-now]::after{content:"";position:absolute;right:-3px;bottom:-8px;width:14px;height:14px;border-radius:50%;background:var(--ink);border:3px solid var(--page)}
+.xp-months small{position:absolute;top:calc(100% + 5px);left:0;font-size:var(--fs-xs);color:var(--ink-2);white-space:nowrap}
+.xp-months input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.xp-months:has(:focus-visible){outline:2px solid var(--accent);outline-offset:4px;border-radius:var(--r-sm)}
+
+.xp-table tbody tr{cursor:pointer}
+.xp-table tbody tr[data-on]{background:var(--accent-soft)}
+.xp-cell{display:grid;grid-template-columns:140px auto;align-items:center;justify-content:start;gap:var(--sp-3);font-variant-numeric:tabular-nums}
+.xp-all{width:100%}
+.xp-table .xp-more{cursor:default}
+.xp-table .xp-more > td{white-space:normal}
+.xp-detail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-5);padding:var(--sp-3) 0}
+.xp-detail h3{margin:0 0 var(--sp-2);font-size:var(--fs-md);font-weight:var(--fw-semibold)}
+.xp-people{list-style:none;margin:var(--sp-2) 0;padding:0;max-height:260px;overflow:auto;display:grid;gap:var(--sp-1);font-size:var(--fs-sm)}
+.xp-people li{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2)}
+.xp-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.xp-steps li{display:flex;justify-content:space-between;gap:var(--sp-2);padding:4px 0 4px 18px;position:relative;font-size:var(--fs-sm)}
+.xp-steps li::before{content:"";position:absolute;left:2px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;border:1.5px solid var(--muted)}
+.xp-steps li[data-done]::before{background:var(--xp-live);border-color:var(--xp-live)}
+.xp-steps li[data-next]::before{border-color:var(--xp-launching);box-shadow:0 0 0 3px var(--info-soft)}
+.xp-steps li[data-late] .hx-ink-2{color:var(--serious-text)}
+.xp-pipe{display:flex;flex-direction:column;gap:var(--sp-1);font-size:var(--fs-sm)}
+.xp-pipe div{display:grid;grid-template-columns:80px 1fr 36px;gap:var(--sp-2);align-items:center}
+.xp-pipe__bar{height:8px;border-radius:var(--r-xs);background:var(--hair);overflow:hidden}
+.xp-pipe__bar i{display:block;height:100%;border-radius:var(--r-xs);background:var(--xp-launching)}
+.xp-pipe [data-stage=sourced] i{background:var(--xp-planned)}
+.xp-pipe [data-stage=interview] i{background:var(--teal)}
+.xp-pipe [data-stage=offer] i{background:var(--xp-evaluating)}
+.xp-pipe [data-stage=hired] i{background:var(--xp-live)}
+.xp-pipe [data-stage=rejected] i{background:var(--xp-none)}
+
+@media (max-width:1100px){
+  .xp-detail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .xp-time{grid-template-columns:auto minmax(0,1fr)}
+  .xp-months{grid-column:1 / -1}
+}
+@media (max-width:700px){.xp-next,.xp-detail{grid-template-columns:minmax(0,1fr)}.xp-cell{grid-template-columns:auto}.xp-cell .xp-staffed{display:none}}
+@media (prefers-reduced-motion:reduce){.xp-mark{transition:none}.xp-land{animation:none}}
+.xp-detail .mg-pair{grid-template-columns:minmax(0,1fr);gap:var(--sp-2)}

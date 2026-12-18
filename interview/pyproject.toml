@@ -1,0 +1,13 @@
+[project]
+name = "hacker-tom-interview"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx",
+    "livekit-agents[lemonslice]>=1.8",
+    "python-dotenv>=1.2.4",
+    "livekit-plugins-mazed",
+]
+
+[tool.uv.sources]
+livekit-plugins-mazed = { url = "https://percept.mazed.ai/downloads/livekit_plugins_mazed-0.1.0-py3-none-any.whl" }

@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${APP_HOST_PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      HACKER_TOM_DB: /data/hacker-tom.db
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8000}
+    volumes:
+      - findr-data:/data
+    restart: unless-stopped
+
+  interview:
+    build:
+      context: ./interview
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      HACKER_TOM_API: http://app:8000
+    depends_on:
+      - app
+    restart: unless-stopped
+
+volumes:
+  findr-data:

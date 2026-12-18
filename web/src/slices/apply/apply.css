@@ -1,0 +1,58 @@
+/* Public application page, phone first (390 px), ad and form side by side from 900 px. Tokens only, light and dark. */
+.apply{--wide:1040px;padding:var(--sp-4) max(var(--sp-4),calc((100% - var(--wide))/2)) var(--sp-8);display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:var(--sp-5);min-height:100dvh;background:var(--page);color:var(--ink);font-size:16px;line-height:1.5;overflow-wrap:break-word}
+.apply__top{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3)}
+.apply__lang{display:flex;flex:none;border:1px solid var(--hair-strong);border-radius:var(--r-md);overflow:hidden}
+.apply__lang button{border:0;background:none;color:var(--ink-2);min-width:44px;min-height:40px;font:inherit;cursor:pointer}
+.apply__lang button:hover{background:var(--hover)}
+.apply__lang button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.apply__cols{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--sp-5)}
+.apply__job,.apply__form{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--sp-4);align-content:start}
+.apply__form,.apply__done{background:var(--surface);border:1px solid var(--hair);border-radius:var(--r-lg);padding:var(--sp-5)}
+.apply p{margin:0}
+.apply h1{margin:0;font-size:32px;font-weight:400;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.apply h2{margin:var(--sp-2) 0 0;font-size:18px;font-weight:500}
+.apply__ride{display:flex;align-items:center;gap:var(--sp-3);color:var(--ink-2)}
+.apply__ride i{flex:1;border-top:2px dashed var(--hair-strong)}
+.apply__ride svg:nth-of-type(2){color:var(--ink)}
+.apply__pay{display:grid}
+.apply__pay b{font-size:44px;font-weight:500;line-height:1.1;letter-spacing:-.02em}
+.apply__list{list-style:none;margin:0;padding:0;display:grid;gap:var(--sp-2)}
+.apply__list li{display:flex;gap:var(--sp-3)}
+.apply__list svg,.apply__next svg{flex:none;margin-top:3px;color:var(--ink-2)}
+.apply__jump,.apply__send,.apply__go{width:100%;justify-content:center;min-height:52px;font-size:17px}
+.apply__form{scroll-margin-top:var(--sp-4)}
+.apply__form h2{margin:0}
+.apply__form .hx-label,.apply__choices legend{font-size:15px;color:var(--ink)}
+.apply__form .hx-input,.apply__form .hx-textarea{width:100%;font-size:16px}
+.apply__form .hx-input{height:48px}
+.apply__choices{border:0;padding:0;margin:0;min-width:0;display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.apply__choices legend{padding:0;margin-bottom:var(--sp-2)}
+.apply__choices label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:var(--sp-2) var(--sp-4);border:1px solid var(--hair-strong);border-radius:var(--r-full);cursor:pointer}
+.apply__choices label:hover{background:var(--hover)}
+.apply__choices input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.apply__choices label:has(:checked){border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.apply__choices label:has(:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.apply__consent{align-items:flex-start;min-height:44px;padding-block:var(--sp-2);font-size:16px}
+.apply__consent input[type=checkbox]{flex:none;width:20px;height:20px;margin-top:2px}
+.apply__next{display:flex;gap:var(--sp-3);color:var(--ink-2);font-size:15px}
+.apply__fail{color:var(--critical-text)}
+.apply__done{display:grid;justify-items:center;justify-self:center;width:100%;max-width:560px;gap:var(--sp-4);text-align:center;padding:var(--sp-8) var(--sp-5)}
+.apply__done p{max-width:40ch;text-wrap:pretty}
+.apply__ai{color:var(--ink-2)}
+.apply__ok{color:var(--accent)}
+.apply__spin{width:32px;height:32px}
+.apply__foot{color:var(--muted);font-size:13px}
+@media (min-width:900px){
+  .apply{padding-block:var(--sp-6)}
+  .apply__cols{grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:64px;align-items:start}
+  .apply__job{padding-top:var(--sp-5)}
+  .apply h1{font-size:40px}
+  .apply__pay b{font-size:56px}
+  .apply__jump{display:none}
+  .apply__done{margin-top:var(--sp-8)}
+}
+/* QR for managers: "Test as applicant" */
+.apply-qr{display:flex;gap:var(--sp-4);align-items:center;flex-wrap:wrap}
+.apply-qr img{display:block;border:1px solid var(--hair);border-radius:var(--r-md);background:#fff}
+.apply-qr__words{display:grid;gap:var(--sp-2);min-width:0;flex:1}
+.apply-qr__words a{word-break:break-all}

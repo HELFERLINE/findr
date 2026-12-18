@@ -1,0 +1,7270 @@
+{
+ "today": "2026-12-18",
+ "countries": [
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "status": "live",
+   "progress": 84,
+   "launch": "2026-05-01",
+   "owner": "Rachel Lim",
+   "revenue_eur": 33099,
+   "markets": [
+    {
+     "id": "SG-0",
+     "country": "SG",
+     "city": "Singapore",
+     "ll": [
+      1.3521,
+      103.8198
+     ],
+     "status": "live",
+     "progress": 96,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-12-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-01-31",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-03-17",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-05-01",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-06-15",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "status": "launching",
+   "progress": 52,
+   "launch": "2027-01-20",
+   "owner": "Megan Carter",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "US-0",
+     "country": "US",
+     "city": "New York",
+     "ll": [
+      40.7128,
+      -74.006
+     ],
+     "status": "launching",
+     "progress": 64,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-07",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-10-22",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-06",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-01-20",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-1",
+     "country": "US",
+     "city": "Chicago",
+     "ll": [
+      41.8781,
+      -87.6298
+     ],
+     "status": "launching",
+     "progress": 46,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-28",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-12",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-27",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-10",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-2",
+     "country": "US",
+     "city": "Austin",
+     "ll": [
+      30.2672,
+      -97.7431
+     ],
+     "status": "planned",
+     "progress": 36,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-3",
+     "country": "US",
+     "city": "San Francisco",
+     "ll": [
+      37.7749,
+      -122.4194
+     ],
+     "status": "planned",
+     "progress": 25,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-09",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-24",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-08",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-4",
+     "country": "US",
+     "city": "Miami",
+     "ll": [
+      25.7617,
+      -80.1918
+     ],
+     "status": "planned",
+     "progress": 23,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-30",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-28",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-04-14",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-5",
+     "country": "US",
+     "city": "Los Angeles",
+     "ll": [
+      34.0522,
+      -118.2437
+     ],
+     "status": "planned",
+     "progress": 14,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-21",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-04",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-21",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-19",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-6",
+     "country": "US",
+     "city": "Seattle",
+     "ll": [
+      47.6062,
+      -122.3321
+     ],
+     "status": "evaluating",
+     "progress": 4,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-11",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-25",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-11",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-26",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-10",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-7",
+     "country": "US",
+     "city": "Boston",
+     "ll": [
+      42.3601,
+      -71.0589
+     ],
+     "status": "evaluating",
+     "progress": 2,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-01",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-18",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-02",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-16",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-31",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-8",
+     "country": "US",
+     "city": "Denver",
+     "ll": [
+      39.7392,
+      -104.9903
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-22",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-08",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-23",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-07",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-21",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "US-9",
+     "country": "US",
+     "city": "Atlanta",
+     "ll": [
+      33.749,
+      -84.388
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-15",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-29",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-13",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-28",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-11",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "status": "live",
+   "progress": 100,
+   "launch": "2025-03-01",
+   "owner": "Lena Hofer",
+   "revenue_eur": 81900,
+   "markets": [
+    {
+     "id": "AT-0",
+     "country": "AT",
+     "city": "Vienna",
+     "ll": [
+      48.2082,
+      16.3738
+     ],
+     "status": "live",
+     "progress": 100,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2024-10-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2024-12-01",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-01-15",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-03-01",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-04-15",
+       "done": true
+      }
+     ]
+    },
+    {
+     "id": "AT-1",
+     "country": "AT",
+     "city": "Linz",
+     "ll": [
+      48.3069,
+      14.2858
+     ],
+     "status": "live",
+     "progress": 86,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2024-11-07",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2024-12-22",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-02-05",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-03-22",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-05-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AT-2",
+     "country": "AT",
+     "city": "Salzburg",
+     "ll": [
+      47.8095,
+      13.055
+     ],
+     "status": "live",
+     "progress": 85,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2024-11-28",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-01-12",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-02-26",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-04-12",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-05-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AT-3",
+     "country": "AT",
+     "city": "Innsbruck",
+     "ll": [
+      47.2692,
+      11.4041
+     ],
+     "status": "live",
+     "progress": 82,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2024-12-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-02-02",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-03-19",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-05-03",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-06-17",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "status": "live",
+   "progress": 88,
+   "launch": "2025-10-01",
+   "owner": "Jonas Kramer",
+   "revenue_eur": 98016,
+   "markets": [
+    {
+     "id": "DE-0",
+     "country": "DE",
+     "city": "Munich",
+     "ll": [
+      48.137,
+      11.575
+     ],
+     "status": "live",
+     "progress": 100,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-05-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-07-03",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-08-17",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-10-01",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-11-15",
+       "done": true
+      }
+     ]
+    },
+    {
+     "id": "DE-1",
+     "country": "DE",
+     "city": "Berlin",
+     "ll": [
+      52.52,
+      13.405
+     ],
+     "status": "live",
+     "progress": 85,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-06-09",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-07-24",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-09-07",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-10-22",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-12-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "DE-2",
+     "country": "DE",
+     "city": "Hamburg",
+     "ll": [
+      53.5511,
+      9.9937
+     ],
+     "status": "launching",
+     "progress": 71,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-06-30",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-08-14",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-09-28",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-11-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2025-12-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "DE-3",
+     "country": "DE",
+     "city": "Cologne",
+     "ll": [
+      50.9375,
+      6.9603
+     ],
+     "status": "launching",
+     "progress": 70,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-07-21",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-09-04",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-10-19",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-12-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-01-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "DE-4",
+     "country": "DE",
+     "city": "Frankfurt",
+     "ll": [
+      50.1109,
+      8.6821
+     ],
+     "status": "launching",
+     "progress": 59,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-08-11",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-09-25",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2025-11-09",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2025-12-24",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-02-07",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CH",
+   "name": "Switzerland",
+   "status": "live",
+   "progress": 76,
+   "launch": "2026-02-15",
+   "owner": "Nina Studer",
+   "revenue_eur": 28864,
+   "markets": [
+    {
+     "id": "CH-0",
+     "country": "CH",
+     "city": "Zurich",
+     "ll": [
+      47.3769,
+      8.5417
+     ],
+     "status": "live",
+     "progress": 94,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-10-03",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-11-17",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-01-01",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-02-15",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-04-01",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CH-1",
+     "country": "CH",
+     "city": "Basel",
+     "ll": [
+      47.5596,
+      7.5886
+     ],
+     "status": "launching",
+     "progress": 65,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-10-24",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-12-08",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-01-22",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-03-08",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-04-22",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CH-2",
+     "country": "CH",
+     "city": "Geneva",
+     "ll": [
+      46.2044,
+      6.1432
+     ],
+     "status": "launching",
+     "progress": 55,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-11-14",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2025-12-29",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-02-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-03-29",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-05-13",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "status": "live",
+   "progress": 71,
+   "launch": "2026-04-01",
+   "owner": "Tim Weber",
+   "revenue_eur": 32065,
+   "markets": [
+    {
+     "id": "SI-0",
+     "country": "SI",
+     "city": "Ljubljana",
+     "ll": [
+      46.0569,
+      14.5058
+     ],
+     "status": "live",
+     "progress": 88,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-11-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-01-01",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-02-15",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-04-01",
+       "done": true
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-05-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "SI-1",
+     "country": "SI",
+     "city": "Maribor",
+     "ll": [
+      46.5547,
+      15.6459
+     ],
+     "status": "launching",
+     "progress": 58,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2025-12-08",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-01-22",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-03-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2026-04-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2026-06-06",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "status": "launching",
+   "progress": 62,
+   "launch": "2027-01-15",
+   "owner": "Petra Novak",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "CZ-0",
+     "country": "CZ",
+     "city": "Prague",
+     "ll": [
+      50.0755,
+      14.4378
+     ],
+     "status": "launching",
+     "progress": 70,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-02",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-10-17",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-01",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-01-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-01",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CZ-1",
+     "country": "CZ",
+     "city": "Brno",
+     "ll": [
+      49.1951,
+      16.6068
+     ],
+     "status": "launching",
+     "progress": 55,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-23",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-07",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-22",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CZ-2",
+     "country": "CZ",
+     "city": "Ostrava",
+     "ll": [
+      49.8209,
+      18.2625
+     ],
+     "status": "launching",
+     "progress": 44,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-14",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-28",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-26",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-12",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HU",
+   "name": "Hungary",
+   "status": "launching",
+   "progress": 55,
+   "launch": "2027-02-01",
+   "owner": "Tim Weber",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "HU-0",
+     "country": "HU",
+     "city": "Budapest",
+     "ll": [
+      47.4979,
+      19.0402
+     ],
+     "status": "launching",
+     "progress": 61,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-03",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-18",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-18",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "HU-1",
+     "country": "HU",
+     "city": "Debrecen",
+     "ll": [
+      47.5316,
+      21.6273
+     ],
+     "status": "launching",
+     "progress": 50,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-10",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-24",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-08",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "HU-2",
+     "country": "HU",
+     "city": "Győr",
+     "ll": [
+      47.6875,
+      17.6504
+     ],
+     "status": "planned",
+     "progress": 37,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-31",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-15",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-29",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "status": "launching",
+   "progress": 58,
+   "launch": "2027-02-15",
+   "owner": "Jonas Kramer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "NL-0",
+     "country": "NL",
+     "city": "Amsterdam",
+     "ll": [
+      52.3676,
+      4.9041
+     ],
+     "status": "launching",
+     "progress": 70,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-03",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-17",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-01",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-01",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "NL-1",
+     "country": "NL",
+     "city": "Rotterdam",
+     "ll": [
+      51.9244,
+      4.4777
+     ],
+     "status": "launching",
+     "progress": 47,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-24",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-08",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-08",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-22",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "NL-2",
+     "country": "NL",
+     "city": "Utrecht",
+     "ll": [
+      52.0907,
+      5.1214
+     ],
+     "status": "launching",
+     "progress": 47,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-14",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-29",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-29",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-13",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "NL-3",
+     "country": "NL",
+     "city": "The Hague",
+     "ll": [
+      52.0705,
+      4.3007
+     ],
+     "status": "launching",
+     "progress": 40,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-05",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-19",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-05",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-04-19",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-03",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SK",
+   "name": "Slovakia",
+   "status": "launching",
+   "progress": 44,
+   "launch": "2027-03-01",
+   "owner": "Petra Novak",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "SK-0",
+     "country": "SK",
+     "city": "Bratislava",
+     "ll": [
+      48.1486,
+      17.1077
+     ],
+     "status": "launching",
+     "progress": 58,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-01",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-15",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "SK-1",
+     "country": "SK",
+     "city": "Košice",
+     "ll": [
+      48.7164,
+      21.2611
+     ],
+     "status": "planned",
+     "progress": 31,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-07",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-22",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-05",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-06",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "status": "launching",
+   "progress": 38,
+   "launch": "2027-04-01",
+   "owner": "Marta Zielinski",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "PL-0",
+     "country": "PL",
+     "city": "Warsaw",
+     "ll": [
+      52.2297,
+      21.0122
+     ],
+     "status": "launching",
+     "progress": 45,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-01",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-15",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-04-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "PL-1",
+     "country": "PL",
+     "city": "Kraków",
+     "ll": [
+      50.0647,
+      19.945
+     ],
+     "status": "planned",
+     "progress": 25,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-08",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-22",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-04-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "PL-2",
+     "country": "PL",
+     "city": "Wrocław",
+     "ll": [
+      51.1079,
+      17.0385
+     ],
+     "status": "planned",
+     "progress": 24,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-29",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-12",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-13",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "PL-3",
+     "country": "PL",
+     "city": "Gdańsk",
+     "ll": [
+      54.352,
+      18.6466
+     ],
+     "status": "evaluating",
+     "progress": 9,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-19",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-05",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-18",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "PL-4",
+     "country": "PL",
+     "city": "Poznań",
+     "ll": [
+      52.4064,
+      16.9252
+     ],
+     "status": "evaluating",
+     "progress": 7,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-26",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-10",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-24",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-08",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "status": "planned",
+   "progress": 24,
+   "launch": "2027-05-15",
+   "owner": "Jonas Kramer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "BE-0",
+     "country": "BE",
+     "city": "Brussels",
+     "ll": [
+      50.8503,
+      4.3517
+     ],
+     "status": "planned",
+     "progress": 30,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-31",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-31",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "BE-1",
+     "country": "BE",
+     "city": "Antwerp",
+     "ll": [
+      51.2194,
+      4.4025
+     ],
+     "status": "planned",
+     "progress": 21,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-21",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-21",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-20",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "BE-2",
+     "country": "BE",
+     "city": "Ghent",
+     "ll": [
+      51.0543,
+      3.7174
+     ],
+     "status": "evaluating",
+     "progress": 3,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-11",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-28",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-26",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-10",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HR",
+   "name": "Croatia",
+   "status": "planned",
+   "progress": 21,
+   "launch": "2027-05-01",
+   "owner": "Tim Weber",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "HR-0",
+     "country": "HR",
+     "city": "Zagreb",
+     "ll": [
+      45.815,
+      15.9819
+     ],
+     "status": "planned",
+     "progress": 30,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-31",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "HR-1",
+     "country": "HR",
+     "city": "Split",
+     "ll": [
+      43.5081,
+      16.4402
+     ],
+     "status": "evaluating",
+     "progress": 10,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-07",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-21",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-06",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "status": "planned",
+   "progress": 18,
+   "launch": "2027-06-01",
+   "owner": "Giulia Moretti",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "IT-0",
+     "country": "IT",
+     "city": "Milan",
+     "ll": [
+      45.4642,
+      9.19
+     ],
+     "status": "planned",
+     "progress": 34,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IT-1",
+     "country": "IT",
+     "city": "Turin",
+     "ll": [
+      45.0703,
+      7.6869
+     ],
+     "status": "planned",
+     "progress": 14,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-07",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IT-2",
+     "country": "IT",
+     "city": "Bologna",
+     "ll": [
+      44.4949,
+      11.3426
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-28",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-13",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IT-3",
+     "country": "IT",
+     "city": "Rome",
+     "ll": [
+      41.9028,
+      12.4964
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-21",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-05",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-17",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "status": "planned",
+   "progress": 15,
+   "launch": "2027-07-01",
+   "owner": "Nina Studer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "DK-0",
+     "country": "DK",
+     "city": "Copenhagen",
+     "ll": [
+      55.6761,
+      12.5683
+     ],
+     "status": "planned",
+     "progress": 22,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-16",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "DK-1",
+     "country": "DK",
+     "city": "Aarhus",
+     "ll": [
+      56.1629,
+      10.2039
+     ],
+     "status": "evaluating",
+     "progress": 8,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-05",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "status": "planned",
+   "progress": 12,
+   "launch": "2027-06-15",
+   "owner": "Jonas Kramer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "LU-0",
+     "country": "LU",
+     "city": "Luxembourg",
+     "ll": [
+      49.6116,
+      6.1319
+     ],
+     "status": "planned",
+     "progress": 19,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-31",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-30",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "status": "planned",
+   "progress": 27,
+   "launch": "2027-06-01",
+   "owner": "Claire Martin",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "FR-0",
+     "country": "FR",
+     "city": "Paris",
+     "ll": [
+      48.8566,
+      2.3522
+     ],
+     "status": "planned",
+     "progress": 37,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-1",
+     "country": "FR",
+     "city": "Lyon",
+     "ll": [
+      45.764,
+      4.8357
+     ],
+     "status": "planned",
+     "progress": 16,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-07",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-2",
+     "country": "FR",
+     "city": "Marseille",
+     "ll": [
+      43.2965,
+      5.3698
+     ],
+     "status": "evaluating",
+     "progress": 11,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-28",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-13",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-3",
+     "country": "FR",
+     "city": "Toulouse",
+     "ll": [
+      43.6047,
+      1.4442
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-21",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-05",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-4",
+     "country": "FR",
+     "city": "Bordeaux",
+     "ll": [
+      44.8378,
+      -0.5792
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-04-11",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-26",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-07-10",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-24",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-10-08",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-5",
+     "country": "FR",
+     "city": "Lille",
+     "ll": [
+      50.6292,
+      3.0573
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-05-02",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-06-16",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-07-31",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-09-14",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-10-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FR-6",
+     "country": "FR",
+     "city": "Nantes",
+     "ll": [
+      47.2184,
+      -1.5536
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-05-23",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-07-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-08-21",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-10-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-11-19",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "status": "evaluating",
+   "progress": 7,
+   "launch": "2027-10-01",
+   "owner": "Claire Martin",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "ES-0",
+     "country": "ES",
+     "city": "Madrid",
+     "ll": [
+      40.4168,
+      -3.7038
+     ],
+     "status": "planned",
+     "progress": 17,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-05-19",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-07-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-08-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-10-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-11-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "ES-1",
+     "country": "ES",
+     "city": "Barcelona",
+     "ll": [
+      41.3874,
+      2.1686
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-07-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-09-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-10-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-12-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "ES-2",
+     "country": "ES",
+     "city": "Valencia",
+     "ll": [
+      39.4699,
+      -0.3763
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-30",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-09-28",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-12-27",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "status": "evaluating",
+   "progress": 6,
+   "launch": "2027-11-01",
+   "owner": "Nina Studer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "SE-0",
+     "country": "SE",
+     "city": "Stockholm",
+     "ll": [
+      59.3293,
+      18.0686
+     ],
+     "status": "planned",
+     "progress": 14,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-19",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-09-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-12-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "SE-1",
+     "country": "SE",
+     "city": "Gothenburg",
+     "ll": [
+      57.7089,
+      11.9746
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-07-10",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-10-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-01-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "SE-2",
+     "country": "SE",
+     "city": "Malmö",
+     "ll": [
+      55.605,
+      13.0038
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-07-31",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-09-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-10-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-12-13",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-01-27",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RO",
+   "name": "Romania",
+   "status": "evaluating",
+   "progress": 5,
+   "launch": "2027-10-15",
+   "owner": "Marta Zielinski",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "RO-0",
+     "country": "RO",
+     "city": "Bucharest",
+     "ll": [
+      44.4268,
+      26.1025
+     ],
+     "status": "planned",
+     "progress": 20,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-02",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-07-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-08-31",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-10-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-11-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "RO-1",
+     "country": "RO",
+     "city": "Cluj-Napoca",
+     "ll": [
+      46.7712,
+      23.6236
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-23",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-09-21",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-12-20",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "status": "evaluating",
+   "progress": 4,
+   "launch": "2028-01-15",
+   "owner": "Claire Martin",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "PT-0",
+     "country": "PT",
+     "city": "Lisbon",
+     "ll": [
+      38.7223,
+      -9.1393
+     ],
+     "status": "planned",
+     "progress": 13,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-02",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-10-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-01-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-02-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "PT-1",
+     "country": "PT",
+     "city": "Porto",
+     "ll": [
+      41.1579,
+      -8.6291
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-23",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-21",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "status": "evaluating",
+   "progress": 4,
+   "launch": "2028-02-01",
+   "owner": "Jonas Kramer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "IE-0",
+     "country": "IE",
+     "city": "Dublin",
+     "ll": [
+      53.3498,
+      -6.2603
+     ],
+     "status": "planned",
+     "progress": 17,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-19",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-18",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IE-1",
+     "country": "IE",
+     "city": "Cork",
+     "ll": [
+      51.8985,
+      -8.4756
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-10",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-07",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "status": "evaluating",
+   "progress": 3,
+   "launch": "2028-03-01",
+   "owner": "Nina Studer",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "FI-0",
+     "country": "FI",
+     "city": "Helsinki",
+     "ll": [
+      60.1699,
+      24.9384
+     ],
+     "status": "planned",
+     "progress": 21,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-18",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-16",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "FI-1",
+     "country": "FI",
+     "city": "Tampere",
+     "ll": [
+      61.4978,
+      23.761
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-08",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-06",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-06",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RS",
+   "name": "Serbia",
+   "status": "evaluating",
+   "progress": 3,
+   "launch": "2028-03-15",
+   "owner": "Tim Weber",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "RS-0",
+     "country": "RS",
+     "city": "Belgrade",
+     "ll": [
+      44.7866,
+      20.4489
+     ],
+     "status": "planned",
+     "progress": 12,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-01",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-16",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-30",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "RS-1",
+     "country": "RS",
+     "city": "Novi Sad",
+     "ll": [
+      45.2671,
+      19.8335
+     ],
+     "status": "evaluating",
+     "progress": 1,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-22",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-01-06",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-20",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-04-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-20",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "status": "launching",
+   "progress": 47,
+   "launch": "2027-02-15",
+   "owner": "Oliver Bennett",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "GB-0",
+     "country": "GB",
+     "city": "London",
+     "ll": [
+      51.5072,
+      -0.1276
+     ],
+     "status": "launching",
+     "progress": 63,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-03",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-17",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-01",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-01",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "GB-1",
+     "country": "GB",
+     "city": "Manchester",
+     "ll": [
+      53.4808,
+      -2.2426
+     ],
+     "status": "launching",
+     "progress": 42,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-24",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-08",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-08",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-22",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "GB-2",
+     "country": "GB",
+     "city": "Birmingham",
+     "ll": [
+      52.4862,
+      -1.8904
+     ],
+     "status": "planned",
+     "progress": 28,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-11-14",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-12-29",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-02-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-03-29",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-05-13",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "GB-3",
+     "country": "GB",
+     "city": "Edinburgh",
+     "ll": [
+      55.9533,
+      -3.1883
+     ],
+     "status": "planned",
+     "progress": 25,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-05",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-19",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-05",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-04-19",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-03",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "GB-4",
+     "country": "GB",
+     "city": "Leeds",
+     "ll": [
+      53.8008,
+      -1.5491
+     ],
+     "status": "evaluating",
+     "progress": 10,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-26",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-09",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-26",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-10",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-24",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "GB-5",
+     "country": "GB",
+     "city": "Bristol",
+     "ll": [
+      51.4545,
+      -2.5879
+     ],
+     "status": "planned",
+     "progress": 13,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-16",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-16",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-31",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-15",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "NO",
+   "name": "Norway",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "NO-0",
+     "country": "NO",
+     "city": "Oslo",
+     "ll": [
+      59.9139,
+      10.7522
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "GR-0",
+     "country": "GR",
+     "city": "Athens",
+     "ll": [
+      37.9838,
+      23.7275
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "BG-0",
+     "country": "BG",
+     "city": "Sofia",
+     "ll": [
+      42.6977,
+      23.3219
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "EE-0",
+     "country": "EE",
+     "city": "Tallinn",
+     "ll": [
+      59.437,
+      24.7536
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LV",
+   "name": "Latvia",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "LV-0",
+     "country": "LV",
+     "city": "Riga",
+     "ll": [
+      56.9496,
+      24.1052
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LT",
+   "name": "Lithuania",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "LT-0",
+     "country": "LT",
+     "city": "Vilnius",
+     "ll": [
+      54.6872,
+      25.2797
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "status": "planned",
+   "progress": 22,
+   "launch": "2027-07-01",
+   "owner": "Megan Carter",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "CA-0",
+     "country": "CA",
+     "city": "Toronto",
+     "ll": [
+      43.6532,
+      -79.3832
+     ],
+     "status": "planned",
+     "progress": 34,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-16",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CA-1",
+     "country": "CA",
+     "city": "Vancouver",
+     "ll": [
+      49.2827,
+      -123.1207
+     ],
+     "status": "planned",
+     "progress": 19,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-05",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CA-2",
+     "country": "CA",
+     "city": "Montreal",
+     "ll": [
+      45.5019,
+      -73.5674
+     ],
+     "status": "evaluating",
+     "progress": 1,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-30",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-28",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-26",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CA-3",
+     "country": "CA",
+     "city": "Calgary",
+     "ll": [
+      51.0447,
+      -114.0719
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-04-20",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-06-04",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-07-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-09-02",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-10-17",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "status": "evaluating",
+   "progress": 8,
+   "launch": "2028-02-01",
+   "owner": "Diego Navarro",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "MX-0",
+     "country": "MX",
+     "city": "Mexico City",
+     "ll": [
+      19.4326,
+      -99.1332
+     ],
+     "status": "planned",
+     "progress": 22,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-18",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "MX-1",
+     "country": "MX",
+     "city": "Guadalajara",
+     "ll": [
+      20.6597,
+      -103.3496
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-10",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-07",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "MX-2",
+     "country": "MX",
+     "city": "Monterrey",
+     "ll": [
+      25.6866,
+      -100.3161
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-31",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-15",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-14",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-28",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "BR",
+   "name": "Brazil",
+   "status": "evaluating",
+   "progress": 9,
+   "launch": "2028-01-15",
+   "owner": "Diego Navarro",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "BR-0",
+     "country": "BR",
+     "city": "São Paulo",
+     "ll": [
+      -23.5505,
+      -46.6333
+     ],
+     "status": "planned",
+     "progress": 17,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-02",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-10-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-01-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-02-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "BR-1",
+     "country": "BR",
+     "city": "Rio de Janeiro",
+     "ll": [
+      -22.9068,
+      -43.1729
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-23",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-21",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "BR-2",
+     "country": "BR",
+     "city": "Belo Horizonte",
+     "ll": [
+      -19.9167,
+      -43.9345
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-14",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-28",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-26",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-11",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "BR-3",
+     "country": "BR",
+     "city": "Curitiba",
+     "ll": [
+      -25.4284,
+      -49.2733
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-04",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-19",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-02",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-18",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-02",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AU",
+   "name": "Australia",
+   "status": "planned",
+   "progress": 25,
+   "launch": "2027-05-01",
+   "owner": "Rachel Lim",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "AU-0",
+     "country": "AU",
+     "city": "Sydney",
+     "ll": [
+      -33.8688,
+      151.2093
+     ],
+     "status": "planned",
+     "progress": 35,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-12-17",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-01-31",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-03-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-06-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AU-1",
+     "country": "AU",
+     "city": "Melbourne",
+     "ll": [
+      -37.8136,
+      144.9631
+     ],
+     "status": "planned",
+     "progress": 15,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-07",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-02-21",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-05-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AU-2",
+     "country": "AU",
+     "city": "Brisbane",
+     "ll": [
+      -27.4698,
+      153.0251
+     ],
+     "status": "planned",
+     "progress": 14,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-28",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-04-28",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AU-3",
+     "country": "AU",
+     "city": "Perth",
+     "ll": [
+      -31.9505,
+      115.8605
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-02-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-04-04",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-07-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-08-17",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "status": "planned",
+   "progress": 19,
+   "launch": "2027-08-01",
+   "owner": "Kenji Mori",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "JP-0",
+     "country": "JP",
+     "city": "Tokyo",
+     "ll": [
+      35.6762,
+      139.6503
+     ],
+     "status": "planned",
+     "progress": 25,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-03-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-06-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-09-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "JP-1",
+     "country": "JP",
+     "city": "Osaka",
+     "ll": [
+      34.6937,
+      135.5023
+     ],
+     "status": "evaluating",
+     "progress": 7,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-04-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-05-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-07-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-08-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-10-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "JP-2",
+     "country": "JP",
+     "city": "Nagoya",
+     "ll": [
+      35.1815,
+      136.9066
+     ],
+     "status": "evaluating",
+     "progress": 7,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-04-30",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-06-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-07-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-09-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-10-27",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "JP-3",
+     "country": "JP",
+     "city": "Fukuoka",
+     "ll": [
+      33.5904,
+      130.4017
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-05-21",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-07-05",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-08-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-10-03",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-11-17",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "status": "planned",
+   "progress": 16,
+   "launch": "2027-06-15",
+   "owner": "Rachel Lim",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "HK-0",
+     "country": "HK",
+     "city": "Hong Kong",
+     "ll": [
+      22.3193,
+      114.1694
+     ],
+     "status": "planned",
+     "progress": 31,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-01-31",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-03-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-05-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-06-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-07-30",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "status": "evaluating",
+   "progress": 9,
+   "launch": "2027-11-01",
+   "owner": "Kenji Mori",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "KR-0",
+     "country": "KR",
+     "city": "Seoul",
+     "ll": [
+      37.5665,
+      126.978
+     ],
+     "status": "planned",
+     "progress": 22,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-06-19",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-09-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-12-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "KR-1",
+     "country": "KR",
+     "city": "Busan",
+     "ll": [
+      35.1796,
+      129.0756
+     ],
+     "status": "evaluating",
+     "progress": 7,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-07-10",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-08-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-10-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-11-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-01-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "KR-2",
+     "country": "KR",
+     "city": "Incheon",
+     "ll": [
+      37.4563,
+      126.7052
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-07-31",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-09-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-10-29",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-12-13",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-01-27",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IN",
+   "name": "India",
+   "status": "evaluating",
+   "progress": 8,
+   "launch": "2027-12-01",
+   "owner": "Priya Nair",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "IN-0",
+     "country": "IN",
+     "city": "Bengaluru",
+     "ll": [
+      12.9716,
+      77.5946
+     ],
+     "status": "planned",
+     "progress": 16,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-07-19",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-09-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-10-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-12-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-01-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IN-1",
+     "country": "IN",
+     "city": "Mumbai",
+     "ll": [
+      19.076,
+      72.8777
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-08-09",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-09-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-11-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-12-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-02-05",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IN-2",
+     "country": "IN",
+     "city": "Delhi",
+     "ll": [
+      28.6139,
+      77.209
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-08-30",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-10-14",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-11-28",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-01-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-02-26",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IN-3",
+     "country": "IN",
+     "city": "Hyderabad",
+     "ll": [
+      17.385,
+      78.4867
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-20",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-04",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-19",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-02",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-18",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "IN-4",
+     "country": "IN",
+     "city": "Pune",
+     "ll": [
+      18.5204,
+      73.8567
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-11",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-25",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-09",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-23",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-08",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "status": "evaluating",
+   "progress": 7,
+   "launch": "2028-01-15",
+   "owner": "Rachel Lim",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "TH-0",
+     "country": "TH",
+     "city": "Bangkok",
+     "ll": [
+      13.7563,
+      100.5018
+     ],
+     "status": "planned",
+     "progress": 13,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-02",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-10-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-01-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-02-29",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "TH-1",
+     "country": "TH",
+     "city": "Chiang Mai",
+     "ll": [
+      18.7883,
+      98.9853
+     ],
+     "status": "evaluating",
+     "progress": 3,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-09-23",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-07",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-12-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-05",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-21",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "TH-2",
+     "country": "TH",
+     "city": "Phuket",
+     "ll": [
+      7.8804,
+      98.3923
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-14",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-28",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-26",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-11",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "status": "evaluating",
+   "progress": 6,
+   "launch": "2028-02-15",
+   "owner": "Rachel Lim",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "VN-0",
+     "country": "VN",
+     "city": "Ho Chi Minh City",
+     "ll": [
+      10.8231,
+      106.6297
+     ],
+     "status": "planned",
+     "progress": 19,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-03",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-11-17",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-01",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-02-15",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-03-31",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "VN-1",
+     "country": "VN",
+     "city": "Hanoi",
+     "ll": [
+      21.0278,
+      105.8342
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-24",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-08",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-22",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-07",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-21",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "VN-2",
+     "country": "VN",
+     "city": "Da Nang",
+     "ll": [
+      16.0544,
+      108.2022
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-14",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-29",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-12",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-28",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-12",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "status": "evaluating",
+   "progress": 5,
+   "launch": "2028-03-01",
+   "owner": "Rachel Lim",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "ID-0",
+     "country": "ID",
+     "city": "Jakarta",
+     "ll": [
+      -6.2088,
+      106.8456
+     ],
+     "status": "planned",
+     "progress": 14,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-10-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-02",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-01-16",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-04-15",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "ID-1",
+     "country": "ID",
+     "city": "Surabaya",
+     "ll": [
+      -7.2575,
+      112.7521
+     ],
+     "status": "evaluating",
+     "progress": 1,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-08",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2027-12-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-06",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-03-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-06",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "ID-2",
+     "country": "ID",
+     "city": "Denpasar",
+     "ll": [
+      -8.6705,
+      115.2126
+     ],
+     "status": "evaluating",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2027-11-29",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-01-13",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-02-27",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-04-12",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-05-27",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "status": "not_planned",
+   "progress": 0,
+   "launch": "",
+   "owner": "–",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "CN-0",
+     "country": "CN",
+     "city": "Shanghai",
+     "ll": [
+      31.2304,
+      121.4737
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-01-18",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-03",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-04-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-01",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-07-16",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "CN-1",
+     "country": "CN",
+     "city": "Shenzhen",
+     "ll": [
+      22.5431,
+      114.0579
+     ],
+     "status": "not_planned",
+     "progress": 0,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2028-02-08",
+       "done": false
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2028-03-24",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2028-05-08",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2028-06-22",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2028-08-06",
+       "done": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "status": "launching",
+   "progress": 58,
+   "launch": "2027-01-10",
+   "owner": "Omar Haddad",
+   "revenue_eur": 0,
+   "markets": [
+    {
+     "id": "AE-0",
+     "country": "AE",
+     "city": "Dubai",
+     "ll": [
+      25.2048,
+      55.2708
+     ],
+     "status": "launching",
+     "progress": 70,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-08-28",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-10-12",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-11-26",
+       "done": true
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-01-10",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-02-24",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AE-1",
+     "country": "AE",
+     "city": "Abu Dhabi",
+     "ll": [
+      24.4539,
+      54.3773
+     ],
+     "status": "launching",
+     "progress": 53,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-09-18",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-02",
+       "done": true
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2026-12-17",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-01-31",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-03-17",
+       "done": false
+      }
+     ]
+    },
+    {
+     "id": "AE-2",
+     "country": "AE",
+     "city": "Sharjah",
+     "ll": [
+      25.3463,
+      55.4209
+     ],
+     "status": "planned",
+     "progress": 37,
+     "milestones": [
+      {
+       "name": "Market study",
+       "date": "2026-10-09",
+       "done": true
+      },
+      {
+       "name": "Local lead hired",
+       "date": "2026-11-23",
+       "done": false
+      },
+      {
+       "name": "First 10 people hired",
+       "date": "2027-01-07",
+       "done": false
+      },
+      {
+       "name": "Go-live",
+       "date": "2027-02-21",
+       "done": false
+      },
+      {
+       "name": "Break-even",
+       "date": "2027-04-07",
+       "done": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "country": "SG",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2025-11-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-01-01",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-02-10",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-03-22",
+     "done": true
+    },
+    {
+     "name": "First market go-live",
+     "date": "2026-05-01",
+     "done": true
+    },
+    {
+     "name": "All markets live",
+     "date": "2026-06-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 75000,
+   "spent_eur": 66000,
+   "risks": [
+    "Tax registration still open"
+   ]
+  },
+  {
+   "country": "US",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-08-13",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-09-22",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-11-01",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-12-11",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-01-20",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-03-01",
+     "done": false
+    }
+   ],
+   "budget_eur": 393000,
+   "spent_eur": 192570,
+   "risks": [
+    "Language: interviews need a local voice",
+    "Payroll provider not yet signed",
+    "Public holiday calendar differs per region"
+   ]
+  },
+  {
+   "country": "AT",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2024-09-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2024-11-01",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2024-12-11",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2025-01-20",
+     "done": true
+    },
+    {
+     "name": "First market go-live",
+     "date": "2025-03-01",
+     "done": true
+    },
+    {
+     "name": "All markets live",
+     "date": "2025-04-10",
+     "done": true
+    }
+   ],
+   "budget_eur": 206000,
+   "spent_eur": 206000,
+   "risks": [
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "DE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2025-04-24",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2025-06-03",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2025-07-13",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2025-08-22",
+     "done": true
+    },
+    {
+     "name": "First market go-live",
+     "date": "2025-10-01",
+     "done": true
+    },
+    {
+     "name": "All markets live",
+     "date": "2025-11-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 241000,
+   "spent_eur": 231360,
+   "risks": [
+    "Public holiday calendar differs per region"
+   ]
+  },
+  {
+   "country": "CH",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2025-09-08",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2025-10-18",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2025-11-27",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-01-06",
+     "done": true
+    },
+    {
+     "name": "First market go-live",
+     "date": "2026-02-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2026-03-27",
+     "done": false
+    }
+   ],
+   "budget_eur": 158000,
+   "spent_eur": 131140,
+   "risks": [
+    "Work permits take longer than planned"
+   ]
+  },
+  {
+   "country": "SI",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2025-10-23",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2025-12-02",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-01-11",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-02-20",
+     "done": true
+    },
+    {
+     "name": "First market go-live",
+     "date": "2026-04-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2026-05-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 130000,
+   "spent_eur": 88400,
+   "risks": [
+    "Local labour law needs a works council agreement"
+   ]
+  },
+  {
+   "country": "CZ",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-08-08",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-09-17",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-10-27",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-12-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-01-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-02-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 183000,
+   "spent_eur": 113460,
+   "risks": [
+    "Strong competitor already hiring riders",
+    "Work permits take longer than planned",
+    "Local labour law needs a works council agreement"
+   ]
+  },
+  {
+   "country": "HU",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-08-25",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-10-04",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-11-13",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-12-23",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-02-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-03-13",
+     "done": false
+    }
+   ],
+   "budget_eur": 172000,
+   "spent_eur": 106640,
+   "risks": [
+    "Payroll provider not yet signed",
+    "Wages above our budget in the capital",
+    "Rents for the regional office rising"
+   ]
+  },
+  {
+   "country": "NL",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-09-08",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-10-18",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-11-27",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-01-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-02-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-03-27",
+     "done": false
+    }
+   ],
+   "budget_eur": 195000,
+   "spent_eur": 120900,
+   "risks": [
+    "Rents for the regional office rising",
+    "Language: interviews need a local voice",
+    "Work permits take longer than planned"
+   ]
+  },
+  {
+   "country": "SK",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-09-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-11-01",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-12-11",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-01-20",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-03-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-04-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 110000,
+   "spent_eur": 51700,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Public holiday calendar differs per region",
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "PL",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-10-23",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-12-02",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-01-11",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-02-20",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-04-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-05-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 235000,
+   "spent_eur": 86950,
+   "risks": [
+    "Public holiday calendar differs per region",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "BE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-12-06",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-01-15",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-02-24",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-04-05",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-05-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-06-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 174000,
+   "spent_eur": 34800,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Rents for the regional office rising",
+    "Strong competitor already hiring riders"
+   ]
+  },
+  {
+   "country": "HR",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-11-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-01-01",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-02-10",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-03-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-05-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-06-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 141000,
+   "spent_eur": 31020,
+   "risks": [
+    "Rents for the regional office rising",
+    "Wages above our budget in the capital",
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "IT",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-12-23",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-02-01",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 202000,
+   "spent_eur": 48480,
+   "risks": [
+    "Wages above our budget in the capital",
+    "Local labour law needs a works council agreement",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "DK",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-01-22",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-03-03",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-04-12",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-05-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-07-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-08-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 129000,
+   "spent_eur": 28380,
+   "risks": [
+    "Public holiday calendar differs per region",
+    "Local labour law needs a works council agreement",
+    "Wages above our budget in the capital"
+   ]
+  },
+  {
+   "country": "LU",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-01-06",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-02-15",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-03-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-05-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-06-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-07-25",
+     "done": false
+    }
+   ],
+   "budget_eur": 102000,
+   "spent_eur": 14280,
+   "risks": [
+    "Only one sourcing channel works so far",
+    "Language: interviews need a local voice",
+    "Few people with a driving licence"
+   ]
+  },
+  {
+   "country": "FR",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-12-23",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-02-01",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 309000,
+   "spent_eur": 105060,
+   "risks": [
+    "Public holiday calendar differs per region",
+    "Local labour law needs a works council agreement",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "ES",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-04-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-06-03",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-07-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-08-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-10-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-11-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 182000,
+   "spent_eur": 21840,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Public holiday calendar differs per region",
+    "Work permits take longer than planned"
+   ]
+  },
+  {
+   "country": "SE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-05-25",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-07-04",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-08-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-09-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-11-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-12-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 176000,
+   "spent_eur": 12320,
+   "risks": [
+    "Seasonal peak overlaps with launch",
+    "Tax registration still open",
+    "Local labour law needs a works council agreement"
+   ]
+  },
+  {
+   "country": "RO",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-05-08",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-06-17",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-07-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-09-05",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-10-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-11-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 125000,
+   "spent_eur": 6250,
+   "risks": [
+    "Wages above our budget in the capital",
+    "Rents for the regional office rising",
+    "Local labour law needs a works council agreement"
+   ]
+  },
+  {
+   "country": "PT",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-08-08",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-09-17",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-10-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-12-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-01-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-02-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 126000,
+   "spent_eur": 15120,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Wages above our budget in the capital"
+   ]
+  },
+  {
+   "country": "IE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-08-25",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-10-04",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-11-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-12-23",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-02-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-03-12",
+     "done": false
+    }
+   ],
+   "budget_eur": 121000,
+   "spent_eur": 9680,
+   "risks": [
+    "Rents for the regional office rising",
+    "Tax registration still open",
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "FI",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-09-23",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-11-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-12-12",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-01-21",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-03-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-04-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 116000,
+   "spent_eur": 9280,
+   "risks": [
+    "Tax registration still open",
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "RS",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-10-07",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-11-16",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-12-26",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-02-04",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-03-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-04-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 112000,
+   "spent_eur": 2240,
+   "risks": [
+    "Few people with a driving licence",
+    "Work permits take longer than planned"
+   ]
+  },
+  {
+   "country": "GB",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-09-08",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-10-18",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-11-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-01-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-02-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-03-27",
+     "done": false
+    }
+   ],
+   "budget_eur": 282000,
+   "spent_eur": 143820,
+   "risks": [
+    "Only one sourcing channel works so far",
+    "Public holiday calendar differs per region",
+    "Payroll provider not yet signed"
+   ]
+  },
+  {
+   "country": "NO",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "GR",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "BG",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "EE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "LV",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "LT",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "CA",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-01-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-03-03",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-04-12",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-05-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-07-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-08-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 210000,
+   "spent_eur": 39900,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Language: interviews need a local voice"
+   ]
+  },
+  {
+   "country": "MX",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-08-25",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-10-04",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-11-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-12-23",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-02-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-03-12",
+     "done": false
+    }
+   ],
+   "budget_eur": 175000,
+   "spent_eur": 8750,
+   "risks": [
+    "Strong competitor already hiring riders",
+    "Payroll provider not yet signed",
+    "Rents for the regional office rising"
+   ]
+  },
+  {
+   "country": "BR",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-08-08",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-09-17",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-10-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-12-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-01-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-02-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 215000,
+   "spent_eur": 36550,
+   "risks": [
+    "Payroll provider not yet signed",
+    "Tax registration still open",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "AU",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-11-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-01-01",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-02-10",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-03-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-05-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-06-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 197000,
+   "spent_eur": 53190,
+   "risks": [
+    "Payroll provider not yet signed",
+    "Strong competitor already hiring riders",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "JP",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-02-22",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-04-03",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-05-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-06-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-08-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-09-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 210000,
+   "spent_eur": 33600,
+   "risks": [
+    "Public holiday calendar differs per region",
+    "Work permits take longer than planned",
+    "Few people with a driving licence"
+   ]
+  },
+  {
+   "country": "HK",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-01-06",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-02-15",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-03-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-05-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-06-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-07-25",
+     "done": false
+    }
+   ],
+   "budget_eur": 110000,
+   "spent_eur": 24200,
+   "risks": [
+    "Language: interviews need a local voice",
+    "Only one sourcing channel works so far"
+   ]
+  },
+  {
+   "country": "KR",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-05-25",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-07-04",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-08-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-09-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-11-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-12-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 156000,
+   "spent_eur": 7800,
+   "risks": [
+    "Language: interviews need a local voice",
+    "Strong competitor already hiring riders",
+    "Tax registration still open"
+   ]
+  },
+  {
+   "country": "IN",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-06-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-08-03",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-09-12",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-10-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-12-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-01-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 236000,
+   "spent_eur": 21240,
+   "risks": [
+    "Wages above our budget in the capital",
+    "Only one sourcing channel works so far"
+   ]
+  },
+  {
+   "country": "TH",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-08-08",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-09-17",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-10-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2027-12-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-01-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-02-24",
+     "done": false
+    }
+   ],
+   "budget_eur": 183000,
+   "spent_eur": 5490,
+   "risks": [
+    "Work permits take longer than planned",
+    "Seasonal peak overlaps with launch"
+   ]
+  },
+  {
+   "country": "VN",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-09-08",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-10-18",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-11-27",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-01-06",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-02-15",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-03-26",
+     "done": false
+    }
+   ],
+   "budget_eur": 180000,
+   "spent_eur": 3600,
+   "risks": [
+    "Local labour law needs a works council agreement",
+    "Wages above our budget in the capital",
+    "Rents for the regional office rising"
+   ]
+  },
+  {
+   "country": "ID",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-09-23",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2027-11-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2027-12-12",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-01-21",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-03-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-04-10",
+     "done": false
+    }
+   ],
+   "budget_eur": 166000,
+   "spent_eur": 4980,
+   "risks": [
+    "Rents for the regional office rising",
+    "Strong competitor already hiring riders"
+   ]
+  },
+  {
+   "country": "CN",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2027-12-24",
+     "done": false
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2028-02-02",
+     "done": false
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2028-03-13",
+     "done": false
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2028-04-22",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2028-06-01",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2028-07-11",
+     "done": false
+    }
+   ],
+   "budget_eur": 0,
+   "spent_eur": 0,
+   "risks": []
+  },
+  {
+   "country": "AE",
+   "phases": [
+    {
+     "name": "Market study",
+     "date": "2026-08-03",
+     "done": true
+    },
+    {
+     "name": "Legal entity and payroll",
+     "date": "2026-09-12",
+     "done": true
+    },
+    {
+     "name": "Country lead hired",
+     "date": "2026-10-22",
+     "done": true
+    },
+    {
+     "name": "Sourcing live",
+     "date": "2026-12-01",
+     "done": false
+    },
+    {
+     "name": "First market go-live",
+     "date": "2027-01-10",
+     "done": false
+    },
+    {
+     "name": "All markets live",
+     "date": "2027-02-19",
+     "done": false
+    }
+   ],
+   "budget_eur": 183000,
+   "spent_eur": 106140,
+   "risks": [
+    "Public holiday calendar differs per region",
+    "Work permits take longer than planned",
+    "Tax registration still open"
+   ]
+  }
+ ]
+}

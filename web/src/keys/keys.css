@@ -1,0 +1,22 @@
+.keys-hints { position: fixed; inset: 0; width: auto; height: auto; margin: 0; padding: 0; border: 0; background: none; overflow: hidden; pointer-events: none; animation: keys-in 120ms ease-out }
+.keys-hints kbd { position: absolute; transform: translate(-50%, -50%); white-space: nowrap }
+.keys-hints kbd, .keys-palette kbd { min-width: 18px; padding: 0 5px; border-radius: var(--r-xs); font: var(--fw-medium) var(--fs-xs)/18px var(--font-sans); text-align: center }
+.keys-hints kbd { background: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 1px var(--surface), var(--shadow-sm) }
+@keyframes keys-in { from { opacity: 0 } }
+
+.keys-palette { width: min(620px, calc(100vw - 32px)); max-height: min(560px, 76dvh); margin: 12dvh auto auto; padding: 0; border: 1px solid var(--hair-strong); border-radius: var(--r-lg); background: var(--surface); color: var(--ink); box-shadow: var(--shadow-lg); overflow: hidden }
+.keys-palette[open] { display: flex; flex-direction: column }
+.keys-palette::backdrop { background: rgb(0 0 0 / .45) }
+.keys-palette__field { flex: none; padding: var(--sp-4); border: 0; border-bottom: 1px solid var(--hair); outline: 0; background: none; color: inherit; font: inherit; font-size: var(--fs-lg) }
+.keys-palette ul { margin: 0; padding: 0; list-style: none }
+.keys-palette > ul { flex: 1; min-height: 0; overflow-y: auto; padding: var(--sp-2); scroll-padding: var(--sp-8) 0 var(--sp-2) }
+.keys-palette__group { display: block; padding: var(--sp-2) var(--sp-3) var(--sp-1); color: var(--ink-2); font-size: var(--fs-xs) }
+.keys-palette [role=option] { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-2) var(--sp-3); border-radius: var(--r-sm); cursor: pointer }
+.keys-palette [aria-selected=true] { background: var(--accent-soft); box-shadow: inset 2px 0 var(--accent) }
+.keys-palette__name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.keys-palette__name span { margin-left: var(--sp-2); color: var(--ink-2) }
+.keys-palette__keys { display: flex; gap: 3px }
+.keys-palette kbd { border: 1px solid var(--hair-strong); color: var(--ink-2) }
+.keys-palette__none { padding: var(--sp-4); color: var(--ink-2) }
+@media (max-width: 900px) { .keys-palette__field { font-size: 16px } }
+@media (prefers-reduced-motion: reduce) { .keys-hints { animation: none } }

@@ -1,0 +1,27 @@
+/* Buttons that feel alive: hover lift, springy squash on press, ink from the finger, magnetic primary.
+ * `translate` and `scale` are separate properties so magnet, lift and press add up without fighting.
+ * Office tab and maps stay still (Grokky, Mapy). */
+:where(.hx-btn,.hx-chip,.rail a,.rail__dark,[role=tab],.kiosk__talk):not(:where([class^="bo-"],[class*=" bo-"],[class^="ofm"],[class*=" ofm"],.maplibregl-map) *){
+  --lift:0px;--press:1;--mx:0px;--my:0px;
+  translate:var(--mx) calc(var(--my) + var(--lift));
+  scale:var(--press);
+  transition-property:background-color,border-color,color,box-shadow,translate,scale,outline-offset;
+  transition-duration:var(--dur-fast),var(--dur-fast),var(--dur-fast),var(--m),var(--m-spring),var(--m-spring),var(--m);
+  transition-timing-function:var(--ease),var(--ease),var(--ease),var(--ease-fluid),var(--spring),var(--spring),var(--spring);
+  -webkit-tap-highlight-color:transparent;
+}
+:where(.hx-btn,.kiosk__talk):not(:disabled,[aria-disabled=true]):hover{--lift:-1px;box-shadow:var(--shadow-sm)}
+:where(.hx-btn,.hx-chip,.rail a,.rail__dark,[role=tab],.kiosk__talk):not(:disabled,[aria-disabled=true]):active{--press:.955;--lift:0px;transition-duration:var(--dur-fast),var(--dur-fast),var(--dur-fast),var(--m-fast),90ms,90ms,var(--m)}
+/* Focus ring glides in instead of popping */
+:where(.hx-btn,.hx-chip,.rail a,.rail__dark,[role=tab]):focus-visible{outline-offset:2px}
+:where(.hx-btn,.hx-chip,.rail a,.rail__dark,[role=tab]):not(:focus-visible){outline-offset:6px}
+
+/* Ink: a liquid drop that swells from the press point and melts away */
+.m-ink{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;contain:strict}
+.m-ink i{position:absolute;left:var(--x);top:var(--y);width:var(--d);height:var(--d);margin:calc(var(--d) / -2) 0 0 calc(var(--d) / -2);border-radius:50%;background:currentColor;opacity:.16;filter:blur(2px);transform:scale(0);animation:m-ink var(--m-slow) var(--ease-fluid) forwards}
+.m-ink i.out{animation:m-ink var(--m-slow) var(--ease-fluid) forwards,m-ink-out var(--m-slow) var(--ease) forwards}
+.hx-btn--primary .m-ink i{opacity:.28;background:var(--accent-ink)}
+@keyframes m-ink{to{transform:scale(1)}}
+@keyframes m-ink-out{to{opacity:0}}
+@media (prefers-reduced-motion: reduce){.m-ink{display:none}}
+:root.reduced-animations .m-ink{display:none}

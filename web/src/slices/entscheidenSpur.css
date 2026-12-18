@@ -1,0 +1,31 @@
+/* Die Spur einer Entscheidung: von links nach rechts, so hoch wie ihr Inhalt. */
+.sp { position: relative; margin: var(--sp-1) 0 var(--sp-4); padding: var(--sp-5) var(--sp-10) var(--sp-5) var(--sp-5); border-radius: var(--r-lg); background: var(--surface-2); font-size: var(--fs-base) }
+.sp--wait { display: grid; place-items: center; min-height: 100px; color: var(--ink-2) }
+.sp-close { position: absolute; top: var(--sp-2); right: var(--sp-2); z-index: 2 }
+.sp-back { margin: calc(-1 * var(--sp-2)) 0 var(--sp-3) }
+.sp-lines { position: relative }
+.sp-lines > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none }
+.sp-lines path { fill: none; stroke: var(--muted); stroke-width: 1.5 }
+.sp-flow { position: relative; display: flex; align-items: center; gap: var(--sp-10) }
+.sp-col { display: grid; flex: 0 1 260px; gap: var(--sp-3); min-width: 0 }
+.sp-col:has(> .sp-me) { flex: 0 1 auto; min-width: min(100%, 9em); max-width: 22em }
+.sp-step { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--sp-3); width: 100%; padding: var(--sp-3); border: 1px solid var(--hair-strong); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font: inherit; line-height: var(--lh-tight); text-align: start; text-decoration: none; cursor: pointer }
+.sp-step:hover { border-color: var(--accent) }
+.sp-step:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px }
+.sp-step > svg { color: var(--ink-2) }
+.sp-step[data-lane=agent] > svg { color: var(--violet-text) }
+.sp-step > span { display: grid; gap: 2px; min-width: 0; overflow-wrap: break-word }
+.sp .sp-step > span > span { color: var(--ink); display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3 }
+.sp-step b { color: var(--ink); font-size: var(--fs-xl); font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums }
+.sp-me { display: grid; gap: var(--sp-1); padding: var(--sp-3) var(--sp-4); border: 2px solid var(--ink-2); border-radius: var(--r-md); background: var(--raised); line-height: var(--lh-tight) }
+.sp-me span { color: var(--ink-2) }
+.sp-me b { font-size: var(--fs-lg); font-weight: var(--fw-semibold) }
+.sp-none, .sp-note { color: var(--ink-2) }
+.sp-note { margin-top: var(--sp-4); font-size: var(--fs-md) }
+
+@media (max-width: 900px) {
+  .sp { padding: var(--sp-10) var(--sp-3) var(--sp-3) }
+  .sp-flow { flex-direction: column; align-items: stretch; gap: var(--sp-3) }
+  .sp-col, .sp-col:has(> .sp-me) { flex: none; max-width: none }
+  .sp-lines > svg { display: none }
+}

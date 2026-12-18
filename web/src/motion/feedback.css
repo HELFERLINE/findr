@@ -1,0 +1,74 @@
+/* Decision feedback. Colours only from Helix tokens; motion tokens collapse under reduced motion. */
+
+/* Press and wait: the chosen option looks pressed and spins, the others step back. */
+[data-fb]{transition:opacity var(--m-fast) var(--ease-fluid),transform var(--m-fast) var(--ease-fluid),filter var(--m-fast)}
+[data-fb=busy]{border-color:var(--accent)!important;background:var(--accent-soft)!important;box-shadow:inset 0 0 0 1px var(--accent);transform:scale(.985);cursor:progress;opacity:1!important}
+[data-fb=dim]{opacity:.38;filter:saturate(.4);pointer-events:none}
+.fb-spin{width:14px;height:14px;margin-inline-start:var(--sp-2);vertical-align:middle;justify-self:start}
+.opt .fb-spin{position:absolute;top:var(--sp-3);right:var(--sp-3);margin:0}
+.opt[data-fb]{position:relative}
+
+/* Decided: the card turns into its answer, check drawn in accent. */
+.fb-done{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;gap:var(--sp-3);padding:var(--sp-4);
+  border-radius:inherit;background:color-mix(in srgb,var(--accent) 12%,var(--raised));box-shadow:inset 0 0 0 1.5px var(--accent);color:var(--ink);text-align:start;
+  animation:fb-in var(--m) var(--ease-fluid) both}
+.fb-done > div{display:grid;gap:2px;min-width:0}
+.fb-done b{font-size:var(--fs-lg);font-weight:var(--fw-semibold);color:var(--accent-text)}
+.fb-done span{color:var(--ink-2);font-size:var(--fs-md)}
+.fb-done--out{animation:fb-out var(--m) var(--ease-fluid) both}
+.fb-check{flex:none;width:32px;height:32px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fb-check circle{stroke-dasharray:63;stroke-dashoffset:63;animation:fb-draw var(--m) var(--ease-fluid) forwards}
+.fb-check path{stroke-width:2.4;stroke-dasharray:16;stroke-dashoffset:16;animation:fb-draw var(--m) var(--ease-fluid) calc(var(--m) * .6) forwards}
+.kiosk__waiting .fb-done b,.en-list .fb-done b{font-size:var(--fs-md)}
+@keyframes fb-in{from{opacity:0;transform:scale(.97)}}
+@keyframes fb-out{to{opacity:0;transform:scale(.99)}}
+@keyframes fb-draw{to{stroke-dashoffset:0}}
+
+/* The copy that stays where a card was, then folds away. */
+.fb-ghost{pointer-events:none}
+.fb-fold{overflow:hidden;opacity:0;margin-block:0!important;padding-block:0!important;border-width:0!important;height:0!important;
+  transition:height var(--m) var(--ease-snap),opacity var(--m) var(--ease-fluid),margin var(--m) var(--ease-snap),padding var(--m) var(--ease-snap)}
+
+/* Not saved: a short shake and the reason in the card. */
+.fb-shake{animation:fb-shake 420ms var(--ease-snap)}
+@keyframes fb-shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+.fb-err{margin:var(--sp-3) 0 0;padding:var(--sp-2) var(--sp-3);border-radius:var(--r-sm);background:var(--critical-soft);color:var(--critical-text);font-size:var(--fs-sm);animation:fb-in var(--m) var(--ease-fluid) both}
+
+/* Consequences: a number that changes bumps once, one that drops to nothing shrinks away. */
+.fb-bump{animation:fb-bump var(--m-slow) var(--spring)}
+@keyframes fb-bump{0%{transform:scale(1)}35%{transform:scale(1.28);box-shadow:0 0 0 4px rgb(var(--accent-rgb) / .25)}100%{transform:scale(1);box-shadow:0 0 0 0 rgb(var(--accent-rgb) / 0)}}
+.fb-gone{animation:fb-gone 600ms var(--ease-fluid) forwards}
+@keyframes fb-gone{to{opacity:0;transform:scale(.4)}}
+.fb-new{animation:fb-new 1100ms var(--ease-fluid);border-radius:var(--r-sm)}
+@keyframes fb-new{0%{opacity:0;transform:translateY(-8px);background:var(--accent-soft)}25%{opacity:1;transform:none;background:var(--accent-soft)}100%{background:transparent}}
+
+/* Toasts: one glance at the bottom centre. As wide as their words, one line each; a click beside their buttons goes through. */
+.fb-toasts{position:fixed;left:50%;bottom:calc(var(--sp-6) + var(--safe-bottom, 0px));z-index:var(--z-toast);translate:-50% 0;display:flex;flex-direction:column;align-items:center;gap:var(--sp-2);pointer-events:none;width:max-content;max-width:min(520px,calc(100vw - 2 * var(--sp-4)))}
+.fb-toast{display:flex;align-items:center;gap:var(--sp-3);max-width:100%;padding:var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-4);
+  border-radius:var(--r-lg);border:1px solid var(--toast-hair);background:color-mix(in srgb,var(--toast-bg) 94%,transparent);color:var(--toast-ink);
+  backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:var(--shadow-lg);
+  animation:fb-toast-in var(--m) var(--spring-soft) both}
+.fb-toast svg{flex:none;width:28px;height:28px;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fb-toast svg circle{fill:var(--ok)}
+.fb-toast svg path{stroke:var(--toast-bg)}
+.fb-toast[data-tone=critical] svg circle{fill:var(--critical)}
+.fb-toast > div{display:grid;min-width:0;margin-inline-end:var(--sp-2)}
+.fb-toast b,.fb-toast span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fb-toast b{font-weight:var(--fw-semibold);font-size:var(--fs-lg);line-height:1.3}
+.fb-toast span{color:var(--toast-ink-2);font-size:var(--fs-md);line-height:1.35}
+.fb-toast[data-tone=critical] span{white-space:normal}
+.fb-toast button{pointer-events:auto;flex:none;border:0;background:transparent;color:var(--toast-ink-2);font:inherit;cursor:pointer}
+.fb-toast button:hover{background:var(--toast-hover)}
+.fb-toast .fb-toast__act{height:32px;padding:0 var(--sp-3);border-radius:var(--r-md);background:var(--toast-hover);color:var(--toast-ink);font-weight:var(--fw-medium)}
+.fb-toast__x{width:28px;height:28px;border-radius:var(--r-full);font-size:var(--fs-lg)!important;line-height:1}
+.fb-toast--out{animation:fb-toast-out 220ms var(--ease-fluid) forwards}
+@keyframes fb-toast-in{from{opacity:0;transform:translateY(14px) scale(.97)}}
+@keyframes fb-toast-out{to{opacity:0;transform:translateY(8px) scale(.98)}}
+
+@media (prefers-reduced-motion: reduce){
+  .fb-done,.fb-done--out,.fb-shake,.fb-bump,.fb-gone,.fb-new,.fb-toast,.fb-toast--out,.fb-err{animation:none}
+  .fb-check circle,.fb-check path{animation:none;stroke-dashoffset:0}
+  [data-fb]{transition:none}
+}
+:root.reduced-animations :is(.fb-done,.fb-done--out,.fb-shake,.fb-bump,.fb-gone,.fb-new,.fb-toast,.fb-toast--out,.fb-err){animation:none}
+:root.reduced-animations .fb-check :is(circle,path){animation:none;stroke-dashoffset:0}

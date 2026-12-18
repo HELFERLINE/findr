@@ -1,0 +1,1033 @@
+/*
+ * Design-system atoms as classes on native elements (<button class="hx-btn">, <input class="hx-input">,
+ * <span class="hx-badge">). Larger patterns are components in src/app/ui. docs/design/components.md shows
+ * every class with its variants; use them instead of writing a button, badge or field again.
+ */
+
+@layer primitives {
+  /* ---------------------------------------------------------------- Buttons */
+
+  .hx-btn {
+    --_bg: var(--surface);
+    --_bg-hover: var(--surface-2);
+    --_bg-pressed: var(--hover);
+    --_ink: var(--ink);
+    --_border: var(--hair-strong);
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--sp-2);
+    min-block-size: var(--control-h);
+    padding: 0 var(--sp-3);
+    border: 1px solid var(--_border);
+    border-radius: var(--r-md);
+    background: var(--_bg);
+    color: var(--_ink);
+    font: var(--fw-medium) var(--fs-base) / 1 var(--font-sans);
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: var(--shadow-xs);
+    transition:
+      background-color var(--dur-fast) var(--ease),
+      border-color var(--dur-fast) var(--ease),
+      color var(--dur-fast) var(--ease);
+  }
+
+  .hx-btn:hover {
+    background: var(--_bg-hover);
+  }
+
+  .hx-btn:active {
+    background: var(--_bg-pressed);
+  }
+
+  .hx-btn:disabled,
+  .hx-btn[aria-disabled='true'] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  .hx-btn[aria-busy='true'] {
+    cursor: progress;
+  }
+
+  .hx-btn > hx-icon {
+    --hx-icon-size: 16px;
+    margin-inline: -2px;
+    color: var(--_icon, currentColor);
+  }
+
+  .hx-btn--primary {
+    --_bg: var(--accent);
+    --_bg-hover: var(--accent-hover);
+    --_bg-pressed: var(--accent-pressed);
+    --_ink: var(--accent-ink);
+    --_border: transparent;
+  }
+
+  .hx-btn--secondary {
+    --_icon: var(--ink-2);
+  }
+
+  .hx-btn--ghost {
+    --_bg: transparent;
+    --_bg-hover: var(--hover);
+    --_bg-pressed: var(--pressed);
+    --_border: transparent;
+    --_icon: var(--ink-2);
+    box-shadow: none;
+  }
+
+  .hx-btn--danger {
+    --_bg: var(--critical);
+    --_bg-hover: var(--critical-text);
+    --_bg-pressed: var(--critical-text);
+    --_ink: #fff;
+    --_border: transparent;
+  }
+
+  .hx-btn--danger-ghost {
+    --_bg: transparent;
+    --_bg-hover: var(--critical-soft);
+    --_bg-pressed: var(--critical-soft);
+    --_ink: var(--critical-text);
+    --_border: transparent;
+    box-shadow: none;
+  }
+
+  .hx-btn--sm {
+    min-block-size: var(--control-h-sm);
+    padding: 0 var(--sp-2);
+    font-size: var(--fs-md);
+    border-radius: var(--r-sm);
+  }
+
+  .hx-btn--lg {
+    min-block-size: var(--control-h-lg);
+    padding: 0 var(--sp-4);
+  }
+
+  /* Square button holding only an icon; give it aria-label */
+  .hx-btn--icon {
+    inline-size: var(--control-h);
+    padding: 0;
+  }
+
+  .hx-btn--icon.hx-btn--sm {
+    inline-size: var(--control-h-sm);
+  }
+
+  .hx-btn--block {
+    inline-size: 100%;
+  }
+
+  /* A row of buttons sharing borders, like a toolbar segment */
+  .hx-btn-group {
+    display: inline-flex;
+    border: 1px solid var(--hair-strong);
+    border-radius: var(--r-md);
+    background: var(--surface);
+    box-shadow: var(--shadow-xs);
+    overflow: hidden;
+  }
+
+  .hx-btn-group > .hx-btn {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .hx-btn-group > .hx-btn + .hx-btn {
+    border-inline-start: 1px solid var(--hair);
+  }
+
+  /* ---------------------------------------------------------------- Form controls */
+
+  .hx-input,
+  .hx-select,
+  .hx-textarea {
+    inline-size: 100%;
+    min-block-size: var(--control-h);
+    padding: 0 var(--sp-3);
+    border: 1px solid var(--hair-strong);
+    border-radius: var(--r-md);
+    background: var(--surface);
+    color: var(--ink);
+    font: var(--fw-regular) var(--fs-base) / var(--lh) var(--font-sans);
+    box-shadow: var(--shadow-xs);
+    transition:
+      border-color var(--dur-fast) var(--ease),
+      box-shadow var(--dur-fast) var(--ease);
+  }
+
+  .hx-textarea {
+    padding: var(--sp-2) var(--sp-3);
+    min-block-size: calc(var(--control-h) * 2.5);
+    resize: vertical;
+  }
+
+  .hx-select {
+    appearance: none;
+    padding-inline-end: var(--sp-8);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237d8390' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right var(--sp-2) center;
+    background-size: 16px;
+    cursor: pointer;
+  }
+
+  /*
+   * A text field that offers the values it takes (<input class="hx-select" list="…">, e.g. a country code) reads as a
+   * choice: the select's chevron instead of the browser's black arrow. The arrow stays, unseen, on top of the chevron,
+   * so a click there still opens the suggestions; typing and ↓ open them too.
+   */
+  input.hx-select {
+    position: relative;
+    cursor: text;
+  }
+
+  input.hx-select::-webkit-calendar-picker-indicator,
+  input.hx-select::-webkit-list-button {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    inline-size: var(--sp-8);
+    block-size: auto;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .hx-input::placeholder,
+  .hx-textarea::placeholder {
+    color: var(--muted);
+  }
+
+  .hx-input:hover,
+  .hx-select:hover,
+  .hx-textarea:hover {
+    border-color: var(--muted);
+  }
+
+  .hx-input:focus-visible,
+  .hx-select:focus-visible,
+  .hx-textarea:focus-visible {
+    outline: none;
+    border-color: var(--ring);
+    box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 0.18);
+  }
+
+  .hx-input[aria-invalid='true'],
+  .hx-select[aria-invalid='true'],
+  .hx-textarea[aria-invalid='true'],
+  .hx-input.ng-invalid.ng-touched,
+  .hx-select.ng-invalid.ng-touched,
+  .hx-textarea.ng-invalid.ng-touched {
+    border-color: var(--critical);
+  }
+
+  .hx-input:disabled,
+  .hx-select:disabled,
+  .hx-textarea:disabled,
+  .hx-input[readonly] {
+    background: var(--surface-2);
+    color: var(--ink-2);
+    cursor: not-allowed;
+  }
+
+  .hx-input--sm,
+  .hx-select--sm {
+    min-block-size: var(--control-h-sm);
+    font-size: var(--fs-md);
+    border-radius: var(--r-sm);
+  }
+
+  /* Label above control, hint and error below */
+  .hx-field {
+    display: grid;
+    gap: 6px;
+    min-inline-size: 0;
+  }
+
+  .hx-label {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-medium);
+    color: var(--ink);
+  }
+
+  .hx-label__optional {
+    margin-inline-start: var(--sp-1);
+    font-weight: var(--fw-regular);
+    color: var(--muted);
+  }
+
+  .hx-hint {
+    font-size: var(--fs-sm);
+    color: var(--muted);
+  }
+
+  .hx-error {
+    font-size: var(--fs-sm);
+    color: var(--critical-text);
+  }
+
+  /* Input with a leading icon (search fields) */
+  .hx-input-icon {
+    position: relative;
+    display: block;
+  }
+
+  .hx-input-icon > hx-icon {
+    --hx-icon-size: 16px;
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: var(--sp-3);
+    margin-block: auto;
+    color: var(--muted);
+    pointer-events: none;
+  }
+
+  .hx-input-icon > .hx-input {
+    padding-inline-start: calc(var(--sp-3) + 16px + var(--sp-2));
+  }
+
+  .hx-check {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    font-size: var(--fs-base);
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .hx-check > input[type='checkbox'],
+  .hx-check > input[type='radio'] {
+    inline-size: 16px;
+    block-size: 16px;
+    margin: 0;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+
+  /* A choice that cannot be made reads as one: muted text and no pointer, like a disabled menu item (the browser greys the box). */
+  .hx-check:has(> input:disabled) {
+    color: var(--muted);
+    cursor: not-allowed;
+  }
+
+  .hx-check > input:disabled {
+    cursor: not-allowed;
+  }
+
+  /* <input type="checkbox" role="switch" class="hx-switch"> */
+  .hx-switch {
+    appearance: none;
+    position: relative;
+    flex: none;
+    inline-size: 34px;
+    block-size: 20px;
+    margin: 0;
+    border-radius: var(--r-full);
+    background: var(--hair-strong);
+    cursor: pointer;
+    transition: background-color var(--dur) var(--ease);
+  }
+
+  .hx-switch::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 2px;
+    inset-inline-start: 2px;
+    inline-size: 16px;
+    block-size: 16px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--dur) var(--ease);
+  }
+
+  .hx-switch:checked {
+    background: var(--accent);
+  }
+
+  .hx-switch:checked::after {
+    transform: translateX(14px);
+  }
+
+  .hx-switch:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  /* In a .hx-check label the switch keeps its size; the checkbox rule there would shrink it to 16 × 16. */
+  .hx-check > input[type='checkbox'].hx-switch {
+    inline-size: 34px;
+    block-size: 20px;
+  }
+
+  /* ---------------------------------------------------------------- Badges, dots, counts */
+
+  /* Status: a hairline pill with a coloured dot, e.g. <span class="hx-badge" data-tone="ok">Abgeschlossen</span> */
+  .hx-badge {
+    --_tone: var(--gray);
+    --_tone-text: var(--gray-text);
+    --_tone-soft: var(--gray-soft);
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    max-inline-size: 100%;
+    block-size: 22px;
+    padding: 0 var(--sp-2);
+    border: 1px solid var(--hair);
+    border-radius: var(--r-full);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-medium);
+    line-height: 1;
+    white-space: nowrap;
+    vertical-align: middle;
+    justify-self: start;
+    align-self: center;
+  }
+
+  .hx-badge::before {
+    content: '';
+    flex: none;
+    inline-size: 6px;
+    block-size: 6px;
+    border-radius: 50%;
+    background: var(--_tone);
+  }
+
+  /* Filled tint instead of a dot: for flags and categories, not states */
+  .hx-badge--soft {
+    border-color: transparent;
+    background: var(--_tone-soft);
+    color: var(--_tone-text);
+  }
+
+  .hx-badge--soft::before,
+  .hx-badge--plain::before {
+    display: none;
+  }
+
+  .hx-badge > hx-icon {
+    --hx-icon-size: 13px;
+  }
+
+  .hx-badge[data-tone='ok'] {
+    --_tone: var(--ok);
+    --_tone-text: var(--ok-text);
+    --_tone-soft: var(--ok-soft);
+  }
+
+  .hx-badge[data-tone='warning'] {
+    --_tone: var(--warning);
+    --_tone-text: var(--warning-text);
+    --_tone-soft: var(--warning-soft);
+  }
+
+  .hx-badge[data-tone='serious'] {
+    --_tone: var(--serious);
+    --_tone-text: var(--serious-text);
+    --_tone-soft: var(--serious-soft);
+  }
+
+  .hx-badge[data-tone='critical'] {
+    --_tone: var(--critical);
+    --_tone-text: var(--critical-text);
+    --_tone-soft: var(--critical-soft);
+  }
+
+  .hx-badge[data-tone='info'] {
+    --_tone: var(--info);
+    --_tone-text: var(--info-text);
+    --_tone-soft: var(--info-soft);
+  }
+
+  .hx-badge[data-tone='violet'] {
+    --_tone: var(--violet);
+    --_tone-text: var(--violet-text);
+    --_tone-soft: var(--violet-soft);
+  }
+
+  .hx-badge[data-tone='teal'] {
+    --_tone: var(--teal);
+    --_tone-text: var(--teal-text);
+    --_tone-soft: var(--teal-soft);
+  }
+
+  :root.dark-mode-theme .hx-badge:not(.hx-badge--plain) {
+    color: var(--_tone-text);
+  }
+
+  .hx-badge[data-tone='accent'] {
+    --_tone: var(--accent);
+    --_tone-text: var(--accent-text);
+    --_tone-soft: var(--accent-soft);
+  }
+
+  .hx-dot {
+    display: inline-block;
+    flex: none;
+    inline-size: 8px;
+    block-size: 8px;
+    border-radius: 50%;
+    background: var(--gray);
+  }
+
+  .hx-dot[data-tone='ok'] { background: var(--ok); }
+  .hx-dot[data-tone='warning'] { background: var(--warning); }
+  .hx-dot[data-tone='serious'] { background: var(--serious); }
+  .hx-dot[data-tone='critical'] { background: var(--critical); }
+  .hx-dot[data-tone='info'] { background: var(--info); }
+  .hx-dot[data-tone='violet'] { background: var(--violet); }
+  .hx-dot[data-tone='teal'] { background: var(--teal); }
+  .hx-dot[data-tone='accent'] { background: var(--accent); }
+
+  /* A number next to a label: nav entries, tabs, section titles */
+  .hx-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 20px;
+    block-size: 20px;
+    padding: 0 6px;
+    border: 1px solid var(--hair);
+    border-radius: var(--r-sm);
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-semibold);
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+
+  .hx-count--accent {
+    border-color: transparent;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .hx-count--critical {
+    border-color: transparent;
+    background: var(--critical);
+    color: #fff;
+  }
+
+  .hx-kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 20px;
+    block-size: 20px;
+    padding: 0 5px;
+    border: 1px solid var(--hair-strong);
+    border-block-end-width: 2px;
+    border-radius: var(--r-xs);
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font: var(--fw-medium) var(--fs-xs) / 1 var(--font-sans);
+  }
+
+  /* ---------------------------------------------------------------- Filter chips */
+
+  /* Toolbar filter: <button class="hx-chip"><hx-icon name="flag"/>Land<hx-icon name="chevron-down"/></button> */
+  .hx-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    block-size: var(--control-h-sm);
+    padding: 0 var(--sp-3);
+    border: 1px solid var(--hair-strong);
+    border-radius: var(--r-full);
+    background: var(--surface);
+    color: var(--ink-2);
+    font: var(--fw-medium) var(--fs-md) / 1 var(--font-sans);
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color var(--dur-fast) var(--ease),
+      border-color var(--dur-fast) var(--ease);
+  }
+
+  .hx-chip:hover {
+    background: var(--surface-2);
+    border-color: var(--muted);
+  }
+
+  .hx-chip > hx-icon {
+    --hx-icon-size: 15px;
+    color: var(--muted);
+  }
+
+  .hx-chip[aria-pressed='true'],
+  .hx-chip--active {
+    border-color: rgb(var(--accent-rgb) / 0.45);
+    background: var(--accent-soft);
+    color: var(--accent-text);
+  }
+
+  .hx-chip[aria-pressed='true'] > hx-icon,
+  .hx-chip--active > hx-icon {
+    color: var(--accent-text);
+  }
+
+  .hx-chip__value {
+    color: var(--ink);
+    font-weight: var(--fw-semibold);
+  }
+
+  /* ---------------------------------------------------------------- Panels and sections */
+
+  .hx-panel {
+    border: 1px solid var(--hair);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+    box-shadow: var(--shadow-xs);
+    min-inline-size: 0;
+  }
+
+  .hx-panel__header {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    min-block-size: 48px;
+    padding: var(--sp-3) var(--sp-4);
+    border-block-end: 1px solid var(--hair);
+  }
+
+  .hx-panel__title {
+    margin: 0;
+    font-size: var(--fs-base);
+    font-weight: var(--fw-semibold);
+    color: var(--ink);
+  }
+
+  .hx-panel__body {
+    padding: var(--sp-4);
+  }
+
+  .hx-panel__footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--sp-2);
+    padding: var(--sp-3) var(--sp-4);
+    border-block-start: 1px solid var(--hair);
+  }
+
+  /* Small caps label over a group: "STATUS", "KONTAKT" */
+  /* Small label over a group: „Kontakt“, „Verlauf“. Sentence case: German compounds read badly in capitals. */
+  .hx-overline {
+    margin: 0;
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-medium);
+    color: var(--muted);
+  }
+
+  .hx-divider {
+    block-size: 1px;
+    margin: 0;
+    border: 0;
+    background: var(--hair);
+  }
+
+  .hx-muted {
+    color: var(--muted);
+  }
+
+  .hx-ink-2 {
+    color: var(--ink-2);
+  }
+
+  .hx-link {
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: var(--fw-medium);
+    cursor: pointer;
+  }
+
+  .hx-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  /* A link in a list's cell that reads as the cell's text (a number, a name) until hover or focus */
+  .hx-cell-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .hx-cell-link:hover,
+  .hx-cell-link:focus-visible {
+    color: var(--accent-text);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  /*
+   * A value and a muted second line in one cell, instead of another column (a file and who added it, in a drawer):
+   * <span class="hx-cell-lines"><span>Rechnung.pdf</span><span class="hx-cell-sub">von Anna, 03.12.</span></span>.
+   * Each line is an element of its own and cuts its text with „…“ where the column is narrower (a `grow` column);
+   * the second line drops the primary column's weight. The row grows to two lines (about --row-h-2).
+   */
+  .hx-cell-lines {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-inline-size: 0;
+    line-height: var(--lh-tight);
+    white-space: nowrap;
+  }
+
+  .hx-cell-lines > * {
+    min-inline-size: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hx-cell-sub {
+    color: var(--muted);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-regular);
+  }
+
+  /* Rows of a settings form (<hx-setting>, src/app/ui/setting): one hairline between neighbours */
+  hx-setting + hx-setting {
+    border-block-start: 1px solid var(--hair);
+  }
+
+  /* ---------------------------------------------------------------- Key–value lists */
+
+  /* <dl class="hx-kv"><div><dt>Telefon</dt><dd>…</dd></div>…</dl> */
+  .hx-kv {
+    display: grid;
+    grid-template-columns: minmax(120px, max-content) 1fr;
+    gap: var(--sp-2) var(--sp-6);
+    margin: 0;
+    font-size: var(--fs-base);
+  }
+
+  .hx-kv > div {
+    display: contents;
+  }
+
+  .hx-kv dt {
+    color: var(--muted);
+  }
+
+  .hx-kv dd {
+    margin: 0;
+    min-inline-size: 0;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+
+  /* Stacked variant for narrow panels: label above value */
+  .hx-kv--stacked {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: var(--sp-4);
+  }
+
+  .hx-kv--stacked > div {
+    display: grid;
+    gap: 2px;
+  }
+
+  .hx-kv--stacked dt {
+    font-size: var(--fs-sm);
+  }
+
+  /* ---------------------------------------------------------------- Simple tables */
+
+  /* For small static tables; lists with sort, selection or paging use <hx-data-table> */
+  .hx-table {
+    inline-size: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: var(--fs-md);
+  }
+
+  .hx-table th {
+    block-size: 36px;
+    padding: 0 var(--cell-px);
+    border-block-end: 1px solid var(--hair);
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font-weight: var(--fw-medium);
+    text-align: start;
+    white-space: nowrap;
+  }
+
+  .hx-table td {
+    block-size: var(--row-h);
+    padding: 0 var(--cell-px);
+    border-block-end: 1px solid var(--hair);
+    color: var(--ink);
+  }
+
+  .hx-table tbody tr:last-child td {
+    border-block-end: 0;
+  }
+
+  .hx-table tbody tr:hover td {
+    background: var(--hover);
+  }
+
+  .hx-num {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------------------------------------------------------------- Rendered Markdown */
+
+  /*
+   * Markdown rendered to HTML (a task's problem description, the previews beside a Markdown field). The HTML comes in
+   * through [innerHTML], which a component's emulated styles do not reach, so it is styled here, once. Headings step
+   * down from the page title; bullets hang left of the text so list items line up with the paragraphs around them;
+   * tables have lines; a quote has a bar on its left.
+   */
+  .hx-prose {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .hx-prose > :first-child {
+    margin-block-start: 0;
+  }
+
+  .hx-prose > :last-child {
+    margin-block-end: 0;
+  }
+
+  .hx-prose :is(p, ul, ol, blockquote, pre, table, hr) {
+    margin-block: 0 var(--sp-3);
+  }
+
+  .hx-prose :is(h1, h2, h3, h4, h5, h6) {
+    margin-block: var(--sp-4) var(--sp-2);
+    color: var(--ink);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-tight);
+  }
+
+  .hx-prose h1 {
+    font-size: var(--fs-xl);
+  }
+
+  .hx-prose h2 {
+    font-size: var(--fs-lg);
+  }
+
+  .hx-prose :is(h3, h4, h5, h6) {
+    font-size: var(--fs-base);
+  }
+
+  /* The bullet left of the text block, the item's text in line with the text around the list */
+  .hx-prose ul {
+    padding-inline-start: 0;
+    list-style: disc outside;
+  }
+
+  /* Numbers take more room than a bullet: an ordered list keeps them inside the text's edge */
+  .hx-prose ol {
+    padding-inline-start: var(--sp-5);
+    list-style: decimal outside;
+  }
+
+  .hx-prose li > :is(ul, ol) {
+    margin-block: var(--sp-1) 0;
+    padding-inline-start: var(--sp-5);
+  }
+
+  .hx-prose li + li {
+    margin-block-start: var(--sp-1);
+  }
+
+  .hx-prose li::marker {
+    color: var(--muted);
+  }
+
+  .hx-prose a {
+    color: var(--accent-text);
+    text-decoration: underline;
+  }
+
+  .hx-prose blockquote {
+    padding: var(--sp-2) var(--sp-3);
+    border-inline-start: 3px solid var(--hair-strong);
+    border-radius: 0 var(--r-sm) var(--r-sm) 0;
+    background: var(--surface-2);
+    color: var(--ink-2);
+  }
+
+  .hx-prose blockquote > :last-child {
+    margin-block-end: 0;
+  }
+
+  /* Wider than the text: the table scrolls sideways on its own */
+  .hx-prose table {
+    display: block;
+    inline-size: max-content;
+    max-inline-size: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    border-collapse: collapse;
+    font-size: var(--fs-md);
+  }
+
+  .hx-prose :is(th, td) {
+    padding: var(--sp-1) var(--sp-2);
+    border: 1px solid var(--hair-strong);
+    text-align: start;
+    vertical-align: top;
+  }
+
+  .hx-prose th {
+    background: var(--surface-2);
+    font-weight: var(--fw-semibold);
+  }
+
+  .hx-prose :is(code, pre) {
+    font-family: var(--font-mono);
+    font-size: var(--fs-md);
+  }
+
+  .hx-prose :not(pre) > code {
+    padding: 0 var(--sp-1);
+    border-radius: var(--r-xs);
+    background: var(--surface-2);
+  }
+
+  .hx-prose pre {
+    padding: var(--sp-2) var(--sp-3);
+    border-radius: var(--r-md);
+    background: var(--surface-2);
+    /* Sideways only: the vertical wheel goes on to the page. */
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .hx-prose hr {
+    border: 0;
+    border-block-start: 1px solid var(--hair);
+  }
+
+  .hx-prose img {
+    max-inline-size: 100%;
+  }
+
+  /* ---------------------------------------------------------------- Avatars */
+
+  .hx-avatar {
+    --_size: 28px;
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    inline-size: var(--_size);
+    block-size: var(--_size);
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent-text);
+    font-size: calc(var(--_size) * 0.4);
+    font-weight: var(--fw-semibold);
+    line-height: 1;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  .hx-avatar > img {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+
+  .hx-avatar--sm { --_size: 22px; }
+  .hx-avatar--lg { --_size: 40px; }
+  .hx-avatar--xl { --_size: 56px; }
+
+  /* ---------------------------------------------------------------- Loading */
+
+  .hx-skeleton {
+    display: block;
+    block-size: 12px;
+    border-radius: var(--r-xs);
+    background: linear-gradient(90deg, var(--surface-2) 0%, var(--skeleton-shine) 50%, var(--surface-2) 100%);
+    background-size: 200% 100%;
+    animation: hx-shimmer 1.4s linear infinite;
+  }
+
+  .hx-spinner {
+    display: inline-block;
+    flex: none;
+    inline-size: 16px;
+    block-size: 16px;
+    border: 2px solid var(--hair-strong);
+    border-block-start-color: var(--accent);
+    border-radius: 50%;
+    animation: hx-spin 0.7s linear infinite;
+  }
+
+  @keyframes hx-shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+
+  @keyframes hx-spin {
+    to { transform: rotate(360deg); }
+  }
+
+  :root.reduced-animations .hx-skeleton,
+  :root.reduced-animations .hx-spinner {
+    animation-duration: 0s;
+  }
+
+  /* ---------------------------------------------------------------- Layout helpers */
+
+  .hx-row {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    min-inline-size: 0;
+  }
+
+  .hx-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-4);
+    min-inline-size: 0;
+  }
+
+  .hx-spacer {
+    flex: 1 1 auto;
+  }
+
+  .hx-truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+/*
+ * „Links hervorheben“ (Einstellungen → Darstellung): links read as links before hover. Outside the layers, like the
+ * component styles, so a screen's own colour for its links does not take it back.
+ */
+:root.emphasize-links :is(.hx-link, .hx-cell-link) {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+:root.emphasize-links :is(.hx-link, .hx-cell-link):hover {
+  text-decoration-thickness: 2px;
+}

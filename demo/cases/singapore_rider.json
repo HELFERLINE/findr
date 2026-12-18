@@ -1,0 +1,145 @@
+{
+  "signals": {
+    "market": [
+      {
+        "source": "Flinkbox market notes",
+        "metric": "lieferdienst_nachfrage",
+        "value": null,
+        "period": "2026-Q4",
+        "url": "",
+        "note": "Orders rise during the monsoon months, peaks Friday to Sunday from 6 pm."
+      },
+      {
+        "source": "Flinkbox market notes",
+        "metric": "radwege_ausbau",
+        "value": null,
+        "period": "2027",
+        "url": "",
+        "note": "By bike, 15 minutes cover Tanjong Pagar, Marina Bay and Bugis."
+      },
+      {
+        "source": "Ministry of Manpower",
+        "metric": "feiertag",
+        "value": null,
+        "period": "2027-02-06",
+        "url": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "note": "Chinese New Year on 6 and 7 February 2027: people order in, and many riders want days off."
+      },
+      {
+        "source": "Flinkbox market notes",
+        "metric": "semesterstart",
+        "value": null,
+        "period": "2027-01",
+        "url": "",
+        "note": "The university term starts in January: more orders and more possible riders."
+      }
+    ],
+    "jobs": [
+      {
+        "source": "JobStreet (Flinkbox job market notes)",
+        "metric": "offene_stellen",
+        "value": 17,
+        "period": "2026-12",
+        "url": "",
+        "note": "About 17 ads for food delivery and bike couriers, mostly part-time."
+      },
+      {
+        "source": "FastJobs (Flinkbox job market notes)",
+        "metric": "offene_stellen",
+        "value": 40,
+        "period": "2026-12",
+        "url": "",
+        "note": "About 40 ads for riders, flexible shifts, own bike or e-bike."
+      },
+      {
+        "source": "Indeed (Flinkbox job market notes)",
+        "metric": "offene_stellen",
+        "value": 30,
+        "period": "2026-12",
+        "url": "",
+        "note": "About 30 ads for couriers, bonus for evening shifts."
+      },
+      {
+        "source": "MyCareersFuture (Flinkbox job market notes)",
+        "metric": "offene_stellen",
+        "value": 9,
+        "period": "2026-12",
+        "url": "",
+        "note": "About 9 ads for food delivery, wage from €1,900 gross full-time."
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "name": "L. H.",
+      "role": "Rider, e-bike, 1 year of experience",
+      "region": "Singapore-Tanjong Pagar",
+      "source": "FastJobs",
+      "source_url": "https://www.fastjobs.sg/",
+      "why": "Looks for evening shifts as a bike courier, lives in Tanjong Pagar, 10 minutes from Marina Bay.",
+      "message": "Hi, from January we are looking for riders in Tanjong Pagar and Marina Bay, evenings and weekends, bike or e-bike. Your profile fits well. Do you have time for a short chat?"
+    },
+    {
+      "name": "A. M.",
+      "role": "Bike courier",
+      "region": "Singapore-Jurong East",
+      "source": "MyCareersFuture",
+      "source_url": "https://www.mycareersfuture.gov.sg/",
+      "why": "Bike courier, available now, lives in Jurong East.",
+      "message": "Hi, we are looking for riders in Jurong East and Bugis, employed, with shifts you choose. Are you interested?"
+    },
+    {
+      "name": "S. P.",
+      "role": "Former rider, wants fixed hours",
+      "region": "Singapore-Bugis",
+      "source": "Telegram group",
+      "source_url": "https://telegram.org/",
+      "why": "Posts in a part-time job group, rode for a delivery service, wants part-time with fixed hours, mornings only.",
+      "message": "Hi, you are looking for part-time work with fixed hours: that is what we offer from January. Can we have a quick call?"
+    },
+    {
+      "name": "J. K.",
+      "role": "Rider, cargo bike",
+      "region": "Singapore-Orchard",
+      "source": "LinkedIn",
+      "source_url": "https://www.linkedin.com/jobs/",
+      "why": "Two years of deliveries, knows Orchard and Queenstown, wants a permanent job.",
+      "message": "Hi, we are building a rider team in Singapore with shifts you can plan around. Your experience would help a lot. Would you like to talk?"
+    },
+    {
+      "name": "N. R.",
+      "role": "Courier, part-time",
+      "region": "Singapore-Marina Bay",
+      "source": "Instagram",
+      "source_url": "https://www.instagram.com/",
+      "why": "Posts courier rides, looks for evening and weekend work.",
+      "message": "Hi, we are looking for experienced couriers around Marina Bay, evenings and weekends. Do you have time for a short chat?"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Grab",
+      "region": "Singapore",
+      "source_url": "https://www.grab.com/sg/",
+      "note": "Looks for delivery riders all year."
+    },
+    {
+      "name": "foodpanda",
+      "region": "Singapore",
+      "source_url": "https://www.foodpanda.sg/",
+      "note": "Looks for riders, flexible shifts."
+    },
+    {
+      "name": "Lalamove",
+      "region": "Singapore",
+      "source_url": "https://www.lalamove.com/en-sg/",
+      "note": "Couriers with their own bike, motorbike or van."
+    },
+    {
+      "name": "Pizza places in Tanjong Pagar",
+      "region": "Singapore-Tanjong Pagar",
+      "source_url": "",
+      "note": "Need riders for Friday and Saturday evenings."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+/* Custom cursor: the system cursor stays visible (native arrow, hand, caret); a small dot rides on its tip
+ * and a light ring trails and wraps controls. Only transform moves; no transitions on position. */
+.m-cursor-dot,.m-cursor-ring{position:fixed;left:0;top:0;z-index:2147483000;pointer-events:none;contain:layout style paint;will-change:transform;transform:translate3d(-100px,-100px,0)}
+.m-cursor-dot{width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:var(--accent);opacity:.9;transition:opacity 90ms linear}
+.m-cursor-ring{width:30px;height:30px;border-radius:var(--r-full);transform-origin:0 0;border:1.5px solid rgb(var(--accent-rgb) / .45);background:rgb(var(--accent-rgb) / 0);transition:opacity 120ms linear,background-color 120ms linear,border-color 120ms linear}
+.m-cursor-ring[data-mode=link]{background:rgb(var(--accent-rgb) / .08);border-color:rgb(var(--accent-rgb) / .3)}
+.m-cursor-ring[data-mode=wrap]{background:rgb(var(--accent-rgb) / .07);border-color:rgb(var(--accent-rgb) / .65)}
+.m-cursor-dot[data-mode=wrap],.m-cursor-dot[data-mode=link]{opacity:0}
+.m-cursor-ring.m-cursor-press{border-color:rgb(var(--accent-rgb) / .9)}
+.m-cursor-dot[data-mode=off],.m-cursor-ring[data-mode=off],.m-cursor-away .m-cursor-dot,.m-cursor-away .m-cursor-ring{opacity:0}
+@media (prefers-reduced-motion: reduce){.m-cursor-dot,.m-cursor-ring{display:none}}
+@media (hover: none), (pointer: coarse){.m-cursor-dot,.m-cursor-ring{display:none}}

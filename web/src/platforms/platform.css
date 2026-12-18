@@ -1,0 +1,4 @@
+.platform{display:inline-flex;align-items:center;gap:6px;min-width:0;max-width:100%;vertical-align:middle}
+.platform > span{min-width:0}
+.platform img{flex:none;width:18px;height:18px}
+.platform img + img{margin-left:-2px}

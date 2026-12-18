@@ -1,0 +1,44 @@
+{
+ "_note": "Fahrzeit mit dem Auto in Minuten vom Zentrum (grob). Rad x3, Öffis x1.5.",
+ "Singapore": {
+  "Singapore": 10,
+  "Bukit Merah": 6,
+  "Queenstown": 8,
+  "Kallang": 7,
+  "Jurong East": 15,
+  "Tampines": 15,
+  "Woodlands": 20,
+  "Punggol": 20,
+  "Johor Bahru": 30,
+  "Batam": 45,
+  "Kuala Lumpur": 320,
+  "Bangkok": 1400
+ },
+ "Vienna": {
+  "Vienna": 15,
+  "Favoriten": 15,
+  "Floridsdorf": 20,
+  "Donaustadt": 20,
+  "Ottakring": 15,
+  "Leopoldstadt": 10,
+  "Simmering": 15,
+  "Mödling": 25,
+  "Schwechat": 25,
+  "Klosterneuburg": 25,
+  "Baden": 35,
+  "St. Pölten": 55,
+  "Wiener Neustadt": 50,
+  "Linz": 140,
+  "Berlin": 600
+ },
+ "Waldviertel": {
+  "Zwettl": 10,
+  "Gmünd": 35,
+  "Horn": 35,
+  "Waidhofen": 30,
+  "Krems": 45,
+  "Allentsteig": 20,
+  "Weitra": 30,
+  "Vienna": 110
+ }
+}

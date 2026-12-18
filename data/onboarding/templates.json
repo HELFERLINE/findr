@@ -1,0 +1,123 @@
+{
+  "_note": "Onboarding templates per role kind. Step types: collect_documents, create_record, send_message, schedule, equipment, trigger_action. 'action' names a system action (Unity demo: create_employee, assign_shift, create_app_account).",
+  "rider": [
+    {
+      "type": "send_message",
+      "label": "Welcome message with checklist",
+      "detail": "welcome"
+    },
+    {
+      "type": "collect_documents",
+      "label": "Collect documents",
+      "detail": "id, work_permit, bank_account, social_security",
+      "action": "id, work_permit, bank_account, social_security"
+    },
+    {
+      "type": "create_record",
+      "label": "Create employee in Unity",
+      "action": "create_employee"
+    },
+    {
+      "type": "equipment",
+      "label": "Rider app account and delivery bag",
+      "action": "create_app_account",
+      "detail": "Thermal bag, rain jacket, phone holder"
+    },
+    {
+      "type": "schedule",
+      "label": "Safety briefing and first evening shift",
+      "action": "assign_shift",
+      "detail": "Briefing 30 min, then first shift with a buddy"
+    }
+  ],
+  "zustellung": [
+    {
+      "type": "send_message",
+      "label": "Welcome message with checklist",
+      "detail": "welcome"
+    },
+    {
+      "type": "collect_documents",
+      "label": "Collect documents",
+      "detail": "id, work_permit, driving_licence, bank_account, social_security",
+      "action": "id, work_permit, driving_licence, bank_account, social_security"
+    },
+    {
+      "type": "create_record",
+      "label": "Create employee in Unity",
+      "action": "create_employee"
+    },
+    {
+      "type": "equipment",
+      "label": "Scanner, uniform and app account",
+      "action": "create_app_account",
+      "detail": "Hand scanner, uniform, fuel card"
+    },
+    {
+      "type": "schedule",
+      "label": "Ride-along tour and first own tour",
+      "action": "assign_shift",
+      "detail": "One tour with a senior driver, then own tour"
+    }
+  ],
+  "rettung": [
+    {
+      "type": "send_message",
+      "label": "Welcome message with checklist",
+      "detail": "welcome"
+    },
+    {
+      "type": "collect_documents",
+      "label": "Collect documents",
+      "detail": "id, work_permit, paramedic_certificate, driving_licence, bank_account, social_security",
+      "action": "id, work_permit, paramedic_certificate, driving_licence, bank_account, social_security"
+    },
+    {
+      "type": "create_record",
+      "label": "Create employee in Unity",
+      "action": "create_employee"
+    },
+    {
+      "type": "equipment",
+      "label": "Uniform, protective gear and roster account",
+      "action": "create_app_account",
+      "detail": "Uniform, protective gear, locker"
+    },
+    {
+      "type": "schedule",
+      "label": "Hygiene and vehicle training, first shift as third crew member",
+      "action": "assign_shift",
+      "detail": "Training day, then first shift as third person"
+    }
+  ],
+  "technik": [
+    {
+      "type": "send_message",
+      "label": "Welcome message with checklist",
+      "detail": "welcome"
+    },
+    {
+      "type": "collect_documents",
+      "label": "Collect documents",
+      "detail": "id, work_permit, trade_certificate, driving_licence, bank_account, social_security",
+      "action": "id, work_permit, trade_certificate, driving_licence, bank_account, social_security"
+    },
+    {
+      "type": "create_record",
+      "label": "Create employee in Unity",
+      "action": "create_employee"
+    },
+    {
+      "type": "equipment",
+      "label": "Tools, safety harness and app account",
+      "action": "create_app_account",
+      "detail": "Tool case, fall protection, work clothes"
+    },
+    {
+      "type": "schedule",
+      "label": "Safety training (work at height) and first site with a team",
+      "action": "assign_shift",
+      "detail": "Training, then first site with a senior installer"
+    }
+  ]
+}

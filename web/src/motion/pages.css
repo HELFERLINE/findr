@@ -1,0 +1,15 @@
+/* Page changes (View Transitions): a quick crisp crossfade, the new page settles from a hair smaller (~200 ms).
+ * The rail stays put; only the page area transitions. Reduced motion is handled in motion.css. */
+.app > .rail + *{view-transition-name:m-page}
+::view-transition-old(root),::view-transition-new(root){animation:none}
+::view-transition-group(m-page){animation-duration:200ms;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(m-page){animation:m-page-out 120ms cubic-bezier(.4,0,1,1) both}
+::view-transition-new(m-page){animation:m-page-in 200ms cubic-bezier(.2,.8,.2,1) both}
+@keyframes m-page-out{to{opacity:0}}
+@keyframes m-page-in{from{opacity:0;transform:scale(.99)}}
+
+/* Liquid pill: one surface glides between rail links; the links themselves stop painting it */
+.rail nav{position:relative}
+.rail nav > a{position:relative;z-index:1}
+.rail nav:has(> .m-pill) > a[aria-current]{background:transparent;box-shadow:none}
+.m-pill{position:absolute;left:0;top:0;z-index:0;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--shadow-xs),inset 0 0 0 1px var(--hair);transform-origin:0 0;pointer-events:none;will-change:transform}

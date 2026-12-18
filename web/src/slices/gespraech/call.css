@@ -1,0 +1,335 @@
+/* Call page for the applicant: one phone screen, Findr tokens, no motion library. */
+
+html:has(.call-app),
+html:has(.call-app) body {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.call-app {
+  height: 100dvh;
+  max-height: 100dvh;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: var(--page);
+  color: var(--ink);
+}
+
+.call-page {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+  padding: var(--sp-4);
+  padding-top: max(var(--sp-4), env(safe-area-inset-top));
+  padding-bottom: max(var(--sp-4), env(safe-area-inset-bottom));
+  overflow: hidden;
+  background: var(--page);
+}
+
+.call-page__brand {
+  flex: none;
+  margin-bottom: var(--sp-4);
+}
+
+.call-page__gate .call-page__brand {
+  margin-bottom: var(--sp-1);
+}
+
+.call-split,
+.call-copy,
+.call-side {
+  display: contents;
+}
+
+.call-page__gate .call-page__brand { order: 1; }
+.call-page__gate h1 { order: 2; }
+.call-page__gate .call-job { order: 3; }
+.call-page__gate .call-page__who { order: 4; }
+.call-page__gate .call-page__hint { order: 5; }
+.call-page__gate .call-preview { order: 6; }
+.call-page__gate .hx-btn--primary { order: 7; }
+.call-page__gate .call-page__privacy { order: 8; }
+
+.call-page__note {
+  flex: none;
+  margin: 0 0 var(--sp-3);
+  color: var(--critical-text);
+}
+
+.call-page__gate,
+.call-page__done,
+.call-stage {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  gap: var(--sp-3);
+}
+
+.call-page__gate h1,
+.call-page__done h1 {
+  margin: 0;
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-medium);
+  line-height: 1.25;
+}
+
+.call-page__who {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin: 0;
+  font-size: var(--fs-md);
+}
+
+.call-job {
+  flex: none;
+  padding: var(--sp-3);
+}
+
+.call-job .hx-kv {
+  grid-template-columns: minmax(72px, max-content) 1fr;
+  gap: var(--sp-1) var(--sp-3);
+  font-size: var(--fs-sm);
+}
+
+.call-page__gate .hx-ink-2,
+.call-page__done .hx-ink-2,
+.call-stage .hx-ink-2 {
+  margin: 0;
+}
+
+.call-page__privacy {
+  font-size: var(--fs-sm);
+}
+
+.call-page__done {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.call-preview {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 180px;
+  overflow: hidden;
+  border: 1px solid var(--hair-strong);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.call-preview .cam,
+.call-preview video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+
+.call-preview .cam--wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.call-page .talk {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  grid-template-columns: none;
+  gap: 0;
+}
+
+.call-stage,
+.call-preview {
+  width: 100%;
+}
+
+.call-preview--live {
+  min-height: 0;
+}
+
+/* Interviewer avatar is portrait. contain keeps the chin; the applicant sits small in the corner. */
+.call-preview .call-face {
+  object-fit: contain;
+  object-position: center top;
+  background: var(--surface-2);
+}
+
+.call-preview video.call-self {
+  inset: auto var(--sp-3) var(--sp-3) auto;
+  width: 20%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--hair-strong);
+  border-radius: var(--r-md);
+}
+
+.call-agent {
+  position: absolute;
+  top: var(--sp-3);
+  left: var(--sp-3);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--surface);
+}
+
+.call-agent__speak {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.call-agent__speak[data-on] {
+  background: var(--accent);
+  animation: call-speak 1s ease-in-out infinite;
+}
+
+.call-caption {
+  flex: none;
+  margin: 0;
+  padding: var(--sp-3);
+  border: 1px solid var(--hair);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--fs-md);
+}
+
+.call-stage__bar {
+  flex: none;
+  display: grid;
+  gap: var(--sp-2);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.call-page .hx-btn--lg {
+  width: 100%;
+}
+
+@keyframes call-speak {
+  50% { transform: scale(1.35); opacity: .7; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .call-agent__speak[data-on] { animation: none; }
+}
+
+@media (max-width: 430px) {
+  .call-page {
+    max-width: none;
+    padding: var(--sp-3);
+    padding-top: max(var(--sp-3), env(safe-area-inset-top));
+    padding-bottom: max(var(--sp-3), env(safe-area-inset-bottom));
+  }
+
+  .call-page__gate h1,
+  .call-page__done h1 { font-size: var(--fs-lg); }
+  .call-preview { border-radius: var(--r-md); }
+}
+
+@media (min-width: 900px) {
+  .call-page {
+    max-width: 1120px;
+    padding: var(--sp-5);
+    padding-top: max(var(--sp-5), env(safe-area-inset-top));
+    padding-bottom: max(var(--sp-5), env(safe-area-inset-bottom));
+  }
+
+  .call-page__brand { margin-bottom: 0; }
+
+  .call-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 1.05fr);
+    gap: var(--sp-6);
+    align-items: start;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+  }
+
+  .call-copy,
+  .call-side {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-3);
+    min-width: 0;
+  }
+
+  .call-page__gate .call-page__brand,
+  .call-page__gate h1,
+  .call-page__gate .call-job,
+  .call-page__gate .call-page__who,
+  .call-page__gate .call-page__hint,
+  .call-page__gate .call-preview,
+  .call-page__gate .hx-btn--primary,
+  .call-page__gate .call-page__privacy { order: 0; }
+
+  .call-preview {
+    flex: none;
+    width: min(100%, calc(60vh * 16 / 9));
+    max-height: 60vh;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    align-self: center;
+  }
+
+  .call-preview--live {
+    width: min(100%, calc(70vh * 9 / 16));
+    max-height: 70vh;
+    aspect-ratio: 9 / 16;
+  }
+
+  .call-stage {
+    align-items: center;
+  }
+
+  .call-caption,
+  .call-stage .hx-ink-2,
+  .call-stage__bar {
+    width: min(100%, calc(70vh * 9 / 16));
+  }
+
+  .call-preview--voice {
+    display: grid;
+    place-items: center;
+  }
+
+  .call-preview--voice .cam {
+    inset: auto var(--sp-3) var(--sp-3) auto;
+    width: 22%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    border: 1px solid var(--hair-strong);
+    border-radius: var(--r-md);
+  }
+
+  .call-preview--voice .call-agent {
+    position: static;
+    flex-direction: column;
+    gap: var(--sp-3);
+    padding: var(--sp-4);
+    border: 0;
+    background: transparent;
+    font-size: var(--fs-xl);
+  }
+
+  .call-preview--voice .hx-avatar {
+    --_size: 56px;
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "note": "Invented people and interviews for the demo. good = on the better channel, otherwise on the most expensive channel in the plan.",
+ "sources": {
+  "ansprache": "Direct outreach",
+  "jobboerse": "JobStreet",
+  "social": "Instagram",
+  "empfehlung": "Team referral",
+  "vermittler": "Recruitment agency"
+ },
+ "people": [
+  {"name": "M. K.", "good": true, "score": 8, "summary": "Rides daily, own e-bike, free on evenings and weekends."},
+  {"name": "T. R.", "good": false, "score": 4, "summary": "Only free on weekday mornings, no bike."},
+  {"name": "J. P.", "good": true, "score": 9, "summary": "Two years as a bike courier, knows every district."},
+  {"name": "E. W.", "good": false, "score": 3, "summary": "Looking for an office job, applied by mistake."},
+  {"name": "N. S.", "good": true, "score": 8, "summary": "Student with a cargo bike, can start next week."},
+  {"name": "D. H.", "good": true, "score": 7, "summary": "Solid answers, own bike, weekends only."}
+ ]
+}

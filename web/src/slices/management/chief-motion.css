@@ -1,0 +1,3 @@
+/* Leaving the dark side: the opening circle (management.css, dark-side .7s) played in reverse */
+.kiosk__1on1.mc.kiosk__1on1--leaving{animation:dark-side .7s var(--ease-out) reverse forwards;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.kiosk__1on1.mc.kiosk__1on1--leaving{display:none}}

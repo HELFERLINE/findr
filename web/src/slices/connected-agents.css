@@ -1,0 +1,25 @@
+.ca { margin-bottom: var(--sp-4); }
+
+.ca-row,
+.ca-cmd {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.ca-row .strong,
+.ca-row .hx-link {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ca-cmd code {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: var(--sp-2);
+  background: var(--hover);
+  border-radius: var(--r-md);
+  font-size: var(--fs-sm);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

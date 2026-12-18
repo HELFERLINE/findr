@@ -1,0 +1,28 @@
+:root { --ink: #1b1d1f; --muted: #5d636a; --line: #e4e2dc; --bg: #fbfaf7; --brand: #ff5a36; --brand-ink: #fff; --soft: #fff1ec; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+a { color: inherit; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 6vw; border-bottom: 1px solid var(--line); background: #fff; }
+.logo { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; }
+.logo span { color: var(--brand); }
+nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+nav a { text-decoration: none; color: var(--muted); }
+nav a:hover, nav a[aria-current] { color: var(--ink); }
+main { max-width: 1040px; margin: 0 auto; padding: 48px 6vw 72px; }
+h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 16px; }
+h2 { font-size: 26px; letter-spacing: -0.02em; margin: 48px 0 12px; }
+h3 { margin: 0 0 6px; font-size: 18px; }
+.lead { font-size: 19px; color: var(--muted); max-width: 640px; }
+.btn { display: inline-block; background: var(--brand); color: var(--brand-ink); padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 600; margin-top: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.card p { margin: 0; color: var(--muted); }
+.stat { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; }
+.hero { background: var(--soft); border-radius: 20px; padding: 48px; margin-bottom: 8px; }
+table { border-collapse: collapse; width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { background: #f4f2ec; font-size: 14px; }
+details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+summary { font-weight: 600; cursor: pointer; }
+footer { border-top: 1px solid var(--line); padding: 24px 6vw; color: var(--muted); font-size: 14px; display: flex; gap: 20px; flex-wrap: wrap; }
+.note { font-size: 13px; color: var(--muted); }

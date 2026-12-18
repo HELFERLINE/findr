@@ -1,0 +1,121 @@
+name,email,phone,city,role,status,left_at,left_reason,rehire_ok,company
+Clara Hofer,clara.hofer1@example.com,+43 660 107919,London,Food rider,left,2026-10-28,shifts too late,yes,Flinkbox
+Felix Yilmaz,felix.yilmaz2@example.com,+43 660 115838,London,Food rider,left,2026-07-27,"no-show, contract ended",no,Flinkbox
+Elias Wagner,elias.wagner3@example.com,+43 660 123757,Berlin,Food rider,left,2026-10-17,shifts too late,yes,Flinkbox
+Fatima Winkler,fatima.winkler4@example.com,+43 660 131676,Vienna,Food rider,left,2026-11-05,shifts too late,yes,Flinkbox
+Lena Brunner,lena.brunner5@example.com,+43 660 139595,New York,Food rider,left,2026-10-16,expected more money,yes,Flinkbox
+Omar Haas,omar.haas6@example.com,+43 660 147514,Vienna,Food rider,left,2026-07-14,"no-show, contract ended",no,Flinkbox
+Emma Hofer,emma.hofer7@example.com,+43 660 155433,Singapore,Food rider,left,2026-09-07,found other job,yes,Flinkbox
+David Demir,david.demir8@example.com,+43 660 163352,Berlin,Food rider,left,2026-08-18,"no-show, contract ended",no,Flinkbox
+Amir Horvat,amir.horvat9@example.com,+43 660 171271,New York,Food rider,left,2026-10-04,shifts too late,yes,Flinkbox
+Julia Bauer,julia.bauer10@example.com,+43 660 179190,Singapore,Food rider,active,,,,Flinkbox
+Yusuf Gruber,yusuf.gruber11@example.com,+43 660 187109,Singapore,Food rider,active,,,,Flinkbox
+Selin Fuchs,selin.fuchs12@example.com,+43 660 195028,New York,Food rider,active,,,,Flinkbox
+Sophie Bauer,sophie.bauer13@example.com,+43 660 202947,New York,Food rider,active,,,,Flinkbox
+Omar Yilmaz,omar.yilmaz14@example.com,+43 660 210866,Vienna,Food rider,active,,,,Flinkbox
+Sara Moser,sara.moser15@example.com,+43 660 218785,Berlin,Food rider,active,,,,Flinkbox
+Lukas Haas,lukas.haas16@example.com,+43 660 226704,Berlin,Food rider,active,,,,Flinkbox
+Eva Bauer,eva.bauer17@example.com,+43 660 234623,Vienna,Food rider,active,,,,Flinkbox
+Amir Haas,amir.haas18@example.com,+43 660 242542,New York,Food rider,active,,,,Flinkbox
+Omar Schmid,omar.schmid19@example.com,+43 660 250461,Singapore,Food rider,active,,,,Flinkbox
+David Mayer,david.mayer20@example.com,+43 660 258380,New York,Food rider,left,2026-10-22,moved away,yes,Flinkbox
+Lena Horvat,lena.horvat21@example.com,+43 660 266299,Singapore,Food rider,active,,,,Flinkbox
+Mehmet Haas,mehmet.haas22@example.com,+43 660 274218,Singapore,Food rider,active,,,,Flinkbox
+Noah Pichler,noah.pichler23@example.com,+43 660 282137,Vienna,Food rider,active,,,,Flinkbox
+Fatima Horvat,fatima.horvat24@example.com,+43 660 290056,Berlin,Food rider,active,,,,Flinkbox
+Marie Wagner,marie.wagner25@example.com,+43 660 297975,Vienna,Food rider,active,,,,Flinkbox
+Milan Bauer,milan.bauer26@example.com,+43 660 305894,Vienna,Food rider,active,,,,Flinkbox
+Mehmet Gruber,mehmet.gruber27@example.com,+43 660 313813,New York,Food rider,active,,,,Flinkbox
+Laura Demir,laura.demir28@example.com,+43 660 321732,Berlin,Food rider,active,,,,Flinkbox
+Noah Berger,noah.berger29@example.com,+43 660 329651,Singapore,Food rider,active,,,,Flinkbox
+Jonas Lang,jonas.lang30@example.com,+43 660 337570,Singapore,Food rider,left,2026-10-12,too cold,yes,Flinkbox
+Ivan Schmid,ivan.schmid31@example.com,+43 660 345489,New York,Food rider,left,2026-11-13,shifts too late,yes,Flinkbox
+Ivan Brunner,ivan.brunner32@example.com,+43 660 353408,New York,Food rider,active,,,,Flinkbox
+Omar Bauer,omar.bauer33@example.com,+43 660 361327,Singapore,Food rider,active,,,,Flinkbox
+Anna Pichler,anna.pichler34@example.com,+43 660 369246,London,Food rider,active,,,,Flinkbox
+Emma Leitner,emma.leitner35@example.com,+43 660 377165,New York,Food rider,active,,,,Flinkbox
+Hana Berger,hana.berger36@example.com,+43 660 385084,Vienna,Food rider,active,,,,Flinkbox
+Julia Fuchs,julia.fuchs37@example.com,+43 660 393003,London,Food rider,active,,,,Flinkbox
+Lukas Wagner,lukas.wagner38@example.com,+43 660 400922,Vienna,Food rider,active,,,,Flinkbox
+Sara Fuchs,sara.fuchs39@example.com,+43 660 408841,Singapore,Food rider,active,,,,Flinkbox
+Marie Wagner,marie.wagner40@example.com,+43 660 416760,Singapore,Food rider,active,,,,Flinkbox
+Omar Steiner,omar.steiner41@example.com,+43 660 424679,London,Food rider,active,,,,Flinkbox
+Marie Hofer,marie.hofer42@example.com,+43 660 432598,Singapore,Food rider,active,,,,Flinkbox
+Clara Yilmaz,clara.yilmaz43@example.com,+43 660 440517,Singapore,Food rider,active,,,,Flinkbox
+David Berger,david.berger44@example.com,+43 660 448436,London,Food rider,active,,,,Flinkbox
+Milan Gruber,milan.gruber45@example.com,+43 660 456355,New York,Food rider,active,,,,Flinkbox
+Mehmet Mayer,mehmet.mayer46@example.com,+43 660 464274,Berlin,Food rider,active,,,,Flinkbox
+Omar Brunner,omar.brunner47@example.com,+43 660 472193,London,Food rider,active,,,,Flinkbox
+Julia Moser,julia.moser48@example.com,+43 660 480112,Singapore,Food rider,active,,,,Flinkbox
+Julia Hofer,julia.hofer49@example.com,+43 660 488031,New York,Food rider,active,,,,Flinkbox
+Paul Bauer,paul.bauer50@example.com,+43 660 495950,London,Food rider,active,,,,Flinkbox
+Nina Bauer,nina.bauer51@example.com,+43 660 503869,London,Food rider,active,,,,Flinkbox
+Noah Weber,noah.weber52@example.com,+43 660 511788,Vienna,Food rider,active,,,,Flinkbox
+Emma Eder,emma.eder53@example.com,+43 660 519707,London,Food rider,active,,,,Flinkbox
+Tobias Brunner,tobias.brunner54@example.com,+43 660 527626,London,Food rider,active,,,,Flinkbox
+Lukas Mayer,lukas.mayer55@example.com,+43 660 535545,Berlin,Food rider,left,2026-08-02,"no-show, contract ended",no,Flinkbox
+Marie Weber,marie.weber56@example.com,+43 660 543464,Vienna,Food rider,left,2026-07-08,shifts too late,yes,Flinkbox
+Lena Pichler,lena.pichler57@example.com,+43 660 551383,New York,Food rider,left,2026-10-10,shifts too late,yes,Flinkbox
+Paul Demir,paul.demir58@example.com,+43 660 559302,Vienna,Food rider,active,,,,Flinkbox
+Yusuf Leitner,yusuf.leitner59@example.com,+43 660 567221,Singapore,Food rider,active,,,,Flinkbox
+Noah Schmid,noah.schmid60@example.com,+43 660 575140,New York,Food rider,active,,,,Flinkbox
+Milan Berger,milan.berger61@example.com,+43 660 583059,New York,Food rider,active,,,,Flinkbox
+Sara Pichler,sara.pichler62@example.com,+43 660 590978,Vienna,Food rider,active,,,,Flinkbox
+Elias Moser,elias.moser63@example.com,+43 660 598897,New York,Food rider,active,,,,Flinkbox
+Felix Bauer,felix.bauer64@example.com,+43 660 606816,Vienna,Food rider,active,,,,Flinkbox
+David Lang,david.lang65@example.com,+43 660 614735,Vienna,Food rider,active,,,,Flinkbox
+Mehmet Winkler,mehmet.winkler66@example.com,+43 660 622654,Vienna,Food rider,active,,,,Flinkbox
+Sophie Brunner,sophie.brunner67@example.com,+43 660 630573,New York,Food rider,active,,,,Flinkbox
+Eva Huber,eva.huber68@example.com,+43 660 638492,Singapore,Food rider,active,,,,Flinkbox
+Elias Eder,elias.eder69@example.com,+43 660 646411,London,Food rider,active,,,,Flinkbox
+Yusuf Novak,yusuf.novak70@example.com,+43 660 654330,Singapore,Food rider,left,2026-12-01,found other job,yes,Flinkbox
+Sophie Mayer,sophie.mayer71@example.com,+43 660 662249,Vienna,Food rider,active,,,,Flinkbox
+Felix Huber,felix.huber72@example.com,+43 660 670168,New York,Food rider,left,2026-10-19,found other job,yes,Flinkbox
+Eva Schmid,eva.schmid73@example.com,+43 660 678087,New York,Food rider,active,,,,Flinkbox
+Felix Moser,felix.moser74@example.com,+43 660 686006,Singapore,Food rider,active,,,,Flinkbox
+Anna Eder,anna.eder75@example.com,+43 660 693925,New York,Food rider,active,,,,Flinkbox
+Milan Eder,milan.eder76@example.com,+43 660 701844,Vienna,Food rider,active,,,,Flinkbox
+Tobias Demir,tobias.demir77@example.com,+43 660 709763,Singapore,Food rider,active,,,,Flinkbox
+Laura Hofer,laura.hofer78@example.com,+43 660 717682,Singapore,Food rider,active,,,,Flinkbox
+Clara Hofer,clara.hofer79@example.com,+43 660 725601,London,Food rider,left,2026-09-10,too cold,yes,Flinkbox
+Yusuf Berger,yusuf.berger80@example.com,+43 660 733520,London,Food rider,left,2026-08-05,found other job,yes,Flinkbox
+Elias Weber,elias.weber81@example.com,+43 660 741439,New York,Food rider,left,2026-10-13,too cold,yes,Flinkbox
+Sophie Lang,sophie.lang82@example.com,+43 660 749358,New York,Food rider,left,2026-07-28,found other job,yes,Flinkbox
+Lena Huber,lena.huber83@example.com,+43 660 757277,Vienna,Food rider,active,,,,Flinkbox
+Sara Haas,sara.haas84@example.com,+43 660 765196,New York,Food rider,active,,,,Flinkbox
+David Eder,david.eder85@example.com,+43 660 773115,New York,Food rider,active,,,,Flinkbox
+Mehmet Bauer,mehmet.bauer86@example.com,+43 660 781034,New York,Food rider,left,2026-08-16,found other job,yes,Flinkbox
+Marie Haas,marie.haas87@example.com,+43 660 788953,Vienna,Food rider,active,,,,Flinkbox
+Sophie Novak,sophie.novak88@example.com,+43 660 796872,Vienna,Food rider,active,,,,Flinkbox
+Paul Lang,paul.lang89@example.com,+43 660 804791,London,Food rider,active,,,,Flinkbox
+Fatima Horvat,fatima.horvat90@example.com,+43 660 812710,New York,Food rider,active,,,,Flinkbox
+Mehmet Kovac,mehmet.kovac91@example.com,+43 660 820629,New York,Food rider,active,,,,Flinkbox
+Jonas Brunner,jonas.brunner92@example.com,+43 660 828548,New York,Food rider,active,,,,Flinkbox
+Yusuf Eder,yusuf.eder93@example.com,+43 660 836467,Vienna,Food rider,active,,,,Flinkbox
+Clara Demir,clara.demir94@example.com,+43 660 844386,Singapore,Food rider,active,,,,Flinkbox
+Emma Horvat,emma.horvat95@example.com,+43 660 852305,New York,Food rider,active,,,,Flinkbox
+Mehmet Moser,mehmet.moser96@example.com,+43 660 860224,Berlin,Food rider,active,,,,Flinkbox
+Julia Moser,julia.moser97@example.com,+43 660 868143,London,Food rider,active,,,,Flinkbox
+Milan Brunner,milan.brunner98@example.com,+43 660 876062,Singapore,Food rider,active,,,,Flinkbox
+Paul Fuchs,paul.fuchs99@example.com,+43 660 883981,New York,Food rider,active,,,,Flinkbox
+David Brunner,david.brunner100@example.com,+43 660 891900,Singapore,Food rider,active,,,,Flinkbox
+Selin Huber,selin.huber101@example.com,+43 660 899819,New York,Food rider,left,2026-10-13,shifts too late,yes,Flinkbox
+Lukas Haas,lukas.haas102@example.com,+43 660 907738,Vienna,Food rider,left,2026-11-03,"no-show, contract ended",no,Flinkbox
+Sara Moser,sara.moser103@example.com,+43 660 915657,Berlin,Food rider,left,2026-09-02,expected more money,yes,Flinkbox
+Mehmet Mayer,mehmet.mayer104@example.com,+43 660 923576,Singapore,Food rider,left,2026-10-15,"no-show, contract ended",no,Flinkbox
+Clara Schmid,clara.schmid105@example.com,+43 660 931495,Singapore,Food rider,left,2026-08-15,expected more money,yes,Flinkbox
+Marie Berger,marie.berger106@example.com,+43 660 939414,Singapore,Food rider,active,,,,Flinkbox
+Eva Lang,eva.lang107@example.com,+43 660 947333,Vienna,Food rider,active,,,,Flinkbox
+Yusuf Brunner,yusuf.brunner108@example.com,+43 660 955252,London,Food rider,active,,,,Flinkbox
+Eva Horvat,eva.horvat109@example.com,+43 660 963171,Singapore,Food rider,active,,,,Flinkbox
+Selin Haas,selin.haas110@example.com,+43 660 971090,Singapore,Food rider,active,,,,Flinkbox
+Clara Winkler,clara.winkler111@example.com,+43 660 979009,Berlin,Food rider,active,,,,Flinkbox
+Nina Moser,nina.moser112@example.com,+43 660 986928,London,Food rider,active,,,,Flinkbox
+Noah Berger,noah.berger113@example.com,+43 660 994847,Vienna,Food rider,active,,,,Flinkbox
+David Brunner,david.brunner114@example.com,+43 660 102766,London,Food rider,active,,,,Flinkbox
+Elias Wagner,elias.wagner115@example.com,+43 660 110685,New York,Food rider,active,,,,Flinkbox
+Paul Eder,paul.eder116@example.com,+43 660 118604,Berlin,Food rider,active,,,,Flinkbox
+Laura Eder,laura.eder117@example.com,+43 660 126523,Singapore,Food rider,active,,,,Flinkbox
+Emma Bauer,emma.bauer118@example.com,+43 660 134442,London,Food rider,active,,,,Flinkbox
+Yusuf Berger,yusuf.berger119@example.com,+43 660 142361,London,Food rider,active,,,,Flinkbox
+Emma Weber,emma.weber120@example.com,+43 660 150280,London,Food rider,active,,,,Flinkbox

@@ -1,0 +1,64 @@
+{
+ "source": "Statistik Austria, Bevölkerung am 1.1.2025 (gerundet)",
+ "url": "https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand/bevoelkerung-zu-jahres-/-quartalsanfang",
+ "period": "2025-01-01",
+ "districts": {
+  "Vienna": [
+   [
+    "Vienna 2, Leopoldstadt",
+    108000
+   ],
+   [
+    "Vienna 10, Favoriten",
+    215000
+   ],
+   [
+    "Vienna 15, Rudolfsheim-Fünfhaus",
+    77000
+   ]
+  ],
+  "Waldviertel": [
+   [
+    "Bezirk Zwettl",
+    41000
+   ],
+   [
+    "Bezirk Gmünd",
+    36000
+   ],
+   [
+    "Bezirk Horn",
+    31000
+   ],
+   [
+    "Bezirk Waidhofen an der Thaya",
+    25000
+   ],
+   [
+    "Bezirk Krems-Land",
+    57000
+   ]
+  ],
+  "Singapore": [
+   [
+    "Bukit Merah",
+    144690
+   ],
+   [
+    "Queenstown",
+    101970
+   ],
+   [
+    "Kallang",
+    102550
+   ]
+  ]
+ },
+ "elsewhere": {
+  "Singapore": {
+   "source": "Singapore Department of Statistics, residents by planning area, June 2026",
+   "url": "https://www.singstat.gov.sg/files/dfc0785f-55b0-4e49-bb93-6cefe019133b.xlsx",
+   "period": "2026-06"
+  }
+ }
+}

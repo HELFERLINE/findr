@@ -1,0 +1,307 @@
+[
+ {
+  "key": "pv-monteur",
+  "industry": "Solar PV",
+  "role": "PV-Monteur",
+  "requirements": [
+   "Experience with electrical or roof work",
+   "Comfortable at heights, working on roofs",
+   "Driving licence B"
+  ],
+  "nice_to_have": [
+   "Electrician apprenticeship",
+   "PV certificate",
+   "Own tools",
+   "Experience with battery storage"
+  ],
+  "catchment_mode": "car",
+  "catchment_min": 45,
+  "source_types": [
+   "Websites of electrical and roofing firms",
+   "WKO company directory",
+   "Herold",
+   "karriere.at",
+   "AMS eJob-Room",
+   "Vocational schools (electrical)",
+   "LinkedIn"
+  ],
+  "signal_queries": [
+   "PV-Förderung {region} 2027",
+   "Nachfrage Photovoltaik {region}",
+   "Bauanträge Photovoltaik {region}",
+   "PV-Monteur Stellen {region}"
+  ],
+  "red_flags": [
+   "No experience on roofs",
+   "Fear of heights",
+   "No driving licence",
+   "Ad older than 6 months"
+  ],
+  "keywords": [
+   "photovoltaik",
+   "pv",
+   "solar",
+   "solarteur",
+   "monteur",
+   "elektriker",
+   "elektro",
+   "dach",
+   "dachdecker",
+   "installateur",
+   "montage",
+   "photovoltaic",
+   "installer",
+   "electrician",
+   "roofer"
+  ],
+  "weights": {
+   "trust": 1.0,
+   "fit": 1.4,
+   "quality": 0.8,
+   "relevance": 1.2
+  },
+  "job_terms": [
+   "PV Monteur",
+   "Photovoltaik Monteur",
+   "Solarteur",
+   "Elektriker Photovoltaik"
+  ]
+ },
+ {
+  "key": "food-rider",
+  "industry": "Food delivery",
+  "role": "Food-Rider",
+  "requirements": [
+   "18 or older",
+   "Own bike or e-bike",
+   "Smartphone",
+   "Work permit"
+  ],
+  "nice_to_have": [
+   "Knows the area",
+   "Evenings and weekends",
+   "English"
+  ],
+  "catchment_mode": "bike",
+  "catchment_min": 25,
+  "source_types": [
+   "Grab and foodpanda rider pages",
+   "FastJobs and JobStreet",
+   "University job boards",
+   "Telegram and Facebook groups",
+   "Instagram",
+   "MyCareersFuture"
+  ],
+  "signal_queries": [
+   "food delivery demand {region}",
+   "food delivery rider jobs {region}",
+   "student part-time jobs {region}",
+   "rain food delivery peak {region}"
+  ],
+  "red_flags": [
+   "No bike",
+   "Under 18",
+   "Mornings only",
+   "No work permit"
+  ],
+  "keywords": [
+   "rider",
+   "fahrer",
+   "zusteller",
+   "lieferdienst",
+   "foodora",
+   "wolt",
+   "lieferando",
+   "fahrrad",
+   "bike",
+   "kurier",
+   "essen",
+   "riders",
+   "courier",
+   "food",
+   "delivery",
+   "grab",
+   "foodpanda"
+  ],
+  "weights": {
+   "trust": 0.8,
+   "fit": 1.0,
+   "quality": 0.6,
+   "relevance": 1.2
+  },
+  "job_terms": [
+   "food delivery rider",
+   "delivery rider",
+   "bike courier",
+   "food delivery"
+  ]
+ },
+ {
+  "key": "sanitaeter",
+  "industry": "Ambulance service",
+  "role": "Sanitäter",
+  "requirements": [
+   "Paramedic training (RS or NFS under SanG)",
+   "Valid recertification",
+   "Driving licence B",
+   "Shift work incl. nights and weekends"
+  ],
+  "nice_to_have": [
+   "Emergency competences (NKA, NKV)",
+   "Big-city experience",
+   "German at C1",
+   "Civil service in an ambulance service"
+  ],
+  "catchment_mode": "transit",
+  "catchment_min": 40,
+  "source_types": [
+   "Red Cross, ASB, Johanniter, Malteser career pages",
+   "Paramedic training academies",
+   "Civil service networks",
+   "AMS eJob-Room",
+   "karriere.at",
+   "LinkedIn"
+  ],
+  "signal_queries": [
+   "Rettungsdienst Personalmangel {region}",
+   "Sanitäter Ausbildung {region} 2027",
+   "Einsatzzahlen Rettung {region}",
+   "Sanitäter Stellen {region}"
+  ],
+  "red_flags": [
+   "Training expired",
+   "No recertification",
+   "First aid course only",
+   "Fake certificate"
+  ],
+  "keywords": [
+   "sanitäter",
+   "notfallsanitäter",
+   "rettungssanitäter",
+   "rettung",
+   "rettungsdienst",
+   "rotes kreuz",
+   "samariter",
+   "johanniter",
+   "notfall",
+   "san",
+   "paramedic",
+   "ambulance",
+   "emt",
+   "medic"
+  ],
+  "weights": {
+   "trust": 1.5,
+   "fit": 1.3,
+   "quality": 1.0,
+   "relevance": 1.0
+  },
+  "job_terms": [
+   "Rettungssanitäter",
+   "Notfallsanitäter",
+   "Sanitäter"
+  ]
+ },
+ {
+  "key": "zusteller",
+  "industry": "Parcel delivery",
+  "role": "Zusteller",
+  "requirements": [
+   "Driving licence B",
+   "Physically fit",
+   "Punctual, available from 6 am"
+  ],
+  "nice_to_have": [
+   "Delivery or logistics experience",
+   "Knows the area",
+   "Forklift licence"
+  ],
+  "catchment_mode": "car",
+  "catchment_min": 40,
+  "source_types": [
+   "Post and DHL career pages",
+   "willhaben jobs",
+   "AMS eJob-Room",
+   "karriere.at",
+   "Logistics staffing agencies"
+  ],
+  "signal_queries": [
+   "Paketaufkommen {region} Weihnachten",
+   "Zusteller Stellen {region}",
+   "neue Verteilzentren {region}"
+  ],
+  "red_flags": [
+   "No driving licence",
+   "Points on the licence",
+   "Evenings only"
+  ],
+  "keywords": [
+   "zusteller",
+   "zustellung",
+   "paket",
+   "post",
+   "dhl",
+   "gls",
+   "dpd",
+   "logistik",
+   "fahrer",
+   "kurier",
+   "lager",
+   "parcel",
+   "postal",
+   "mail",
+   "driver",
+   "busfahrer",
+   "kraftfahrer"
+  ],
+  "weights": {
+   "trust": 1.0,
+   "fit": 1.0,
+   "quality": 0.8,
+   "relevance": 1.1
+  },
+  "job_terms": [
+   "Paketzusteller",
+   "Zusteller",
+   "Auslieferungsfahrer"
+  ]
+ },
+ {
+  "key": "partner_restaurant",
+  "industry": "Food delivery partners",
+  "role": "Partner restaurant",
+  "requirements": [
+   "Not on our platform yet",
+   "Inside or next to a zone with idle riders",
+   "Kitchen open evenings"
+  ],
+  "nice_to_have": [
+   "Cuisine missing in the zone",
+   "Good rating (4.0+)",
+   "Website or e-mail for contact"
+  ],
+  "catchment_mode": "bike",
+  "catchment_min": 15,
+  "source_types": [
+   "OpenStreetMap",
+   "Delivery platforms"
+  ],
+  "signal_queries": [],
+  "red_flags": [
+   "Already on our platform",
+   "Closed permanently"
+  ],
+  "keywords": [
+   "partner restaurant",
+   "restaurant partner",
+   "partner acquisition"
+  ],
+  "weights": {
+   "trust": 1.0,
+   "fit": 1.0,
+   "quality": 0.8,
+   "relevance": 1.0
+  },
+  "job_terms": []
+ }
+]

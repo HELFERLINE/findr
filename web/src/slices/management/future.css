@@ -1,0 +1,38 @@
+/* What is coming: one row per plan on a shared axis of twelve months. Solid is real, hollow is an example. */
+.fu { padding: var(--sp-5) var(--sp-6) var(--sp-5) }
+.fu-row { display: grid; grid-template-columns: minmax(230px, 1fr) minmax(0, 3.2fr) 170px; align-items: center; gap: var(--sp-5); min-height: 46px }
+.fu-row + .fu-row { border-top: 1px solid var(--hair) }
+.fu-head { min-height: 40px }
+.fu h2, .fu-add h2 { font-size: var(--fs-md); font-weight: var(--fw-semibold) }
+.fu-name { display: flex; align-items: center; gap: var(--sp-2); min-width: 0 }
+.fu-name b { font-weight: var(--fw-medium) }
+.fu-name small, .fu-end { color: var(--ink-2); font-size: var(--fs-md) }
+.fu-name em { padding: 1px 8px; border: 1px dashed var(--hair-strong); border-radius: var(--r-full); color: var(--ink-2); font-size: var(--fs-sm); font-style: normal }
+.fu-track { position: relative; align-self: stretch; min-height: 24px }
+.fu-head .fu-track span { position: absolute; top: 50%; padding-left: 6px; color: var(--ink-2); font-size: var(--fs-sm); transform: translateY(-50%) }
+.fu-head .fu-track small { margin-left: var(--sp-1); color: var(--ink) }
+.fu-track i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--hair) }
+.fu-track u { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--hair-strong) }
+.fu-mark { position: absolute; top: 50%; box-sizing: content-box; min-width: 14px; height: 14px; border-radius: var(--r-full); background: var(--accent); transform: translate(0, -50%) }
+[data-example] .fu-mark { border: 2px solid var(--accent); min-width: 10px; height: 10px; background: var(--surface) }
+[data-example] .fu-mark:is([data-kind=event], [data-kind=exams]) { border-color: var(--ink-2) }
+.fu-date { position: absolute; top: 50%; margin: 0 8px 0 22px; padding: 0 2px; font-size: var(--fs-md); white-space: nowrap; background: var(--surface); transform: translateY(-50%) }
+.fu-end { display: flex; align-items: center; gap: var(--sp-2) }
+.fu-end b { color: var(--ink); font-size: var(--fs-lg); font-weight: var(--fw-semibold) }
+.fu-bar { height: 8px; border-radius: var(--r-full); background: var(--ink-2) }
+.fu-row:not([data-example]) .fu-bar { background: var(--accent) }
+.fu-add { display: grid; gap: var(--sp-3); padding: var(--sp-5) var(--sp-6) }
+.fu-add form { display: grid; grid-template-columns: minmax(0, 1fr) 200px 180px auto; align-items: end; gap: var(--sp-3) }
+@media (max-width: 1000px) {
+  .fu-row { grid-template-columns: minmax(0, 1fr) auto; gap: var(--sp-1) var(--sp-3); padding: var(--sp-2) 0 }
+  .fu-track { grid-column: 1 / -1; grid-row: 2; min-height: 28px }
+  .fu-head .fu-track span:nth-child(even) { display: none }
+  .fu-bar { display: none }
+  .fu-add form { grid-template-columns: 1fr 1fr }
+  .fu-add form > :first-child { grid-column: 1 / -1 }
+}
+@media (max-width: 700px) {
+  .fu, .fu-add { padding: var(--sp-3) }
+  .fu-add form { grid-template-columns: minmax(0, 1fr) }
+  .fu-name small { white-space: normal }
+}

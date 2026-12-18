@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Sonnenwerk Singapore",
+  "industry": "Solar PV",
+  "locations": [
+   "Singapore"
+  ],
+  "wage_range": "€2,600 to €3,200 gross per month, experienced fitters up to €3,500",
+  "must_haves": [
+   "Driving licence",
+   "Comfortable at heights",
+   "English for talking to customers on site"
+  ],
+  "no_gos": [
+   "No agency-worker chains",
+   "No people currently employed by one of our customers"
+  ],
+  "culture": "Small team, two-person crews, company van, Fridays end at 1 pm.",
+  "notes": "Expanding PV into Singapore from February 2027. One fitter available, six needed."
+ },
+ {
+  "name": "Flinkbox Delivery",
+  "industry": "Food delivery",
+  "locations": [
+   "Singapore",
+   "Vienna",
+   "Linz"
+  ],
+  "wage_range": "€12.50 gross per hour plus tips, mileage for your own bike",
+  "must_haves": [
+   "18 or older",
+   "Smartphone",
+   "Evenings and weekends"
+  ],
+  "no_gos": [
+   "No bike and no e-bike"
+  ],
+  "culture": "Relaxed, first names, pick shifts in the app.",
+  "notes": "Delivers food from 80 partner restaurants in Singapore, Vienna and Linz. Short of evening riders in Tanjong Pagar and Bugis (Singapore) and Favoriten (Vienna); Linz is overstaffed; few partner restaurants in Orchard.",
+  "website": "https://flinkbox.example",
+  "offer": "Food delivery in Singapore, Vienna and Linz, 11 am to 11 pm",
+  "tone": "young, short, first names",
+  "benefits": [
+   "E-bike to borrow",
+   "Pick your own shifts",
+   "100 % of tips are yours"
+  ],
+  "business_model": "two-sided marketplace (riders and partner restaurants)"
+ }
+]

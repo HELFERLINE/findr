@@ -1,0 +1,528 @@
+{
+ "_note": "Rule checklist without Grok. Each concept: names = regex on the requirement text (de/en), yes = evidence in the entry, no = explicit counter-evidence. Lowercase regex.",
+ "concepts": {
+  "adult": {
+   "names": [
+    "18",
+    "adult",
+    "volljährig"
+   ],
+   "yes": [
+    "\\b(1[89]|[2-6]\\d) ?(jahre|years)\\b",
+    "student\\w*",
+    "studier\\w*",
+    "studium",
+    "pensionist\\w*",
+    "zivildien\\w*",
+    "lehrabschluss",
+    "absolvent\\w*",
+    "\\d+ (jahre?|years?) (erfahrung|experience|bei|pv)",
+    "erfahrung",
+    "experience",
+    "karenz",
+    "ex-rider",
+    "selbst(st)?ändig",
+    "betrieb",
+    "kurier\\w*"
+   ],
+   "no": [
+    "unter 18",
+    "under 18",
+    "\\b1[4-7] ?(jahre|years)\\b",
+    "schüler\\w*"
+   ]
+  },
+  "bike": {
+   "names": [
+    "fahrrad",
+    "e-bike",
+    "\\bbike",
+    "\\brad\\b"
+   ],
+   "yes": [
+    "e-?bike",
+    "lastenrad\\w*",
+    "fahrrad\\w*",
+    "\\brad\\b",
+    "radl\\w*",
+    "rider",
+    "bike",
+    "cargo bike",
+    "cycl\\w*"
+   ],
+   "no": [
+    "(kein|ohne)e?s? (eigenes )?(rad|fahrrad|e-?bike)",
+    "no bike",
+    "without (a )?bike"
+   ]
+  },
+  "smartphone": {
+   "names": [
+    "smartphone",
+    "handy"
+   ],
+   "yes": [
+    "smartphone",
+    "handy",
+    "\\bapp\\b",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "postet",
+    "posts",
+    "online-?profil",
+    "öffentliches \\w*-?profil"
+   ],
+   "no": [
+    "kein (smartphone|handy)",
+    "no smartphone"
+   ]
+  },
+  "permit": {
+   "names": [
+    "arbeitserlaubnis",
+    "work permit",
+    "allowed to work",
+    "right to work"
+   ],
+   "yes": [
+    "ams",
+    "arbeitserlaubnis",
+    "work permit",
+    "eu-bürger",
+    "staatsbürger",
+    "zivildien\\w*",
+    "karenz",
+    "angestellt",
+    "lehrabschluss"
+   ],
+   "no": [
+    "keine arbeitserlaubnis",
+    "no work permit",
+    "visum (fehlt|offen)"
+   ]
+  },
+  "evenings": {
+   "names": [
+    "abend",
+    "wochenend",
+    "evening",
+    "weekend",
+    "nacht",
+    "night",
+    "schicht",
+    "shift"
+   ],
+   "yes": [
+    "abend\\w*",
+    "wochenend\\w*",
+    "nacht\\w*",
+    "evening\\w*",
+    "weekend\\w*",
+    "night\\w*",
+    "schichtdienst",
+    "schicht\\w*",
+    "shift\\w*"
+   ],
+   "no": [
+    "nur (am )?vormittag",
+    "vormittag\\w*",
+    "tagdienst",
+    "nur tags",
+    "only mornings",
+    "morning\\w* only",
+    "day shift only"
+   ]
+  },
+  "area": {
+   "names": [
+    "ortskenn",
+    "knows the area",
+    "local"
+   ],
+   "yes": [
+    "kennt",
+    "wohnt",
+    "ortskenn\\w*",
+    "\\d+ minuten",
+    "nahe",
+    "knows",
+    "lives",
+    "local"
+   ],
+   "no": []
+  },
+  "customer_german": {
+   "names": [
+    "kundengespräch",
+    "customers"
+   ],
+   "yes": [
+    "deutsch",
+    "german",
+    "kund\\w*",
+    "customer\\w*",
+    "betrieb",
+    "e\\.u\\.",
+    "gmbh",
+    "selbst(st)?ändig",
+    "herold",
+    "wko",
+    "firmen"
+   ],
+   "no": [
+    "kein deutsch"
+   ]
+  },
+  "language": {
+   "names": [
+    "deutsch",
+    "german",
+    "englisch",
+    "english"
+   ],
+   "yes": [
+    "deutsch",
+    "german",
+    "englisch",
+    "english",
+    "\\bc1\\b",
+    "muttersprach\\w*",
+    "native"
+   ],
+   "no": [
+    "kein deutsch",
+    "no german"
+   ]
+  },
+  "licence": {
+   "names": [
+    "führerschein",
+    "licen[cs]e",
+    "\\bb\\b"
+   ],
+   "yes": [
+    "führerschein ?b",
+    "führerschein",
+    "driving licen[cs]e",
+    "licen[cs]e b",
+    "\\bauto\\b",
+    "\\bcar\\b",
+    "pkw",
+    "firmenbus",
+    "kleintransport\\w*",
+    "berufskraftfahrer",
+    "busfahrer",
+    "\\bfahrer\\b",
+    "kurierfahrer",
+    "driver",
+    "ein-personen-betrieb",
+    "e\\.u\\.",
+    "selbst(st)?ändig",
+    "betrieb\\b",
+    "fahrzeug\\w*",
+    "depot",
+    "mit auto"
+   ],
+   "no": [
+    "(kein|ohne)e?n? (auto|führerschein|pkw)",
+    "no (car|licen[cs]e)",
+    "punkte im führerschein"
+   ]
+  },
+  "trade": {
+   "names": [
+    "elektr",
+    "dach",
+    "electrical",
+    "roof"
+   ],
+   "yes": [
+    "elektr\\w*",
+    "dachdeck\\w*",
+    "\\bdach\\w*",
+    "pv-montage",
+    "pv-monteur",
+    "pv-module",
+    "pv-anlagen",
+    "montage",
+    "installateur",
+    "haustechnik",
+    "electric\\w*",
+    "roof\\w*",
+    "solar\\w*"
+   ],
+   "no": [
+    "keine (elektro|dach)\\w* ?erfahrung"
+   ]
+  },
+  "heights": {
+   "names": [
+    "schwindelfrei",
+    "heights",
+    "dächer",
+    "roofs"
+   ],
+   "yes": [
+    "schwindelfrei",
+    "dachdeck\\w*",
+    "\\bdach\\w*",
+    "auf dächern",
+    "pv-montage",
+    "pv-module",
+    "roof\\w*",
+    "heights",
+    "kletter\\w*",
+    "feuerwehr",
+    "pv-anlagen",
+    "photovoltaik",
+    "solarteur"
+   ],
+   "no": [
+    "höhenangst",
+    "nicht schwindelfrei",
+    "fear of heights"
+   ]
+  },
+  "paramedic": {
+   "names": [
+    "sanitäter",
+    "paramedic",
+    "\\brs\\b",
+    "nfs",
+    "sang"
+   ],
+   "yes": [
+    "\\brs\\b",
+    "rs-\\w+",
+    "rettungssanit\\w*",
+    "notfallsanit\\w*",
+    "\\bnfs\\b",
+    "sanitäter\\w*",
+    "paramedic\\w*",
+    "\\bemt\\b",
+    "pflegeassist\\w* plus rs"
+   ],
+   "no": [
+    "nur erste-?hilfe",
+    "first aid only",
+    "ausbildung abgelaufen"
+   ]
+  },
+  "recert": {
+   "names": [
+    "rezert",
+    "recert"
+   ],
+   "yes": [
+    "rezert\\w*",
+    "recert\\w*",
+    "zivildienst 202[4-6]",
+    "ehrenamtlich",
+    "im dienst",
+    "\\bnkv\\b",
+    "\\bnka\\b",
+    "notfallkompetenz",
+    "abrüster",
+    "endet im",
+    "lehrgang endet",
+    "fertiger rs",
+    "nach zivildienst",
+    "notfallsanit\\w*",
+    "\\bnfs\\b"
+   ],
+   "no": [
+    "keine rezert\\w*",
+    "abgelaufen",
+    "expired"
+   ]
+  },
+  "fit": {
+   "names": [
+    "körperlich",
+    "physically",
+    "belastbar"
+   ],
+   "yes": [
+    "körperlich",
+    "belastbar",
+    "lager\\w*",
+    "feuerwehr",
+    "landwirt\\w*",
+    "sport\\w*",
+    "physically",
+    "zustell\\w*",
+    "paket\\w*",
+    "kurier\\w*"
+   ],
+   "no": [
+    "nicht belastbar",
+    "rücken\\w*",
+    "bandscheib\\w*"
+   ]
+  },
+  "early": {
+   "names": [
+    "6 uhr",
+    "6 am",
+    "früh",
+    "early",
+    "morning"
+   ],
+   "yes": [
+    "früh\\w*",
+    "vormittag\\w*",
+    "ab 6",
+    "morgen\\w*",
+    "early",
+    "morning\\w*",
+    "sofort verfügbar",
+    "pensionist\\w*",
+    "busfahrer",
+    "sofort"
+   ],
+   "no": [
+    "nur (am )?abend\\w*",
+    "nur nachmittag\\w*",
+    "only evenings",
+    "nur teilzeit am abend"
+   ]
+  },
+  "delivery": {
+   "names": [
+    "zustellung",
+    "logistik",
+    "delivery",
+    "logistics"
+   ],
+   "yes": [
+    "zustell\\w*",
+    "paket\\w*",
+    "kurier\\w*",
+    "lieferdienst\\w*",
+    "lieferung",
+    "delivery",
+    "logistik",
+    "logistics",
+    "fahrer",
+    "transport\\w*",
+    "busfahrer",
+    "lager\\w*",
+    "tour\\w*"
+   ],
+   "no": []
+  },
+  "apprentice": {
+   "names": [
+    "lehre",
+    "apprentice"
+   ],
+   "yes": [
+    "lehrabschluss",
+    "lehre",
+    "htl",
+    "elektrotechnik",
+    "apprentice\\w*",
+    "befugnis",
+    "e\\.u\\."
+   ],
+   "no": []
+  },
+  "certificate": {
+   "names": [
+    "zertifikat",
+    "certificate"
+   ],
+   "yes": [
+    "zertifi\\w*",
+    "certifi\\w*",
+    "pv-montage",
+    "pv-module"
+   ],
+   "no": []
+  },
+  "tools": {
+   "names": [
+    "werkzeug",
+    "tools"
+   ],
+   "yes": [
+    "werkzeug\\w*",
+    "tools",
+    "betrieb",
+    "e\\.u\\.",
+    "kleinunternehm\\w*",
+    "reparatur\\w*"
+   ],
+   "no": []
+  },
+  "storage": {
+   "names": [
+    "speicher",
+    "storage",
+    "batter"
+   ],
+   "yes": [
+    "speicher\\w*",
+    "storage",
+    "batter\\w*"
+   ],
+   "no": []
+  },
+  "competences": {
+   "names": [
+    "notfallkompetenz",
+    "nka",
+    "nkv",
+    "competenc"
+   ],
+   "yes": [
+    "\\bnkv\\b",
+    "\\bnka\\b",
+    "notfallkompetenz\\w*",
+    "venenzugang",
+    "\\bnfs\\b",
+    "notfallsanit\\w*"
+   ],
+   "no": []
+  },
+  "city": {
+   "names": [
+    "großstadt",
+    "big city",
+    "city"
+   ],
+   "yes": [
+    "wien",
+    "vienna",
+    "großstadt",
+    "city"
+   ],
+   "no": []
+  },
+  "civil": {
+   "names": [
+    "zivildienst",
+    "civil service"
+   ],
+   "yes": [
+    "zivildien\\w*",
+    "civil service",
+    "rotes kreuz",
+    "samariter\\w*"
+   ],
+   "no": []
+  },
+  "forklift": {
+   "names": [
+    "stapler",
+    "forklift"
+   ],
+   "yes": [
+    "stapler\\w*",
+    "forklift"
+   ],
+   "no": []
+  }
+ }
+}

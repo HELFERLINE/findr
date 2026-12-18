@@ -1,0 +1,6 @@
+{
+  "_doc": "Partner acquisition settings. Conditions are a proposal for the outreach drafts; management sets the real ones.",
+  "conditions": "3 Monate reduzierte Provision, keine Einrichtungsgebühr, wöchentliche Auszahlung, jederzeit kündbar.",
+  "delivery_min": 30,
+  "zone_names": {"Orchard": "Orchard, Singapore"}
+}

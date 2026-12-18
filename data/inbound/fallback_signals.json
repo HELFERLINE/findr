@@ -1,0 +1,168 @@
+{
+ "market": [
+  {
+   "source": "Flinkbox market notes",
+   "metric": "pv_zubau_trend",
+   "value": null,
+   "period": "2027",
+   "url": "",
+   "note": "More rooftops get solar systems, and skilled installers are short."
+  }
+ ],
+ "jobs": [
+  {
+   "source": "JobStreet (Flinkbox job market notes)",
+   "metric": "offene_stellen",
+   "value": 34,
+   "period": "2026-12",
+   "url": "",
+   "note": "About 34 open positions for solar installers and electricians."
+  },
+  {
+   "source": "MyCareersFuture (Flinkbox job market notes)",
+   "metric": "offene_stellen",
+   "value": 21,
+   "period": "2026-12",
+   "url": "",
+   "note": "About 21 ads for solar installation."
+  },
+  {
+   "source": "FastJobs (Flinkbox job market notes)",
+   "metric": "offene_stellen",
+   "value": 12,
+   "period": "2026-12",
+   "url": "",
+   "note": "About 12 ads, several companies hire from February."
+  },
+  {
+   "source": "Indeed (Flinkbox job market notes)",
+   "metric": "offene_stellen",
+   "value": 27,
+   "period": "2026-12",
+   "url": "",
+   "note": "About 27 hits, wages mostly €2,600 to €3,200 gross."
+  }
+ ],
+ "by_role": {
+  "food-rider": {
+   "market": [
+    {
+     "source": "Flinkbox market notes",
+     "metric": "lieferdienst_nachfrage",
+     "value": null,
+     "period": "2026-12",
+     "url": "",
+     "note": "Orders peak Friday to Sunday evenings."
+    },
+    {
+     "source": "Flinkbox market notes",
+     "metric": "studierende",
+     "value": null,
+     "period": "2026",
+     "url": "",
+     "note": "Many students in {region}, a good pool for evening and weekend shifts."
+    }
+   ],
+   "jobs": [
+    {
+     "source": "Job boards (Flinkbox job market notes)",
+     "metric": "offene_stellen",
+     "value": 29,
+     "period": "2026-12",
+     "url": "",
+     "note": "About 29 ads for riders and bike couriers in {region}, hourly wage mostly €12 to €14 gross."
+    }
+   ]
+  },
+  "sanitaeter": {
+   "market": [
+    {
+     "source": "ORF Wien",
+     "metric": "einsatzzahlen_rettung",
+     "value": null,
+     "period": "2026",
+     "url": "https://wien.orf.at/",
+     "note": "Ambulance services in Vienna report rising call-outs and staff shortages. (demo data, confidence medium)"
+    }
+   ],
+   "jobs": [
+    {
+     "source": "AMS eJob-Room",
+     "metric": "offene_stellen",
+     "value": 22,
+     "period": "2026-12",
+     "url": "https://jobs.ams.at/public/emps/jobs?query=Sanit%C3%A4ter&location=Wien",
+     "note": "About 22 ads for paramedics and emergency paramedics in Vienna. (demo data)"
+    },
+    {
+     "source": "karriere.at",
+     "metric": "offene_stellen",
+     "value": 17,
+     "period": "2026-12",
+     "url": "https://www.karriere.at/jobs/sanitaeter/wien",
+     "note": "About 17 positions, wages in the ads €2,400 to €2,900 gross. (demo data)"
+    }
+   ]
+  },
+  "zusteller": {
+   "market": [
+    {
+     "source": "Post AG",
+     "metric": "paketaufkommen",
+     "value": null,
+     "period": "2026-12",
+     "url": "https://www.post.at/",
+     "note": "Parcel volumes in rural areas are growing, delivery in the Waldviertel needs more routes. (demo data, confidence low)"
+    }
+   ],
+   "jobs": [
+    {
+     "source": "AMS eJob-Room",
+     "metric": "offene_stellen",
+     "value": 9,
+     "period": "2026-12",
+     "url": "https://jobs.ams.at/public/emps/jobs?query=Zusteller&location=Zwettl",
+     "note": "About 9 ads for delivery drivers in the Waldviertel. (demo data)"
+    },
+    {
+     "source": "willhaben",
+     "metric": "offene_stellen",
+     "value": 6,
+     "period": "2026-12",
+     "url": "https://www.willhaben.at/jobs/suche?keyword=zusteller&location=waldviertel",
+     "note": "About 6 ads, wages €2,100 to €2,400 gross. (demo data)"
+    }
+   ]
+  }
+ },
+ "x_trends": {
+  "food-rider": [
+   {
+    "source": "X (Demo)",
+    "note": "Several posts since yesterday: a large delivery platform in {region} is recruiting riders with a sign-up bonus for evening shifts. Competition for riders rises before the holidays. (Demo data, confidence medium)",
+    "url": "https://x.com/search?q=rider%20{region}&f=live"
+   }
+  ],
+  "sanitaeter": [
+   {
+    "source": "X (Demo)",
+    "note": "Posts about overtime and staff shortages at ambulance services in {region}; trainees ask about training places from March. (Demo data, confidence low)",
+    "url": "https://x.com/search?q=sanit%C3%A4ter%20{region}&f=live"
+   }
+  ],
+  "zusteller": [
+   {
+    "source": "X (Demo)",
+    "note": "Parcel services in {region} mention extra routes and temporary drivers for peak season. (Demo data, confidence low)",
+    "url": "https://x.com/search?q=zusteller%20{region}&f=live"
+   }
+  ],
+  "pv-monteur": [
+   {
+    "source": "X (Demo)",
+    "note": "Installers in {region} post about full order books for spring and look for PV fitters. (Demo data, confidence medium)",
+    "url": "https://x.com/search?q=pv%20monteur%20{region}&f=live"
+   }
+  ]
+ }
+}

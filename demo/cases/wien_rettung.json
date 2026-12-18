@@ -1,0 +1,172 @@
+{
+  "signals": {
+    "market": [
+      {
+        "source": "Wiener Berufsrettung",
+        "metric": "einsaetze_trend",
+        "value": null,
+        "period": "2026",
+        "url": "https://www.wien.gv.at/gesundheit/rettung/",
+        "note": "Call-outs have been rising for years, winter peaks from infections and ice. (demo data, confidence medium)"
+      },
+      {
+        "source": "Wiener Gesundheitsverbund",
+        "metric": "krankentransporte",
+        "value": null,
+        "period": "2027",
+        "url": "https://gesundheitsverbund.at/",
+        "note": "More patient transports between clinics due to centralisation, more need for paramedics on day shifts. (demo data, confidence medium)"
+      },
+      {
+        "source": "Sanitätergesetz (RIS)",
+        "metric": "ausbildung_rs",
+        "value": 260,
+        "period": "laufend",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001744",
+        "note": "Paramedic (RS) training takes 260 hours, emergency paramedic (NFS) another 480: new staff take months. (demo data, confidence high)"
+      },
+      {
+        "source": "Statistik Austria",
+        "metric": "bevoelkerung_65plus",
+        "value": null,
+        "period": "2025",
+        "url": "https://www.statistik.at/statistiken/bevoelkerung-und-soziales/bevoelkerung/bevoelkerungsstand",
+        "note": "The share of people 65+ in Vienna is growing, more transports and emergencies. (demo data, confidence medium)"
+      }
+    ],
+    "jobs": [
+      {
+        "source": "Wiener Rotes Kreuz",
+        "metric": "offene_stellen",
+        "value": 25,
+        "period": "2026-12",
+        "url": "https://www.roteskreuz.at/wien/jobs",
+        "note": "Red Cross Vienna is hiring full-time RS and NFS paramedics for day and night shifts. (demo data)"
+      },
+      {
+        "source": "Arbeiter-Samariter-Bund Wien",
+        "metric": "offene_stellen",
+        "value": 14,
+        "period": "2026-12",
+        "url": "https://www.samariterbund.net/jobs/",
+        "note": "ASB Vienna is hiring paramedics for patient transport, 12-hour shifts. (demo data)"
+      },
+      {
+        "source": "karriere.at",
+        "metric": "offene_stellen",
+        "value": 31,
+        "period": "2026-12",
+        "url": "https://www.karriere.at/jobs/rettungssanitaeter/wien",
+        "note": "About 31 ads for paramedics and emergency paramedics in Vienna, from €2,400 gross. (demo data)"
+      },
+      {
+        "source": "AMS eJob-Room",
+        "metric": "offene_stellen",
+        "value": 18,
+        "period": "2026-12",
+        "url": "https://jobs.ams.at/public/emps/jobs?query=Sanit%C3%A4ter&location=Wien",
+        "note": "About 18 AMS ads, many private transport services are hiring. (demo data)"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "name": "C. W.",
+      "role": "Paramedic (RS), civilian service 2025",
+      "region": "Vienna 21, Floridsdorf",
+      "source": "Demo: LinkedIn",
+      "source_url": "https://www.linkedin.com/search/results/people/?keywords=Rettungssanit%C3%A4ter%20Wien",
+      "why": "RS after civilian service, now studying, wants night and weekend shifts.",
+      "message": "Hallo, wir suchen RS für Nacht- und Wochenenddienste in Wien, gut mit Studium vereinbar. Hätten Sie Zeit für ein kurzes Gespräch?"
+    },
+    {
+      "name": "Zivildienstende Rotes Kreuz Wien, Abrüster März",
+      "role": "Paramedics after civilian service",
+      "region": "Vienna",
+      "source": "Demo: Zivildienstserviceagentur",
+      "source_url": "https://www.zivildienst.gv.at/",
+      "why": "Every month civilian servants finish their service with completed RS training.",
+      "message": "Liebe Ausbildungsleitung, wir bieten Abrüstern mit RS-Ausbildung eine fixe Anstellung im Schichtdienst. Dürfen wir unser Angebot weitergeben?"
+    },
+    {
+      "name": "R. H.",
+      "role": "Emergency paramedic (NKV)",
+      "region": "Vienna 22, Donaustadt",
+      "source": "Demo: karriere.at CV",
+      "source_url": "https://www.karriere.at/lebenslauf",
+      "why": "NFS with IV access competence, driving licence B, used to night and weekend shifts, wants to switch because of the roster.",
+      "message": "Hallo, wir suchen NFS mit NKV für planbare 12-Stunden-Schichten in Wien. Ihr Profil passt sehr gut. Dürfen wir Sie anrufen?"
+    },
+    {
+      "name": "Sanitätsschule ÖJAB / Lehrgang RS",
+      "role": "RS course graduates",
+      "region": "Vienna",
+      "source": "Demo: School",
+      "source_url": "https://www.oejab.at/",
+      "why": "RS course ends in February, participants look for their first employer.",
+      "message": "Liebes Team, wir stellen ab Februar Rettungssanitäter im Schichtdienst ein. Dürfen wir uns beim Kursabschluss kurz vorstellen?"
+    },
+    {
+      "name": "D. S.",
+      "role": "Paramedic, volunteer",
+      "region": "Vienna 10, Favoriten",
+      "source": "Demo: Facebook group",
+      "source_url": "https://www.facebook.com/groups/sanitaeter.oesterreich/",
+      "why": "Volunteers with the Samariterbund, wants a full-time start.",
+      "message": "Hallo, wir suchen RS, die vom Ehrenamt in den Beruf wechseln wollen. Schichten in Wien, Einschulung inklusive. Interesse?"
+    },
+    {
+      "name": "Johanniter Wien, Freiwillige",
+      "role": "Volunteers with RS training",
+      "region": "Vienna",
+      "source": "Demo: Club",
+      "source_url": "https://www.johanniter.at/",
+      "why": "Large pool of volunteers, some want paid extra shifts.",
+      "message": "Liebes Johanniter-Team, wir suchen bezahlte Zusatzdienste für RS am Wochenende. Dürfen wir einen Aushang machen?"
+    },
+    {
+      "name": "P. N.",
+      "role": "Nursing assistant with RS training",
+      "region": "Vienna 16, Ottakring",
+      "source": "Demo: AMS eJob-Room CV",
+      "source_url": "https://jobs.ams.at/public/emps/",
+      "why": "Nursing assistant plus RS, wants shift work, available now.",
+      "message": "Hallo, Pflegeerfahrung und RS sind bei uns sehr gefragt. Wir haben Tag- und Nachtschichten in Wien frei. Wollen wir kurz reden?"
+    },
+    {
+      "name": "E. M.",
+      "role": "Emergency paramedic, back from parental leave",
+      "region": "Vienna 12, Meidling",
+      "source": "Demo: willhaben Jobs",
+      "source_url": "https://www.willhaben.at/jobs/suche?keyword=sanit%C3%A4ter&location=wien",
+      "why": "NFS after parental leave, wants part-time day shifts.",
+      "message": "Hallo, wir bieten NFS Teilzeit im Tagdienst, passend nach der Karenz. Dürfen wir Ihnen die Dienstzeiten schicken?"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Demo: Wiener Rotes Kreuz",
+      "region": "Vienna",
+      "source_url": "https://www.roteskreuz.at/wien/jobs",
+      "note": "Constantly hiring full-time RS and NFS paramedics."
+    },
+    {
+      "name": "Demo: Arbeiter-Samariter-Bund Wien",
+      "region": "Vienna",
+      "source_url": "https://www.samariterbund.net/jobs/",
+      "note": "Hiring paramedics for patient transport, 12-hour shifts."
+    },
+    {
+      "name": "Demo: Grünes Kreuz Krankentransport",
+      "region": "Vienna",
+      "source_url": "https://www.gruenes-kreuz.at/",
+      "note": "Private transport service, hiring 6 RS paramedics, above the collective wage."
+    },
+    {
+      "name": "Demo: Malteser Hospitaldienst",
+      "region": "Vienna",
+      "source_url": "https://www.malteser.at/",
+      "note": "Hiring RS paramedics for ambulance duty at events."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_doc": "Fixed tables. Austria: Easter-based holidays are computed. Singapore: public holidays from https://www.mom.gov.sg/employment-practices/public-holidays. Event dates are approximate.",
+  "state_of_region": {"Singapore": "Singapore", "Vienna": "Vienna", "Waldviertel": "Niederösterreich", "Linz": "Oberösterreich", "Salzburg": "Salzburg", "Innsbruck": "Tirol"},
+  "coords": {"Singapore": [1.3521, 103.8198], "Vienna": [48.2082, 16.3738], "Waldviertel": [48.6083, 15.1694], "Linz": [48.3069, 14.2858], "Salzburg": [47.8095, 13.055], "Innsbruck": [47.2692, 11.4041]},
+  "public_holidays": {
+    "Singapore": {
+      "2025-01-01": "New Year's Day", "2025-01-29": "Chinese New Year", "2025-01-30": "Chinese New Year", "2025-03-31": "Hari Raya Puasa", "2025-04-18": "Good Friday", "2025-05-01": "Labour Day",
+      "2025-05-12": "Vesak Day", "2025-06-07": "Hari Raya Haji", "2025-08-09": "National Day", "2025-10-20": "Deepavali", "2025-12-25": "Christmas Day",
+      "2026-01-01": "New Year's Day", "2026-02-17": "Chinese New Year", "2026-02-18": "Chinese New Year", "2026-03-21": "Hari Raya Puasa", "2026-04-03": "Good Friday", "2026-05-01": "Labour Day",
+      "2026-05-27": "Hari Raya Haji", "2026-05-31": "Vesak Day", "2026-08-09": "National Day", "2026-11-08": "Deepavali", "2026-12-25": "Christmas Day",
+      "2027-01-01": "New Year's Day", "2027-02-06": "Chinese New Year", "2027-02-07": "Chinese New Year", "2027-03-10": "Hari Raya Puasa", "2027-03-26": "Good Friday", "2027-05-01": "Labour Day",
+      "2027-05-17": "Hari Raya Haji", "2027-05-20": "Vesak Day", "2027-08-09": "National Day", "2027-10-28": "Deepavali", "2027-12-25": "Christmas Day"
+    }
+  },
+  "fixed_holidays": ["01-01", "01-06", "05-01", "08-15", "10-26", "11-01", "12-08", "12-25", "12-26"],
+  "school_holidays": {
+    "all": [["2025-10-27", "2025-10-31"], ["2025-12-24", "2026-01-06"], ["2026-10-26", "2026-10-31"], ["2026-12-24", "2027-01-06"], ["2027-10-26", "2027-10-31"], ["2027-12-24", "2028-01-06"]],
+    "Steiermark": [["2025-07-12", "2025-09-14"], ["2026-02-16", "2026-02-21"], ["2026-07-11", "2026-09-13"], ["2027-02-15", "2027-02-20"], ["2027-07-10", "2027-09-12"]],
+    "Vienna": [["2025-06-28", "2025-08-31"], ["2026-02-02", "2026-02-07"], ["2026-07-04", "2026-09-06"], ["2027-02-01", "2027-02-06"], ["2027-07-03", "2027-09-05"]],
+    "Niederösterreich": [["2025-06-28", "2025-08-31"], ["2026-02-02", "2026-02-07"], ["2026-07-04", "2026-09-06"], ["2027-02-01", "2027-02-06"], ["2027-07-03", "2027-09-05"]]
+  },
+  "university_by_region": {"Singapore": {"_doc": "Typical year: terms from August and January, exams late November and late April.", "break_months": [5, 6, 7, 12], "exam_ranges": [["04-24", "05-08"], ["11-21", "12-05"]]}},
+  "university": {"_doc": "Typical Austrian university year: winter term Oct-Jan, exams mid/late Jan and late June, breaks Feb and Jul-Sep.", "break_months": [2, 7, 8, 9], "exam_ranges": [["01-15", "01-31"], ["06-15", "06-30"]]},
+  "events": {
+    "Singapore": [
+      ["2026-10-09", "2026-10-11", "Singapore Grand Prix"], ["2026-12-31", "2026-12-31", "Marina Bay countdown"], ["2027-02-06", "2027-02-07", "Chinese New Year"]
+    ],
+    "Vienna": [
+      ["2025-11-14", "2025-12-26", "Christmas markets"], ["2026-06-26", "2026-06-28", "Donauinselfest"], ["2026-11-13", "2026-12-26", "Christmas markets"], ["2027-06-25", "2027-06-27", "Donauinselfest"]
+    ]
+  }
+}

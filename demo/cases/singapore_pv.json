@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "name": "Electrical works, one-person business",
+      "role": "Electrician, one-person business",
+      "region": "Singapore-Jurong East",
+      "source": "LinkedIn",
+      "source_url": "https://www.linkedin.com/jobs/",
+      "why": "One-person business that installs solar systems, 15 minutes from the centre.",
+      "message": "Hi, from February 2027 we install solar systems in Singapore and look for experienced electricians as partners or in the team. Would you like a short chat?"
+    },
+    {
+      "name": "L. T.",
+      "role": "Electrical technician",
+      "region": "Singapore-Queenstown",
+      "source": "MyCareersFuture",
+      "source_url": "https://www.mycareersfuture.gov.sg/",
+      "why": "Looks for installation work, lives in Queenstown.",
+      "message": "Hi, we are looking for solar installers from February 2027. Your background fits. Do you have time to talk?"
+    },
+    {
+      "name": "M. Z.",
+      "role": "Solar installer",
+      "region": "Singapore-Tampines",
+      "source": "JobStreet",
+      "source_url": "https://sg.jobstreet.com/",
+      "why": "Three years of solar installation, open to something new.",
+      "message": "Hi, we are building a solar team in Singapore from February 2027. Do you have time for a short video call?"
+    },
+    {
+      "name": "Polytechnic graduates, electrical engineering",
+      "role": "Electrical engineering graduates",
+      "region": "Singapore-Woodlands",
+      "source": "Polytechnic career office",
+      "source_url": "https://www.rp.edu.sg/",
+      "why": "Graduating class in electrical engineering and renewable energy.",
+      "message": "Dear team, we are looking for young electrical technicians for solar installation. May we share our offer with your graduates?"
+    },
+    {
+      "name": "S. L.",
+      "role": "Electrician, looking for part-time",
+      "region": "Singapore-Punggol",
+      "source": "FastJobs",
+      "source_url": "https://www.fastjobs.sg/",
+      "why": "Offers weekend and part-time work as an electrician, but has no licence.",
+      "message": "Hi, we have solar installations all over Singapore from February 2027, part-time too. Are you interested?"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Solar installers on JobStreet",
+      "region": "Singapore",
+      "source_url": "https://sg.jobstreet.com/",
+      "note": "Several companies look for installers from February."
+    }
+  ]
+}

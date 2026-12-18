@@ -1,0 +1,86 @@
+{
+ "Food-Rider, Singapore: Delivery service in Singapore needs 20 riders for evenings and weekends from January": {
+  "changes": [
+   {
+    "what": "wanted",
+    "value": 20.0,
+    "channel": "",
+    "why": "The service needs 20 riders hired."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.011
+ },
+ "Food-Rider, Sydney: We open in Sydney, 10 riders from March": {
+  "changes": [
+   {
+    "what": "wanted",
+    "value": 10.0,
+    "channel": "",
+    "why": "Opening plan is to hire 10 riders from March."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.0103
+ },
+ "Food-Rider, Singapore: We expand food delivery in Singapore.": {
+  "changes": [],
+  "unclear": "Expansion is stated but no demand factor, extra shifts per week, or headcount change is given.",
+  "elsewhere": "",
+  "cost_eur": 0.0059
+ },
+ "Food-Rider, Singapore: We start one month later, on February 11.": {
+  "changes": [
+   {
+    "what": "start",
+    "value": "2027-02-11",
+    "channel": "",
+    "why": "Start moves one month later to 11 February 2027."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.0065
+ },
+ "Food-Rider, Singapore: From January we also deliver in Punggol, that is 15 more shifts per week.": {
+  "changes": [
+   {
+    "what": "demand_extra",
+    "value": 15.0,
+    "channel": "",
+    "why": "Fifteen additional shifts per week from the January start."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.0073
+ },
+ "Food-Rider, Singapore: We have a deal with JobStreet, we only pay half there.": {
+  "changes": [
+   {
+    "what": "channel_cost_factor",
+    "value": 0.5,
+    "channel": "jobboerse",
+    "why": "JobStreet deal cuts that channel's cost in half."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.0053
+ },
+ "Food-Rider, Singapore: Food delivery service in Singapore needs 20 riders for evenings and weekends from January": {
+  "changes": [
+   {
+    "what": "wanted",
+    "value": 20.0,
+    "channel": "",
+    "why": "The service needs 20 riders from January."
+   }
+  ],
+  "unclear": "",
+  "elsewhere": "",
+  "cost_eur": 0.0111
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "signals": {
+    "market": [
+      {"source": "Österreichische Post AG", "metric": "paketmenge_trend", "value": null, "period": "2026", "url": "https://www.post.at/co/c/geschaeftsbericht", "note": "Parcel volumes keep growing, peak November to January from Christmas sales and returns. (demo data, confidence medium)"},
+      {"source": "Land Niederösterreich", "metric": "laendliche_versorgung", "value": null, "period": "2027", "url": "https://www.noe.gv.at/", "note": "More online orders in rural areas, long routes with few stops per kilometre. (demo data, confidence medium)"},
+      {"source": "RTR Postmarktbericht", "metric": "paketmarkt_oesterreich", "value": null, "period": "2025", "url": "https://www.rtr.at/postmarkt/", "note": "The Austrian parcel market is growing, DHL, GLS and DPD are expanding depots in Lower Austria. (demo data, confidence medium)"}
+    ],
+    "jobs": [
+      {"source": "Post Karriere", "metric": "offene_stellen", "value": 12, "period": "2026-12", "url": "https://karriere.post.at/", "note": "Post is hiring delivery drivers for the Zwettl, Gmünd and Horn bases, licence B. (demo data)"},
+      {"source": "DHL Express Karriere", "metric": "offene_stellen", "value": 6, "period": "2026-12", "url": "https://careers.dhl.com/europe/de", "note": "DHL is hiring courier drivers for the Krems depot, routes start at 7 am. (demo data)"},
+      {"source": "karriere.at", "metric": "offene_stellen", "value": 19, "period": "2026-12", "url": "https://www.karriere.at/jobs/zusteller/niederoesterreich", "note": "About 19 ads for delivery drivers in the Waldviertel and around Krems. (demo data)"},
+      {"source": "AMS eJob-Room", "metric": "offene_stellen", "value": 11, "period": "2026-12", "url": "https://jobs.ams.at/public/emps/jobs?query=Zusteller&location=Zwettl", "note": "About 11 AMS ads, wage from €2,100 gross, company car provided. (demo data)"}
+    ]
+  },
+  "candidates": [
+    {"name": "G. F.", "role": "Professional driver, licence B and C", "region": "Zwettl", "source": "Demo: AMS eJob-Room CV", "source_url": "https://jobs.ams.at/public/emps/", "why": "Public AMS profile, driver, lives 10 minutes from the depot, available now.", "message": "Guten Tag, wir suchen ab Jänner Zusteller für Touren rund um Zwettl, Dienstauto gestellt. Ihr Profil passt gut. Dürfen wir Sie anrufen?"},
+    {"name": "H. R.", "role": "Delivery driver, part-time", "region": "Gmünd", "source": "Demo: willhaben Jobs", "source_url": "https://www.willhaben.at/jobs/suche?keyword=zusteller&location=gm%C3%BCnd", "why": "Wants part-time in the mornings, experience delivering for a parcel service.", "message": "Hallo, wir haben Vormittagstouren im Raum Gmünd, Führerschein B reicht. Hätten Sie Interesse an einem kurzen Gespräch?"},
+    {"name": "Landwirtschaftliche Fachschule Edelhof", "role": "Graduates with a driving licence", "region": "Zwettl", "source": "Demo: School", "source_url": "https://www.edelhof.at/", "why": "Graduates from the region, know the roads, licence B and F.", "message": "Liebes Team, wir suchen Leute aus der Region für Zustelltouren ab Zwettl. Dürfen wir unser Angebot an eure Absolventen weitergeben?"},
+    {"name": "W. E.", "role": "Retiree, wants a marginal job", "region": "Horn", "source": "Demo: Facebook group", "source_url": "https://www.facebook.com/groups/waldviertel.jobs/", "why": "Wants marginal work, former bus driver, knows every village in the district.", "message": "Guten Tag, wir suchen geringfügige Aushilfen für Spitzentage, Touren ab Horn. Hätten Sie Lust darauf?"},
+    {"name": "K. L.", "role": "Courier driver, self-employed", "region": "Krems an der Donau", "source": "Demo: WKO Firmen A-Z", "source_url": "https://firmen.wko.at/suche_kleintransporte/nieder%C3%B6sterreich/", "why": "One-person small transport business, looking for subcontracting jobs.", "message": "Guten Tag, wir vergeben ab Jänner Zustelltouren im Waldviertel an Subunternehmer. Wäre das für Ihren Betrieb interessant?"},
+    {"name": "Freiwillige Feuerwehr Waidhofen an der Thaya", "role": "Members with a driving licence", "region": "Waidhofen an der Thaya", "source": "Demo: Club", "source_url": "https://www.feuerwehr-waidhofen-thaya.at/", "why": "Many members with a licence and local knowledge, some used to shift work.", "message": "Liebes Feuerwehr-Team, wir suchen Leute aus der Gegend für Zustelltouren. Dürfen wir einen Aushang im Feuerwehrhaus machen?"},
+    {"name": "M. A.", "role": "Warehouse worker, wants to drive routes", "region": "Zwettl", "source": "Demo: LinkedIn", "source_url": "https://www.linkedin.com/search/results/people/?keywords=Zusteller%20Waldviertel", "why": "Works in a retailer's warehouse, profile says he wants to move into delivery.", "message": "Hallo, du kennst Lager und Pakete schon: wir suchen ab Jänner Zusteller ab dem Depot Zwettl. Magst du kurz telefonieren?"},
+    {"name": "T. B.", "role": "Delivery driver, returning to work", "region": "Waidhofen an der Thaya", "source": "Demo: AMS Frauenberufszentrum", "source_url": "https://www.ams.at/arbeitsuchende/frauen", "why": "Returning after parental leave, wants morning work with a car.", "message": "Hallo, wir haben Vormittagstouren ab Waidhofen, Dienstauto inklusive. Passt das für Ihren Wiedereinstieg?"}
+  ],
+  "competitors": [
+    {"name": "Demo: Österreichische Post, Zustellbasis Zwettl", "region": "Waldviertel", "source_url": "https://karriere.post.at/", "note": "Hiring 4 delivery drivers, licence B, from January."},
+    {"name": "Demo: DHL Express Depot Krems", "region": "Krems", "source_url": "https://careers.dhl.com/europe/de", "note": "Hiring courier drivers, routes start at 7 am, collective wage plus bonus."},
+    {"name": "Demo: GLS Austria", "region": "Waldviertel", "source_url": "https://gls-group.com/AT/de/karriere/", "note": "Subcontractors are hiring drivers for routes in the Gmünd district."},
+    {"name": "Demo: DPD Austria", "region": "Waldviertel", "source_url": "https://www.dpd.com/at/de/karriere/", "note": "Hiring delivery drivers for Horn and Waidhofen, part-time possible."}
+  ]
+}

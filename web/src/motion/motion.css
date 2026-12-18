@@ -1,0 +1,25 @@
+/* Motion system. Helix stays Helix, it just moves.
+ * Only transform, opacity and filter are animated. Everything collapses to a cut
+ * under prefers-reduced-motion or :root.reduced-animations (Helix setting). */
+:root{
+  /* Springs as linear(): a soft one that settles, a bouncy one that overshoots once */
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017 19.4%, 1.067, 1.099 24.3%, 1.108 26%, 1.1 28.4%, 1.067 32.2%, 0.982 42.3%, 0.991 47.4%, 1.006 55.3%, 0.999 73.9%, 1);
+  --spring-soft: linear(0, 0.006, 0.025 2.8%, 0.101 6.1%, 0.539 18.9%, 0.721 25.3%, 0.849 31.5%, 0.937 38.1%, 0.968 41.8%, 0.991 45.7%, 1.006 50.1%, 1.015 55%, 1.017 63.9%, 1.001 85.9%, 1);
+  --ease-fluid: cubic-bezier(.22,1,.36,1);
+  --ease-snap: cubic-bezier(.5,0,.1,1);
+  --m-fast: 140ms;
+  --m: 260ms;
+  --m-slow: 480ms;
+  --m-spring: 620ms;
+}
+@supports not (transition-timing-function: linear(0, 1)){
+  :root{--spring: cubic-bezier(.34,1.56,.64,1);--spring-soft: cubic-bezier(.22,1.2,.36,1)}
+}
+
+/* Reduced motion: every motion token becomes a cut, view transitions are skipped. */
+@media (prefers-reduced-motion: reduce){
+  :root{--m-fast:0.01ms;--m:0.01ms;--m-slow:0.01ms;--m-spring:0.01ms}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+:root.reduced-animations{--m-fast:0.01ms;--m:0.01ms;--m-slow:0.01ms;--m-spring:0.01ms}
+:root.reduced-animations::view-transition-group(*),:root.reduced-animations::view-transition-old(*),:root.reduced-animations::view-transition-new(*){animation:none!important}
