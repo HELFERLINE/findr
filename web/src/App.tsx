@@ -1,3 +1,4 @@
+import Tour, { startTour } from './tour'
 import { Fragment, Suspense, lazy, useEffect, useRef, useState } from 'react'
 import { Armchair, KanbanSquare, Database, LayoutDashboard, Map, Menu, Moon, Presentation, RotateCcw, Search, Sun, TrendingUp, Video, Plug, Code2, Settings as Cog, X } from 'lucide-react'
 import { useItems } from './api'
@@ -66,6 +67,7 @@ const paletteEntries = (open: string): Entry[] => [
   ...ORG_TABS.map((t, i) => ({ group: 'Dashboard', name: t.name, key: open === 'organization' || t.key === 'decisions' ? sectionKey(t.key, i) : undefined, run: to(`organization/${t.key}`) })),
   ...SUCHE_AREAS.map((s, i) => ({ group: 'Taking action', name: s.name, key: open === 'suche' ? sectionKey(s.key, i) : undefined, run: to(`suche/${s.key}`) })),
   { group: 'Actions', name: 'Start the story', key: STORY_KEY, run: to('/story') },
+  { group: 'Actions', name: 'Demo', note: 'Findr uses itself', key: 'g o', run: startTour },
   { group: 'Actions', name: 'Light or dark', key: 't', run: toggleDark },
   { group: 'Actions', name: 'Leadership kiosk', run: to('organization/kiosk') },
   { group: 'Actions', name: 'Setup', run: to('/welcome') },
@@ -274,6 +276,7 @@ export default function App() {
             <a key={p.path} href={`#${p.path}`} data-key={`g ${p.key}`} title={`${p.name} (g ${p.key})`} aria-current={p === open ? 'page' : undefined}><p.icon size={18} />{p.name}</a>
           ))}
         </nav>
+        <Tour />
         <SetupLink />
         <StartOver />
         <Mode />

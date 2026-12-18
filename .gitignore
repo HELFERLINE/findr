@@ -5,3 +5,6 @@ __pycache__/
 *.db
 .env*
 !.env.example
+*.db-shm
+*.db-wal
+*.db-journal

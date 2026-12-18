@@ -56,7 +56,7 @@ def _when(ts: float) -> str:
     real = now + (ts - now) * (86400 / DAY)
     hour = min(19, max(9, time.localtime(real).tm_hour))
     t = time.localtime(real)
-    return f"{['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][t.tm_wday]} {t.tm_mday:02d}.{t.tm_mon:02d}. {hour}:00"
+    return f"{['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][t.tm_wday]} {t.tm_mday} {time.strftime('%b', t)}, {hour}:00"
 
 
 def _mine(store: Store, kind: str, tid: str) -> list[dict]:
@@ -69,7 +69,7 @@ def _last(items: list[dict], *rules: str) -> dict | None:
 
 
 def _first_name(name: str) -> str:
-    return name.split(",")[0].strip() or "Hallo"
+    return name.split(",")[0].strip() or "there"
 
 
 # ---------- Outbox ----------
@@ -139,11 +139,11 @@ async def rule_pools(store: Store, budget: list[int]) -> None:
             await _say(store, f"Follow-up: {p['name']} is cold now (two nudges, no reply)")
         else:
             n = len(nudges) + 1
-            text = (f"Hallo,\n\nich melde mich noch einmal wegen unserer Anfrage von letzter Woche: Wir suchen in {p.get('place') or p['region']} "
-                    f"Leute für Abend- und Wochenendschichten und würden gerne kurz bei euch vorstellen, was wir bieten. "
-                    f"Passt euch ein kurzer Hinweis im Newsletter oder ein Aushang?\n\nDanke und liebe Grüße")
+            text = (f"Hello,\n\nI am following up on our message from last week: in {p.get('place') or p['region']} we are looking for "
+                    f"people for evening and weekend shifts, and we would like to tell you briefly what we offer. "
+                    f"Would a short note in your newsletter or a notice on your board work for you?\n\nThank you and best wishes")
             await draft(store, "pools", p["id"], "pool_nudge", text, f"No reply {round((time.time() - last['at']) / DAY, 1)} days after contact, nudge {n} of 2",
-                        p.get("how_to_reach") or p["url"], f"Kurze Nachfrage: Jobs in {p['region']}", attempt=n)
+                        p.get("how_to_reach") or p["url"], f"A quick question: jobs in {p['region']}", attempt=n)
             await _say(store, f"Follow-up: nudge {n} of 2 to {p['name']} (draft, waiting for approval)")
         budget[0] -= 1
 
@@ -180,26 +180,26 @@ async def rule_candidates(store: Store, budget: list[int]) -> None:
             if watch["rule"] in ("slots", "noshow") or time.time() < watch["at"] + INVITE_WAIT:
                 continue  # Vorschläge sind raus, wir warten auf die Antwort
             a, b = _slots()
-            text = (f"Hallo {first},\n\nkurze Erinnerung an unser Gespräch: Wann passt es dir? Ich hätte zwei Termine für dich:\n"
-                    f"1) {_when(a)}\n2) {_when(b)}\n\nAntworte einfach mit 1 oder 2, das Gespräch dauert etwa 15 Minuten per Video.\n\nLiebe Grüße")
+            text = (f"Hi {first},\n\na quick reminder about our interview: when would suit you? I have two times for you:\n"
+                    f"1) {_when(a)}\n2) {_when(b)}\n\nJust reply with 1 or 2. The interview takes about 15 minutes, by video.\n\nBest wishes")
             await draft(store, "candidates", c["id"], "slots", text, "Invited a day ago, no date yet: reminder with two slots", to,
-                        "Dein Gesprächstermin", slot_at=a)
+                        "Your interview", slot_at=a)
             await _say(store, f"Follow-up: {c['name']} has no date yet, sent two slots ({_when(a)}, {_when(b)}) as a draft")
             budget[0] -= 1
             continue
         when = appt["slot_at"] or 0
         if time.time() >= when - DAY and _last([f for f in mine if f["at"] >= appt["at"]], "reminder") is None and time.time() < when:
-            text = f"Hallo {first},\n\nnur zur Erinnerung: Unser Gespräch ist morgen, {_when(when)}. Den Link findest du in der Einladung.\n\nBis morgen!"
-            await draft(store, "candidates", c["id"], "reminder", text, "Interview tomorrow: reminder", to, "Erinnerung: Gespräch morgen", slot_at=when)
+            text = f"Hi {first},\n\njust a reminder: our interview is tomorrow, {_when(when)}. The link is in your invitation.\n\nSee you tomorrow!"
+            await draft(store, "candidates", c["id"], "reminder", text, "Interview tomorrow: reminder", to, "Reminder: interview tomorrow", slot_at=when)
             budget[0] -= 1
         elif time.time() > when + GRACE:
             noshows = [f for f in mine if f["rule"] == "noshow"]
             await store.update("followups", appt["id"], {"status": "cancelled", "why": "No-show"})
             if len(noshows) == 0:
                 a, b = _slots()
-                text = (f"Hallo {first},\n\nschade, dass es mit unserem Termin nicht geklappt hat, das kann passieren. "
-                        f"Magst du es noch einmal versuchen?\n1) {_when(a)}\n2) {_when(b)}\n\nAntworte einfach mit 1 oder 2.\n\nLiebe Grüße")
-                await draft(store, "candidates", c["id"], "noshow", text, f"No-show at {_when(when)}: new slots", to, "Neuer Termin?", attempt=1, slot_at=a)
+                text = (f"Hi {first},\n\nsorry we missed each other, that can happen. "
+                        f"Would you like to try again?\n1) {_when(a)}\n2) {_when(b)}\n\nJust reply with 1 or 2.\n\nBest wishes")
+                await draft(store, "candidates", c["id"], "noshow", text, f"No-show at {_when(when)}: new slots", to, "A new time?", attempt=1, slot_at=a)
                 await _say(store, f"Follow-up: {c['name']} did not show up, offered two new slots (draft)")
             else:
                 await store.add("followups", dict(target_kind="candidates", target_id=c["id"], rule="noshow", attempt=2, channel="activity",
@@ -212,7 +212,7 @@ async def ask_reject(store: Store, c: dict) -> None:
     """Zweites No-Show: ein Mensch entscheidet (über entscheiden, festes topic), empfohlen: absagen."""
     d = dict(asked_by="followup", topic=TOPIC, question=f"{c['name']} missed the interview twice. Reject?",
              reason="Two missed interview slots without notice. Usually a sign the person is not really available.",
-             options=[dict(label="Reject (no-show twice)", cost_eur=0, weeks=0, detail="Candidate moves to rejected, a short German note goes to the outbox"),
+             options=[dict(label="Reject (no-show twice)", cost_eur=0, weeks=0, detail="Candidate moves to rejected, a short note goes to the outbox"),
                       dict(label="Offer one last slot", cost_eur=0, weeks=1, detail="One more try, then reject")],
              recommended=0, reversible=False)
     ent = _mod("entscheiden")
@@ -236,13 +236,13 @@ async def on_decision(store: Store, d: dict) -> None:
         return
     if d["chosen"] == 0:
         await store.update("candidates", c["id"], {"stage": "rejected"})
-        text = f"Hallo {_first_name(c['name'])},\n\nschade, dass es zweimal nicht geklappt hat. Wir schließen deine Bewerbung deshalb ab. Alles Gute dir!"
-        await draft(store, "candidates", c["id"], "rejected", text, "Rejected: no-show twice", c["name"], "Deine Bewerbung")
+        text = f"Hi {_first_name(c['name'])},\n\nsorry it did not work out twice. We are closing your application for now. All the best!"
+        await draft(store, "candidates", c["id"], "rejected", text, "Rejected: no-show twice", c["name"], "Your application")
         await _say(store, f"Follow-up: {c['name']} rejected, no-show twice")
     else:
         a, _ = _slots()
-        text = f"Hallo {_first_name(c['name'])},\n\neinen Versuch haben wir noch: Passt dir {_when(a)}? Antworte einfach mit Ja.\n\nLiebe Grüße"
-        await draft(store, "candidates", c["id"], "slots", text, "Human chose one last slot", c["name"], "Letzter Terminvorschlag", slot_at=a)
+        text = f"Hi {_first_name(c['name'])},\n\nwe have one more try: would {_when(a)} suit you? Just reply with yes.\n\nBest wishes"
+        await draft(store, "candidates", c["id"], "slots", text, "Human chose one last slot", c["name"], "One last time slot", slot_at=a)
 
 
 async def round_(store: Store) -> dict:

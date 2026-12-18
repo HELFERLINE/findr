@@ -454,7 +454,9 @@ def router(store: Store) -> APIRouter:
         url = str(body.get("url", "")).strip()
         if url and not url.startswith("http"):
             url = "https://" + url
-        return await kickoff(store, text, url)
+        from server.slices import suche_demo
+
+        return await suche_demo.without_search_key(store, text, url) or await kickoff(store, text, url)
 
     @api.post("/feasibility", operation_id="feasibility", description="Check whether a need can be filled, given pay, pool, competition and budget.")
     async def check(body: dict) -> dict:

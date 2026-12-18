@@ -126,7 +126,8 @@ async def round_one(store: Store, role: str, need_id: str | None) -> list[dict]:
                                                    budget_eur=hirn.MISSION_BUDGET[agent], **m))
         await _pause(0.6)
         done = await hirn.execute(store, mission)
-        if agent == "sourcer" and state.get("mode") == "fixtures" and need_id and done["result"].startswith("0 new talent pools, 0 new people"):
+        nothing = done["result"].startswith("0 new talent pools, 0 new people") if state.get("mode") == "fixtures" else state.get("mode") == "stored" and not any(p["region"].lower() == REGION.lower() for p in store.all("pools"))
+        if agent == "sourcer" and need_id and nothing:
             result = await seed_fixtures(store, store.get("needs", need_id))
             done = await store.update("missions", done["id"], dict(result=result))
             await say(store, f"Sourcer: {result}")
@@ -135,8 +136,8 @@ async def round_one(store: Store, role: str, need_id: str | None) -> list[dict]:
     return out
 
 
-async def ask_human(store: Store, need_id: str | None) -> dict:
-    """Frage über entscheiden (Mandat möglich). Wartet auf den Menschen, sonst nimmt die Demo die Empfehlung."""
+async def ad_question(store: Store, need_id: str | None) -> dict:
+    """Frage über entscheiden (Mandat möglich)."""
     need = store.get("needs", need_id or "") or dict(required=0, available=0)
     found, gap = sum(c.get("need_id") == need_id and c["stage"] != "rejected" for c in store.all("candidates")), need["required"] - need["available"]
     d = dict(kind="other", question=AD_QUESTION, asked_by="kanal", topic="Stellenanzeige", recommended=0, reversible=False, need_id=need_id,
@@ -148,6 +149,12 @@ async def ask_human(store: Store, need_id: str | None) -> dict:
     autopilot = _mod("suche_autopilot")
     decision = existing or (await autopilot.ask(store, d) if autopilot and hasattr(autopilot, "ask") else await store.add("decisions", d))
     await say(store, f"Channels asks a human: {decision['question']}")
+    return decision
+
+
+async def ask_human(store: Store, need_id: str | None) -> dict:
+    """Wartet auf den Menschen, sonst nimmt die Demo die Empfehlung."""
+    decision = await ad_question(store, need_id)
     end = time.time() + AUTO_ANSWER_S
     while time.time() < end:
         cur = store.get("decisions", decision["id"])
@@ -190,6 +197,38 @@ def live_possible() -> bool:
     inbound, llm = _mod("suche_inbound"), _mod("suche_llm")
     grok = bool(inbound and inbound._env("XAI_API_KEY")) or bool(llm and llm.available())  # Key oder Grok-Build-CLI
     return bool(inbound and inbound._env("OLOSTEP_API_KEY") and grok)
+
+
+async def without_search_key(store: Store, text: str, url: str) -> dict | None:
+    """Without a search key the web finds nobody. A sentence about the home city then gets the stored places and people, and one question.
+
+    Unlike the guided run it never answers for the human, rejects or deletes. Gives back its cold start, or None: then the normal way is right.
+    """
+    inbound, rules = _mod("suche_inbound"), _mod("suche_kaltstart")
+    if state["running"] or (inbound and inbound._env("OLOSTEP_API_KEY")) or rules.parse_rules(text)["region"] not in ("", REGION):
+        return None
+    state.update(running=True, started_at=time.time(), error="", mode="stored", steps=[], step=None)
+    ks = await rules.kickoff(store, text, url)
+
+    async def work() -> None:
+        try:
+            while store.get("kaltstarts", ks["id"])["status"] == "laeuft" and time.time() - state["started_at"] < 60:
+                await asyncio.sleep(0.25)
+            need = store.get("needs", store.get("kaltstarts", ks["id"])["need_id"] or "")
+            if need:
+                await round_one(store, need["role"], need["id"])
+                await ad_question(store, need["id"])
+        except Exception as e:  # noqa: BLE001
+            state["error"] = str(e)[:200]
+            print(f"[suche_demo] without_search_key: {e!r}")
+        finally:
+            state["running"] = False
+
+    task = asyncio.create_task(work())
+    state["task"] = task
+    store.running.add(task)
+    task.add_done_callback(store.running.discard)
+    return ks
 
 
 def _offline(on: bool) -> None:

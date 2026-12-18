@@ -1,0 +1,29 @@
+/* The demo's line under the page: the page gets the room back, so nothing lies on what one should see. */
+html[data-tour] body{padding-bottom:64px}
+html[data-tour] .app > .rail{height:calc(100dvh - 64px)}
+html[data-tour] :is(.pw,.pw--small){bottom:calc(64px + var(--sp-4))}
+html[data-tour] .fb-toasts{bottom:calc(64px + var(--sp-4))}
+html[data-tour] :is(.m-cursor-dot,.m-cursor-ring){opacity:0}
+.tour-bar{position:fixed;inset:auto 0 0;z-index:calc(var(--z-toast) + 1);box-sizing:border-box;min-height:64px;display:flex;align-items:center;justify-content:center;gap:var(--sp-3);padding:var(--sp-2) var(--sp-5);background:var(--surface);border-top:1px solid var(--hair-strong);color:var(--ink);view-transition-name:tour-bar}
+.tour-bar:not([data-mode=ask],[data-mode=busy]){display:grid;grid-template-columns:1fr auto 1fr}
+.tour-bar p{margin:0;font-size:var(--fs-xl);font-weight:var(--fw-semibold);text-align:center;animation:tour-in var(--dur-slow) var(--ease-out)}
+.tour-bar[data-mode=ask] p{font-size:var(--fs-lg);font-weight:var(--fw-medium)}
+.tour-bar__when{display:flex;align-items:baseline;gap:var(--sp-3);white-space:nowrap}
+.tour-bar__when time{display:inline-block;min-width:4.2em;font-size:var(--fs-xl);font-weight:var(--fw-semibold);font-variant-numeric:tabular-nums}
+.tour-bar__when small{color:var(--ink-2);font-size:var(--fs-sm)}
+.tour-bar__do{display:flex;align-items:center;justify-content:flex-end;gap:var(--sp-2)}
+.tour-bar__at{display:flex;gap:6px;margin-inline-end:var(--sp-2)}
+.tour-bar__at i{width:18px;height:4px;border-radius:2px;background:var(--hair-strong)}
+.tour-bar__at i[data-on]{background:var(--accent)}
+.tour-hand{position:fixed;left:0;top:0;z-index:2147483647;width:0;height:0;pointer-events:none;view-transition-name:tour-hand}
+.tour-hand svg{position:absolute;left:-3px;top:-2px;filter:drop-shadow(0 2px 4px rgb(0 0 0 / .35))}
+.tour-hand path{fill:#111;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.tour-hand i{position:absolute;left:-20px;top:-20px;width:40px;height:40px;border-radius:50%;background:var(--accent);opacity:0;scale:.5;transition:opacity var(--dur) var(--ease),scale var(--dur) var(--ease)}
+.tour-hand[data-down] i{opacity:.45;scale:1}
+@keyframes tour-in{from{opacity:0;translate:0 6px}}
+@media (max-width:900px){
+  .tour-bar:not([data-mode=ask],[data-mode=busy]){grid-template-columns:auto 1fr auto;padding-inline:var(--sp-3)}
+  .tour-bar__when{display:grid;gap:0}.tour-bar__at{display:none}
+  .tour-bar p{font-size:var(--fs-md)}
+}
+@media (prefers-reduced-motion:reduce){.tour-bar p{animation:none}.tour-hand i{transition:none}}
