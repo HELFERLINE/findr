@@ -16,6 +16,7 @@ load_dotenv(".env.local")
 load_dotenv(".env")
 
 API = os.getenv("HACKER_TOM_API", "http://127.0.0.1:8000")
+AGENT_NAME = os.getenv("INTERVIEW_AGENT_NAME") or "hacker-tom"
 AVATAR_IMAGE = Path(__file__).parent / "avatar.png"
 SOPHIE_IMAGE = Path(__file__).parent / "avatar-sophie.png"
 AVATAR_PROMPT = "A calm, friendly job interviewer. Small natural nods, listens attentively."
@@ -217,7 +218,7 @@ async def session_with_avatar(ctx: JobContext, voice: str) -> AgentSession:
         return voice_session(voice)
 
 
-@server.rtc_session(agent_name="hacker-tom")
+@server.rtc_session(agent_name=AGENT_NAME)
 async def entrypoint(ctx: JobContext):
     await ctx.connect()
     interview_id = interview_id_from_room(ctx.room.name or "")

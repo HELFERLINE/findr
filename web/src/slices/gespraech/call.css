@@ -161,15 +161,30 @@ html:has(.call-app) body {
   min-height: 0;
 }
 
-/* Interviewer avatar is portrait. contain keeps the chin; the applicant sits small in the corner. */
+/* Phone keeps the whole portrait. From 900 px the laptop crops to landscape, head at the top. */
 .call-preview .call-face {
   object-fit: contain;
   object-position: center top;
   background: var(--surface-2);
 }
 
+.call-stage__aside {
+  display: contents;
+}
+
+.call-help {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+}
+
+.call-help p {
+  margin: 0;
+}
+
 .call-preview video.call-self {
   inset: auto var(--sp-3) var(--sp-3) auto;
+  z-index: 2;
   width: 20%;
   height: auto;
   aspect-ratio: 3 / 4;
@@ -289,20 +304,44 @@ html:has(.call-app) body {
     align-self: center;
   }
 
-  .call-preview--live {
-    width: min(100%, calc(70vh * 9 / 16));
-    max-height: 70vh;
-    aspect-ratio: 9 / 16;
+  .call-page:has(.talk) {
+    max-width: 1280px;
   }
 
   .call-stage {
-    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(240px, 320px);
+    align-content: start;
+    align-items: start;
+    gap: var(--sp-5);
+    width: 100%;
+  }
+
+  .call-stage__aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: var(--sp-3);
+    min-width: 0;
+  }
+
+  .call-preview--live {
+    width: 100%;
+    max-height: 70vh;
+    aspect-ratio: 16 / 9;
+    align-self: center;
+  }
+
+  .call-preview--live .call-face,
+  .call-preview--live video.call-face {
+    object-fit: cover;
+    object-position: center top;
   }
 
   .call-caption,
   .call-stage .hx-ink-2,
   .call-stage__bar {
-    width: min(100%, calc(70vh * 9 / 16));
+    width: 100%;
   }
 
   .call-preview--voice {

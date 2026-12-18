@@ -2,7 +2,7 @@
 
 **Agents forecast, find and interview field workers, in every market you open. You decide on money and hiring.**
 
-[![Film: it rains, twenty orders come in, and nobody is free to ride](docs/public/findr.jpg)](docs/public/findr.mp4)
+[![Film: it rains, twenty orders come in, and nobody is free to ride](docs/public/findr.jpg)](https://share.mwolf.dev/f3ebb1abe85ce9a17d8049ce06853049/)
 
 *The problem and the app, in a minute and a half. Click for the film with sound.*
 
@@ -21,7 +21,7 @@ Findr is our way out of that choice. It sees the gap coming, starts looking for 
 
 ## Bring your own agent
 
-[![Grok Build in a terminal asks for ad money, the question appears in Findr](docs/public/grok-build.jpg)](docs/public/grok-build.mp4)
+[![Grok Build in a terminal asks for ad money, the question appears in Findr](docs/public/grok-build.jpg)](https://share.mwolf.dev/f3ebb1abe85ce9a17d8049ce06853049/grok-build.html)
 
 *12 seconds: Grok Build, xAI's coding agent, works with Findr. Waiting is cut out, the rest is the real run.*
 

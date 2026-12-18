@@ -366,7 +366,7 @@ async def dispatch_tom(url: str, key: str, secret: str, room: str) -> None:
                 raise HTTPException(502, "Could not read the LiveKit room.") from err
         try:
             await lkapi.agent_dispatch.create_dispatch(
-                CreateAgentDispatchRequest(agent_name=AGENT_NAME, room=room)
+                CreateAgentDispatchRequest(agent_name=os.getenv("INTERVIEW_AGENT_NAME") or AGENT_NAME, room=room)
             )
         except ServerError as err:
             raise HTTPException(502, "Could not bring the interviewer into the room.") from err

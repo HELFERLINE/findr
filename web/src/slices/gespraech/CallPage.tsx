@@ -19,6 +19,17 @@ type Job = {
   benefits?: string[]
 }
 
+function denied(error: { name?: string; message?: string }) {
+  return error.name === 'NotAllowedError' || error.name === 'PermissionDeniedError' || /not allowed by the user agent/i.test(error.message || '')
+}
+
+function shownError(message: string) {
+  if (!message || denied({ message })) return ''
+  if (message.includes('not set up')) return 'Video is not set up on this server yet. The camera works once the keys are in .env.local.'
+  if (message.includes('does not exist')) return 'This interview does not exist.'
+  return message
+}
+
 function interviewerName(interview?: { interviewer_name?: string } | null, job?: Job | null) {
   return interview?.interviewer_name || job?.interviewer_name || 'Tom'
 }
@@ -41,6 +52,7 @@ export default function CallPage({ interviewId }: { interviewId: string }) {
   const total = job?.questions || 6
   const [session, setSession] = useState<{ token: string; url: string } | null>(null)
   const [error, setError] = useState('')
+  const [deviceHelp, setDeviceHelp] = useState(false)
   const [ended, setEnded] = useState(false)
   const [busy, setBusy] = useState(false)
   const done = ended || interview?.status === 'done'
@@ -48,6 +60,7 @@ export default function CallPage({ interviewId }: { interviewId: string }) {
   useEffect(() => {
     setSession(null)
     setError('')
+    setDeviceHelp(false)
     setEnded(false)
     setBusy(false)
     setJob(null)
@@ -77,13 +90,15 @@ export default function CallPage({ interviewId }: { interviewId: string }) {
       }
       setSession(await r.json() as { token: string; url: string })
     } catch (e) {
-      setError(e instanceof Error ? e.message || 'Could not connect.' : 'Could not connect.')
+      if (e instanceof Error && denied(e)) setDeviceHelp(true)
+      else setError(e instanceof Error ? e.message || 'Could not connect.' : 'Could not connect.')
     } finally {
       setBusy(false)
     }
   }
 
   const thanks = job?.candidate_name ? `Thanks, ${job.candidate_name.replace(/\.$/, '')}.` : 'Thanks.'
+  const note = shownError(error)
 
   return (
     <main className="page call-page">
@@ -92,7 +107,7 @@ export default function CallPage({ interviewId }: { interviewId: string }) {
           <FindrLogo height={28} />
         </header>
       )}
-      {error && <p className="call-page__note">{error.includes('not set up') ? 'Video is not set up on this server yet. The camera works once the keys are in .env.local.' : error.includes('does not exist') ? 'This interview does not exist.' : error}</p>}
+      {note && <p className="call-page__note">{note}</p>}
       {done && (
         <section className="call-page__done">
           <FindrLogo height={36} />
@@ -129,10 +144,20 @@ export default function CallPage({ interviewId }: { interviewId: string }) {
               }
             }).catch(() => undefined)
           }}
-          onError={(e) => setError(e.message)}
-          onMediaDeviceFailure={() => setError('No camera or microphone. Please allow access.')}
+          onError={(e) => {
+            if (denied(e)) {
+              setDeviceHelp(true)
+              setError('')
+              return
+            }
+            setError(e.message)
+          }}
+          onMediaDeviceFailure={() => {
+            setDeviceHelp(true)
+            setError('')
+          }}
         >
-          <CallStage interview={interview} interviewer={interviewer} total={total} />
+          <CallStage interview={interview} interviewer={interviewer} total={total} deviceHelp={deviceHelp} onDevice={() => { setDeviceHelp(true); setError('') }} onDeviceClear={() => setDeviceHelp(false)} />
           <RoomAudioRenderer />
         </LiveKitRoom>
       )}
@@ -214,7 +239,7 @@ function CameraPreview() {
   )
 }
 
-function CallStage({ interview, interviewer, total }: { interview?: Interview; interviewer: string; total: number }) {
+function CallStage({ interview, interviewer, total, deviceHelp, onDevice, onDeviceClear }: { interview?: Interview; interviewer: string; total: number; deviceHelp: boolean; onDevice: () => void; onDeviceClear: () => void }) {
   const room = useRoomContext()
   const tracks = useTracks([Track.Source.Camera], { onlySubscribed: false })
   const local = tracks.find((t) => t.participant.isLocal && t.publication)
@@ -246,6 +271,15 @@ function CallStage({ interview, interviewer, total }: { interview?: Interview; i
   useEffect(() => {
     room.startAudio().catch(() => undefined)
   }, [room])
+  const retryDevices = async () => {
+    onDeviceClear()
+    try {
+      await room.localParticipant.setCameraEnabled(true)
+      await room.localParticipant.setMicrophoneEnabled(true)
+    } catch {
+      onDevice()
+    }
+  }
   return (
     <div className="call-stage">
       <div className={face ? 'call-preview call-preview--live' : 'call-preview call-preview--live call-preview--voice'}>
@@ -261,11 +295,19 @@ function CallStage({ interview, interviewer, total }: { interview?: Interview; i
           <span className="call-agent__speak" data-on={speaking || undefined} aria-label={speaking ? `${interviewer} is speaking` : `${interviewer} is listening`} />
         </div>
       </div>
-      <p className="call-caption">{last?.text || (agent ? `${interviewer} is here. Answer when asked.` : `${interviewer} is joining.`)}</p>
-      <p className="hx-ink-2">Question {current} of {total}</p>
-      <div className="call-stage__bar">
-        <StartAudio label="Turn on sound" />
-        <button className="hx-btn hx-btn--danger hx-btn--lg" onClick={() => room.disconnect()}>End</button>
+      <div className="call-stage__aside">
+        {deviceHelp && (
+          <div className="hx-panel call-help">
+            <p>Safari blocked the camera and microphone. Click the camera icon in the address bar, choose Allow, then try again.</p>
+            <button className="hx-btn" type="button" onClick={retryDevices}>Try again</button>
+          </div>
+        )}
+        <p className="call-caption">{last?.text || (agent ? `${interviewer} is here. Answer when asked.` : `${interviewer} is joining.`)}</p>
+        <p className="hx-ink-2">Question {current} of {total}</p>
+        <div className="call-stage__bar">
+          <StartAudio className="hx-btn hx-btn--lg" label="Tap to enable sound" />
+          <button className="hx-btn hx-btn--danger hx-btn--lg" onClick={() => room.disconnect()}>End</button>
+        </div>
       </div>
     </div>
   )
